@@ -34,7 +34,7 @@
 
 ---
 
-#### Community Structure
+#### Community Detection
 
 ##### A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network
 
@@ -68,7 +68,7 @@
 
 ---
 
-#### Comparison of Community detection methods
+#### Comparison of Community Detection methods
 
 ##### Community Detection in Networks using Graph Distance
 
