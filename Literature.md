@@ -41,12 +41,12 @@
 * Link: []()
 * Notes: []()
 
-Community Detection in Multi-Layer Networks
+##### Community Detection in Multi-Layer Networks
 
 * Link: []()
 * Notes: []()
 
-Community structure in social and biological networks
+##### Community structure in social and biological networks
 
 * Link: []()
 * Notes: []()
