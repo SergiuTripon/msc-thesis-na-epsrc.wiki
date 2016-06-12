@@ -12,28 +12,20 @@
 * Link:
 * Notes:
 
----
-
 ##### Nodes, Ties and Influence
 
 * Link:
 * Notes:
-
----
 
 ##### Community Detection and Evaluation
 
 * Link:
 * Notes:
 
----
-
 ##### Communities in Heterogeneous Networks
 
 * Link:
 * Notes:
-
----
 
 ##### Social Media Mining
 
@@ -56,21 +48,15 @@
 * Link:
 * Notes:
 
----
-
 **Empirical Comparison of Algorithms for Network Community Detection** by Jure Leskovec, Kevin J. Lang and Michael W. Mahoney
 
 * Link:
 * Notes:
 
----
-
 **Qualitative Comparison of Community Detection Algorithms** by Günce Keziban Orman, Vincent Labatut and Hocine Cherifi
 
 * Link:
 * Notes:
-
----
 
 **A Comparison of Community Detection Algorithms on Artificial Networks** by Günce Orman and Vincent Labatut
 
