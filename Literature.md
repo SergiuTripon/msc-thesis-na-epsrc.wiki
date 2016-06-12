@@ -34,76 +34,63 @@
 
 ---
 
+#### Community Structure
+
+##### A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network
+
+* Link: []()
+* Notes: []()
+
+Community Detection in Multi-Layer Networks
+
+* Link: []()
+* Notes: []()
+
+Community structure in social and biological networks
+
+* Link: []()
+* Notes: []()
+
+##### Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media
+
+* Link: []()
+* Notes: []()
+
+##### Finding and evaluating community structure in networks
+
+* Link: []()
+* Notes: []()
+
+##### Topic-oriented community detection of rating-based social networks
+
+* Link: []()
+* Notes: []()
+
+---
+
 #### Comparison of Community detection methods
 
-**Community Detection in Networks using Graph Distance** by Sharmodeep Bhattacharyya and Peter J. Bickel
+##### Community Detection in Networks using Graph Distance
 
 * Link: 
 * Notes:
 
----
-
-**Community detection algorithms: a comparative analysis** by Andrea Lancichinetti and Santo Fortunato
+##### Community detection algorithms: a comparative analysis
 
 * Link:
 * Notes:
 
-**Empirical Comparison of Algorithms for Network Community Detection** by Jure Leskovec, Kevin J. Lang and Michael W. Mahoney
+##### Empirical Comparison of Algorithms for Network Community Detection
 
 * Link:
 * Notes:
 
-**Qualitative Comparison of Community Detection Algorithms** by Günce Keziban Orman, Vincent Labatut and Hocine Cherifi
+##### Qualitative Comparison of Community Detection Algorithms
 
 * Link:
 * Notes:
 
-**A Comparison of Community Detection Algorithms on Artificial Networks** by Günce Orman and Vincent Labatut
+##### A Comparison of Community Detection Algorithms on Artificial Networks
 
 * Link:
 * Notes:
-
----
-
-#### Community Structure
-
-**A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network** by Atul S Choudhary and Sunil S Mhamane
-
-* Link: []()
-* Notes: []()
-
----
-
-**Community Detection in Multi-Layer Networks** by Valentin Dalibard
-
-* Link: []()
-* Notes: []()
-
----
-
-**Community structure in social and biological networks** by M. Girvan and M. E. J. Newman
-
-* Link: []()
-* Notes: []()
-
----
-
-**Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media** by Przemyslaw A., Grabowicz, José J. Ramasco, Esteban Moro, Josep M. Pujol and Victor M. Eguiluz
-
-* Link: []()
-* Notes: []()
-
----
-
-**Finding and evaluating community structure in networks** by M. E. J. Newman and and M. Girvan
-
-* Link: []()
-* Notes: []()
-
----
-
-**Topic-oriented community detection of rating-based social networks** by Ali Reihanian, Behrouz Minaei-Bidgoli
-and Hosein Alizadeh
-
-* Link: []()
-* Notes: []()
