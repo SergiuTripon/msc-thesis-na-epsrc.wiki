@@ -1,4 +1,4 @@
-#### Overview
+### Overview
 
 A network is said to have **community structure** if the nodes of the network can be easily grouped into (potentially overlapping) sets of nodes such that each set of nodes is densely connected internally.
 
@@ -6,7 +6,7 @@ In the particular case of *non-overlapping* community finding, this implies that
 
 The more general definition is based on the principle that pairs of nodes are more likely to be connected if they are both members of the same community(ies), and less likely to be connected if they do not share communities.
 
-**Properties**
+#### Properties
 
 In the context of networks, community structure refers to the occurrence of groups of nodes in a network that are more densely connected internally than with the rest of the network. This inhomogeneity of connections suggests that the network has certain natural divisions within it.
 
@@ -16,11 +16,11 @@ However, in some cases a better representation could be one where vertices are i
 
 Some networks may not have any meaningful community structure. Many basic network models, for example, such as the random graph and the Barabási–Albert model, do not display community structure.
 
-**Applications**
+#### Applications
 
 Community structures are quite common in real networks. Social networks include community groups (the origin of the term, in fact) based on common location, interests, occupation, etc. Metabolic networks have communities based on functional groupings. **Citation networks form communities by research topic.**
 
-**Algorithms for finding communities**
+#### Algorithms for finding communities
 
 Finding communities within an arbitrary network can be a computationally difficult task. The number of communities, if any, within the network is typically unknown and the communities are often of unequal size and/or density. Despite these difficulties, however, several methods for community finding have been developed and employed with varying levels of success.
 
@@ -82,7 +82,7 @@ Finding communities within an arbitrary network can be a computationally difficu
     * the alternative approach to is to use cliques of fixed size, *k*;
     * the overlap of these can be used to define a type of k-regular hypergraph or a structure which is a generalisation of the line graph (the case when *k*=2) known as a **Clique graph**;
 
-**Testing methods of finding communities algorithms**
+#### Testing methods of finding communities algorithms
 
 The evaluation of algorithms, to detect which are better at detecting community structure, is still an open question. It must be based on analyses of networks of known structure.
 
@@ -109,9 +109,9 @@ The evaluation of algorithms, to detect which are better at detecting community 
 
 ---
 
-#### Community Detection and Mining in Social Media Class
+### Community Detection and Mining in Social Media Class
 
-* **Community Structure**
+#### Community Structure
 
    A community (group, cluster, cohesive subgroups, modules) is a set of nodes between which the interactions are (relatively) frequent.
    * **Community**: People in a group interact with each other more frequently than those outside the group
@@ -119,7 +119,7 @@ The evaluation of algorithms, to detect which are better at detecting community 
    * measured by clustering coefficient, density of connection among one's friends
    * **Applications**: Recommendation based networks, Network Compression, Visualization of a huge network
 
-* **Community Detection**
+#### Community Detection
 
     Community Detection involves discovering groups in a network where individuals' group memberships are not explicitly given.
 
@@ -136,7 +136,7 @@ The evaluation of algorithms, to detect which are better at detecting community 
         * divisive clustering
         * agglomerative clustering
 
-* **Community Evaluation**
+#### Community Evaluation
 
     * **For groups with clear definitions**
         * e.g. cliques, k-cliques, k-clubs, quasi-cliques
@@ -282,38 +282,38 @@ on the east coast of the United States;
 
     The separation is not perfect: a small number of benthic organisms find their way into the pelagic community, presumably indicating that these species play a substantial role in the food chains of their surface-dwelling colleagues. This finding suggests that the simple traditional division of taxa into pelagic or benthic may not be an ideal classification in this case.
 
-##### Finding and evaluating community structure in networks
+#### Finding and evaluating community structure in networks
 
-##### Topic-oriented community detection of rating-based social networks
+#### Topic-oriented community detection of rating-based social networks
 
 #### Community Detection in Multi-Layer Networks (not sure if useful)
 
-##### Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media (not sure if useful)
+#### Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media (not sure if useful)
 
 ---
 
-#### Comparison of Community Detection methods
+### Comparison of Community Detection methods
 
 ##### Community Detection in Networks using Graph Distance
 
 * Notes:
 
-##### A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network
+#### A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network
 
 * Notes:
 
-##### Community detection algorithms: a comparative analysis
+#### Community detection algorithms: a comparative analysis
 
 * Notes:
 
-##### Empirical Comparison of Algorithms for Network Community Detection
+#### Empirical Comparison of Algorithms for Network Community Detection
 
 * Notes:
 
-##### Qualitative Comparison of Community Detection Algorithms
+#### Qualitative Comparison of Community Detection Algorithms
 
 * Notes:
 
-##### A Comparison of Community Detection Algorithms on Artificial Networks
+#### A Comparison of Community Detection Algorithms on Artificial Networks
 
 * Notes:
