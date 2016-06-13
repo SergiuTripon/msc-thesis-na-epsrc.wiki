@@ -255,7 +255,7 @@ communities, with P<sub>out</sub> \< P<sub>in</sub>. The probabilities were chos
 
     Naturally, our algorithm fails in cases like this where the network structure genuinely does not correspond to the conference structure. In all other respects, however, it performs remarkably well.
 
-##### Applications**
+##### Applications
 
 * **Collaboration Network**
 
