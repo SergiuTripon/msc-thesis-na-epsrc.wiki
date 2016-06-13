@@ -86,25 +86,25 @@ Finding communities within an arbitrary network can be a computationally difficu
 
 The evaluation of algorithms, to detect which are better at detecting community structure, is still an open question. It must be based on analyses of networks of known structure.
 
-* **["Four Groups" test](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)**
+**["Four Groups" test](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)**
 
-    * divides the network into four equally-sized groups (usually of 32 nodes each) and the probabilities of connection within and between groups varied to create more or less challenging structures for the detection algorithm;
-    * such benchmark graphs are a special case of the planted l-partition model of Condon and Karp, or more generally of "stochastic block models," a general class of random network models containing community structure;
+* divides the network into four equally-sized groups (usually of 32 nodes each) and the probabilities of connection within and between groups varied to create more or less challenging structures for the detection algorithm;
+* such benchmark graphs are a special case of the planted l-partition model of Condon and Karp, or more generally of "stochastic block models," a general class of random network models containing community structure;
 
 **[LFR benchmark](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)**
 
-    * proposed by Lancichinetti et al.;
-    * allows for varying group sizes and nontrivial degree distributions;
-    * an extension of the "four groups" benchmark that includes heterogeneous distributions of node degree and community size, making it a more severe test of community detection methods;
+* proposed by Lancichinetti et al.;
+* allows for varying group sizes and nontrivial degree distributions;
+* an extension of the "four groups" benchmark that includes heterogeneous distributions of node degree and community size, making it a more severe test of community detection methods;
 
 **[Computer-generated benchmarks](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)**
 
-    * start with a network of well-defined communities;
-    * then, this structure is degraded by rewiring or removing links and it gets harder and harder for the algorithms to detect the original partition;
-    * at the end, the network reaches a point where it is essentially random;
-    * this kind of benchmark may be called "open";
-    * the performance on these benchmarks is evaluated by measures such as normalized mutual information or variation of information;
-    * they compare the solution obtained by an algorithm with the original community structure, evaluating the similarity of both partitions.
+* start with a network of well-defined communities;
+* then, this structure is degraded by rewiring or removing links and it gets harder and harder for the algorithms to detect the original partition;
+* at the end, the network reaches a point where it is essentially random;
+* this kind of benchmark may be called "open";
+* the performance on these benchmarks is evaluated by measures such as normalized mutual information or variation of information;
+* they compare the solution obtained by an algorithm with the original community structure, evaluating the similarity of both partitions.
 
 ---
 
