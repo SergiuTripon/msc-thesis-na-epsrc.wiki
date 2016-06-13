@@ -196,10 +196,10 @@ Rather than constructing communities by adding the strongest edges to an initial
 
 The algorithm propose for identifying communities is simply stated as follows:
 
-1. Calculate the betweenness for all edges in the network.
-2. Remove the edge with the highest betweenness.
-3. Recalculate betweennesses for all edges affected by the removal.
-4. Repeat from step 2 until no edges remain.
+1. Calculate the betweenness for all edges in the network;
+2. Remove the edge with the highest betweenness;
+3. Recalculate betweennesses for all edges affected by the removal;
+4. Repeat from step 2 until no edges remain;
 
 * uses the fast algorithm of Newman to calculate the betweennesses, which calculates betweenness for all *m* edges in a graph of n vertices in time O(*mn*);
 * because this calculation has to be repeated once for the removal of each edge, the entire algorithm runs in worst-case time O(*m<sup>2</sup>n*);
@@ -221,7 +221,8 @@ The authors present a number of tests of our algorithm on computer-generated gra
     * each graph was constructed with 128 vertices divided into four communities of 32 vertices each;
     * edges were placed between vertex pairs independently at random, with probability P<sub>in</sub> for vertices belonging to the same community and P<sub>out</sub> for vertices in different
 communities, with P<sub>out</sub> \< P<sub>in</sub>. The probabilities were chosen so as to keep the average degree z of a vertex equal to 16.
-    * the algorithm performs nearly perfectly when z<sub>out</sub> \< 6, classifying 90% or more of the vertices correctly. Only for z<sub>out</sub> \>= 6 does the fraction correctly classified start to fall off substantially. In other words, the algorithm performs very well almost to the point at which each vertex has as many intercommunity as intracommunity connections.
+
+    The algorithm performs nearly perfectly when z<sub>out</sub> \< 6, classifying 90% or more of the vertices correctly. Only for z<sub>out</sub> \>= 6 does the fraction correctly classified start to fall off substantially. In other words, the algorithm performs very well almost to the point at which each vertex has as many intercommunity as intracommunity connections.
 
 * **Zachary’s Karate Club Study**
 
@@ -247,13 +248,13 @@ communities, with P<sub>out</sub> \< P<sub>in</sub>. The probabilities were chos
 
     Applying our algorithm to this network, we find that it identifies the conference structure with a high degree of success.
 
-Almost all teams are correctly grouped with the other teams in their conference. There are a few independent teams that do not belong to any conference—these tend to be grouped with the conference with which they are most closely associated.
+    Almost all teams are correctly grouped with the other teams in their conference. There are a few independent teams that do not belong to any conference—these tend to be grouped with the conference with which they are most closely associated.
 
-The few cases in which the algorithm seems to fail actually correspond to nuances in the scheduling of games. For example, the Sunbelt Conference is broken into two pieces and grouped with members of the Western Athletic Conference. This happens because the Sunbelt teams played nearly as many games against Western Athletic teams as they did against teams in their own conference. They also played quite a large fraction of their interconference games against Mid-American teams.
+    The few cases in which the algorithm seems to fail actually correspond to nuances in the scheduling of games. For example, the Sunbelt Conference is broken into two pieces and grouped with members of the Western Athletic Conference. This happens because the Sunbelt teams played nearly as many games against Western Athletic teams as they did against teams in their own conference. They also played quite a large fraction of their interconference games against Mid-American teams.
 
-Naturally, our algorithm fails in cases like this where the network structure genuinely does not correspond to the conference structure. In all other respects, however, it performs remarkably well.
+    Naturally, our algorithm fails in cases like this where the network structure genuinely does not correspond to the conference structure. In all other respects, however, it performs remarkably well.
 
-** Applications**
+**Applications**
 
 * **Collaboration Network**
 
