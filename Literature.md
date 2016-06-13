@@ -14,7 +14,7 @@ Communities are often defined in terms of the partition of the set of vertices, 
 
 However, in some cases a better representation could be one where vertices are in more than one community. This might happen in a social network where each vertex represents a person, and the communities represent the different groups of friends: one community for family, another community for co-workers, one for friends in the same sports club, and so on.
 
-Some networks may not have any meaningful community structure. Many basic network models, for example, such as the random graph and the Barabási–Albert model, do not display community structure.
+Some networks may not have any meaningful community structure. Many basic network models, for example, such as the random graph and the Barabási-Albert model, do not display community structure.
 
 #### Applications
 
@@ -26,11 +26,11 @@ Finding communities within an arbitrary network can be a computationally difficu
 
 * **[Minimum-cut method](https://en.wikipedia.org/wiki/Community_structure#Minimum-cut_method)**
 
-    * one of the oldest algorithms for dividing networks into parts
-    * variants include ratio cut and normalized cut
-    * used in in load balancing for parallel computing in order to minimize communication between processor nodes
-    * divides the network is divided into a predetermined number of parts, usually of approximately the same size, chosen such that the number of edges between groups is minimized
-    * works well in many of the applications for which it was originally intended but is less than ideal for finding community structure in general networks since it will find communities regardless of whether they are implicit in the structure, and it will find only a fixed number of them.
+    * one of the oldest algorithms for dividing networks into parts;
+    * variants include ratio cut and normalized cut;
+    * used in load balancing for parallel computing in order to minimize communication between processor nodes
+    * divides the network into a predetermined number of parts, usually of approximately the same size, chosen such that the number of edges between groups is minimized;
+    * works well in many of the applications for which it was originally intended but is less than ideal for finding community structure in general networks since it will find communities regardless of whether they are implicit in the structure, and it will find only a fixed number of them;
 
 * **[Hierarchical clustering](https://en.wikipedia.org/wiki/Community_structure#Hierarchical_clustering)**
 
@@ -38,8 +38,8 @@ Finding communities within an arbitrary network can be a computationally difficu
     * commonly used measures include the cosine similarity, the Jaccard index, and the Hamming distance between rows of the adjacency matrix;
     * similar nodes are grouped into communities according to this measure;
     * several common schemes for performing the grouping, the two simplest being single-linkage and complete linkage clustering;
-    * single-linkage clustering: two groups are considered separate communities if and only if all pairs of nodes in different groups have similarity lower than a given threshold;
-    * complete linkage clustering: all nodes within every group have similarity greater than a threshold;
+    * **single-linkage clustering**: two groups are considered separate communities if and only if all pairs of nodes in different groups have similarity lower than a given threshold;
+    * **complete linkage clustering**: all nodes within every group have similarity greater than a threshold;
     * novel approach involves the use of various similarity or dissimilarity measures, combined through convex sums, which has greatly improved the performance of this kind of methodology;
 
 * **[Girvan–Newman algorithm](https://en.wikipedia.org/wiki/Community_structure#Girvan.E2.80.93Newman_algorithm)**
