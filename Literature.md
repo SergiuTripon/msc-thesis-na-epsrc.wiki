@@ -162,8 +162,6 @@ The evaluation of algorithms, to detect which are better at detecting community 
 
 ### Community Detection
 
-#### Community Detection in Multi-Layer Networks
-
 #### Community structure in social and biological networks
 
 Authors propose a method for detecting community structure and apply it to the study of a number of different social and biological networks.
@@ -194,12 +192,14 @@ Rather than constructing communities by adding the strongest edges to an initial
 * thus, the edges connecting communities will have high edge betweenness;
 * by removing these edges, we separate groups from one another and so reveal the underlying community structure of the graph;
 
-The algorithm propose for identifying communities is simply stated as follows:
+The algorithm proposed for identifying communities is simply stated as follows:
 
 1. Calculate the betweenness for all edges in the network;
 2. Remove the edge with the highest betweenness;
 3. Recalculate betweennesses for all edges affected by the removal;
 4. Repeat from step 2 until no edges remain;
+
+The algorithm proposed has been implemented as follows:
 
 * uses the fast algorithm of Newman to calculate the betweennesses, which calculates betweenness for all *m* edges in a graph of n vertices in time O(*mn*);
 * because this calculation has to be repeated once for the removal of each edge, the entire algorithm runs in worst-case time O(*m<sup>2</sup>n*);
@@ -268,17 +268,27 @@ communities, with P<sub>out</sub> \< P<sub>in</sub>. The probabilities were chos
 
 * **Food Web**
 
-##### Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media
+    * the algorithm was also applied to a food web of marine organisms living in the Chesapeake Bay, a large estuary
+on the east coast of the United States;
+    * network was originally compiled by Baird and Ulanowicz and contains 33 vertices representing the ecosystem’s most prominent taxa;
+    * most taxa are represented at the species or genus level, although some vertices represent larger groups of related species. Edges between taxa indicate trophic relationships - one taxon feeding on another;
+    * although relationships of this kind are inherently directed, we here ignore direction and consider the network to be undirected;
 
-* Notes
+    Applying our algorithm to this network, we find two well defined communities of roughly equal size, plus a small number of vertices that belong to neither community.
+
+    The split between the two large communities corresponds quite closely with the division between pelagic organisms (those that dwell principally near the surface or in the middle depths of the bay) and benthic organisms (those that dwell near the bottom).
+
+    Interestingly, the algorithm includes within each group organisms from a variety of different trophic levels. This finding contrasts with other techniques that have been used to analyze food webs, which tend to cluster taxa according to trophic level rather than habitat. Our results seem to imply that pelagic and benthic organisms in the Chesapeake Bay can be separated into reasonably self-contained ecological subsystems
+
+    The separation is not perfect: a small number of benthic organisms find their way into the pelagic community, presumably indicating that these species play a substantial role in the food chains of their surface-dwelling colleagues. This finding suggests that the simple traditional division of taxa into pelagic or benthic may not be an ideal classification in this case.
 
 ##### Finding and evaluating community structure in networks
 
-* Notes:
-
 ##### Topic-oriented community detection of rating-based social networks
 
-* Notes:
+#### Community Detection in Multi-Layer Networks (not sure if useful)
+
+##### Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media (not sure if useful)
 
 ---
 
