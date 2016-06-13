@@ -47,16 +47,16 @@ Finding communities within an arbitrary network can be a computationally difficu
     * identifies edges in a network that lie between communities and then removes them, leaving behind just the communities themselves;
     * identification is performed by employing the graph-theoretic measure betweenness centrality, which assigns a number to each edge which is large if the edge lies "between" many pairs of nodes;
     * returns results of reasonable quality and is popular because it has been implemented in a number of standard software packages;
-    * also runs slowly, taking time O(*m<sup>2</sup>n*) on a network of n vertices and m edges, making it impractical for networks of more than a few thousand nodes .
+    * it also runs slowly, taking time O(*m<sup>2</sup>n*) on a network of *n* vertices and *m* edges, making it impractical for networks of more than a few thousand nodes;
 
 * **[Modularity maximization](https://en.wikipedia.org/wiki/Community_structure#Modularity_maximization)**
 
     * uses the Modularity benefit function;
-    * Modularity measures the quality of a particular division of a network into communities;
+    * modularity measures the quality of a particular division of a network into communities;
     * detects communities by searching over possible divisions of a network for one or more that have particularly high modularity;
     * exhaustive search over all possible divisions is usually intractable, practical algorithms are based on approximate optimization methods such as greedy algorithms, simulated annealing, or spectral optimization, with different approaches offering different balances between speed and accuracy;
     * a popular modularity maximization approach is the Louvain method, which iteratively optimizes local communities until global modularity can no longer be improved given perturbations to the current community state;
-   * currently, best modularity maximization algorithm (winner of the 10th DIMACS Implementation Challenge) is an iterative ensemble algorithm;
+   * currently, the best modularity maximization algorithm (winner of the 10th DIMACS Implementation Challenge) is an iterative ensemble algorithm;
    * usefulness of modularity optimization is questionable, as it has been shown that modularity optimization often fails to detect clusters smaller than some scale, depending on the size of the network (resolution limit);
    * on the other hand the landscape of modularity values is characterized by a huge degeneracy of partitions with high modularity, close to the absolute maximum, which may be very different from each other;
 
@@ -67,11 +67,11 @@ Finding communities within an arbitrary network can be a computationally difficu
     * most methods in the literature are based on the stochastic block model as well as variants including mixed membership, degree-correction and hierarchical structures;
     * model selection can be performed using principled approaches such as minimum description length and Bayesian model selection;
     * currently many algorithms exist to perform efficient inference of stochastic block models, including belief propagation and agglomerative Monte Carlo;
-    * Differently from approaches which attempt to cluster the network given an ad-hoc quality function, this class of methods is based on generative models which not only serve as a description of the large-scale structure of the network, but also can be used to generalize the data, and predict the occurrence of missing or spurious links in the network;
+    * differently from approaches which attempt to cluster the network given an ad-hoc quality function, this class of methods is based on generative models which not only serve as a description of the large-scale structure of the network, but also can be used to generalize the data, and predict the occurrence of missing or spurious links in the network;
 
 * **[Clique based methods](https://en.wikipedia.org/wiki/Community_structure#Clique_based_methods)**
 
-    * subgraphs in which every node is connected to every other node in the clique;
+    * cliques are subgraphs in which every node is connected to every other node in the clique;
     * as nodes can not be more tightly connected than this, it is not surprising that there are many approaches to community detection in networks based on the detection of cliques in a graph and the analysis of how these overlap;
     * as a node can be a member of more than one clique, a node can be a member of more than one community in these methods giving an overlapping community structure;
     * one approach is to find the maximal cliques, that is find the cliques which are not the subgraph of any other clique;
@@ -86,18 +86,18 @@ Finding communities within an arbitrary network can be a computationally difficu
 
 The evaluation of algorithms, to detect which are better at detecting community structure, is still an open question. It must be based on analyses of networks of known structure.
 
-* **"Four Groups" test**
+* **["Four Groups" test](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)**
 
     * divides the network into four equally-sized groups (usually of 32 nodes each) and the probabilities of connection within and between groups varied to create more or less challenging structures for the detection algorithm;
     * such benchmark graphs are a special case of the planted l-partition model of Condon and Karp, or more generally of "stochastic block models," a general class of random network models containing community structure;
 
-* **LFR benchmark**
+**[LFR benchmark](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)**
 
     * proposed by Lancichinetti et al.;
-    * allows for varying group sizes and nontrivial degree distributions, such as LFR benchmark;
+    * allows for varying group sizes and nontrivial degree distributions;
     * an extension of the "four groups" benchmark that includes heterogeneous distributions of node degree and community size, making it a more severe test of community detection methods;
 
-* **Computer-generated benchmarks**
+**[Computer-generated benchmarks](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)**
 
     * start with a network of well-defined communities;
     * then, this structure is degraded by rewiring or removing links and it gets harder and harder for the algorithms to detect the original partition;
@@ -105,7 +105,6 @@ The evaluation of algorithms, to detect which are better at detecting community 
     * this kind of benchmark may be called "open";
     * the performance on these benchmarks is evaluated by measures such as normalized mutual information or variation of information;
     * they compare the solution obtained by an algorithm with the original community structure, evaluating the similarity of both partitions.
-
 
 ---
 
