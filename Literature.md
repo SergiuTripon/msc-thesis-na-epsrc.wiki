@@ -24,63 +24,63 @@ Community structures are quite common in real networks. Social networks include 
 
 Finding communities within an arbitrary network can be a computationally difficult task. The number of communities, if any, within the network is typically unknown and the communities are often of unequal size and/or density. Despite these difficulties, however, several methods for community finding have been developed and employed with varying levels of success.
 
-* **[Minimum-cut method](https://en.wikipedia.org/wiki/Community_structure#Minimum-cut_method)**
+**[Minimum-cut method](https://en.wikipedia.org/wiki/Community_structure#Minimum-cut_method)**
 
-    * one of the oldest algorithms for dividing networks into parts;
-    * variants include ratio cut and normalized cut;
-    * used in load balancing for parallel computing in order to minimize communication between processor nodes
-    * divides the network into a predetermined number of parts, usually of approximately the same size, chosen such that the number of edges between groups is minimized;
-    * works well in many of the applications for which it was originally intended but is less than ideal for finding community structure in general networks since it will find communities regardless of whether they are implicit in the structure, and it will find only a fixed number of them;
+* one of the oldest algorithms for dividing networks into parts;
+* variants include ratio cut and normalized cut;
+* used in load balancing for parallel computing in order to minimize communication between processor nodes
+* divides the network into a predetermined number of parts, usually of approximately the same size, chosen such that the number of edges between groups is minimized;
+* works well in many of the applications for which it was originally intended but is less than ideal for finding community structure in general networks since it will find communities regardless of whether they are implicit in the structure, and it will find only a fixed number of them;
 
-* **[Hierarchical clustering](https://en.wikipedia.org/wiki/Community_structure#Hierarchical_clustering)**
+**[Hierarchical clustering](https://en.wikipedia.org/wiki/Community_structure#Hierarchical_clustering)**
 
-    * a similarity measure is defined which quantifies some (usually topological) type of similarity between node pairs;
-    * commonly used measures include the cosine similarity, the Jaccard index, and the Hamming distance between rows of the adjacency matrix;
-    * similar nodes are grouped into communities according to this measure;
-    * several common schemes for performing the grouping, the two simplest being single-linkage and complete linkage clustering;
-    * **single-linkage clustering**: two groups are considered separate communities if and only if all pairs of nodes in different groups have similarity lower than a given threshold;
-    * **complete linkage clustering**: all nodes within every group have similarity greater than a threshold;
-    * novel approach involves the use of various similarity or dissimilarity measures, combined through convex sums, which has greatly improved the performance of this kind of methodology;
+* a similarity measure is defined which quantifies some (usually topological) type of similarity between node pairs;
+* commonly used measures include the cosine similarity, the Jaccard index, and the Hamming distance between rows of the adjacency matrix;
+* similar nodes are grouped into communities according to this measure
+* several common schemes for performing the grouping, the two simplest being single-linkage and complete linkage clustering;
+* **single-linkage clustering**: two groups are considered separate communities if and only if all pairs of nodes in different groups have similarity lower than a given threshold;
+* **complete linkage clustering**: all nodes within every group have similarity greater than a threshold;
+* novel approach involves the use of various similarity or dissimilarity measures, combined through convex sums, which has greatly improved the performance of this kind of methodology;
 
-* **[Girvan–Newman algorithm](https://en.wikipedia.org/wiki/Community_structure#Girvan.E2.80.93Newman_algorithm)**
+**[Girvan–Newman algorithm](https://en.wikipedia.org/wiki/Community_structure#Girvan.E2.80.93Newman_algorithm)**
 
-    * identifies edges in a network that lie between communities and then removes them, leaving behind just the communities themselves;
-    * identification is performed by employing the graph-theoretic measure betweenness centrality, which assigns a number to each edge which is large if the edge lies "between" many pairs of nodes;
-    * returns results of reasonable quality and is popular because it has been implemented in a number of standard software packages;
-    * it also runs slowly, taking time O(*m<sup>2</sup>n*) on a network of *n* vertices and *m* edges, making it impractical for networks of more than a few thousand nodes;
+* identifies edges in a network that lie between communities and then removes them, leaving behind just the communities themselves;
+* identification is performed by employing the graph-theoretic measure betweenness centrality, which assigns a number to each edge which is large if the edge lies "between" many pairs of nodes;
+* returns results of reasonable quality and is popular because it has been implemented in a number of standard software packages;
+* it also runs slowly, taking time O(*m<sup>2</sup>n*) on a network of *n* vertices and *m* edges, making it impractical for networks of more than a few thousand nodes;
 
-* **[Modularity maximization](https://en.wikipedia.org/wiki/Community_structure#Modularity_maximization)**
+**[Modularity maximization](https://en.wikipedia.org/wiki/Community_structure#Modularity_maximization)**
 
-    * uses the Modularity benefit function;
-    * modularity measures the quality of a particular division of a network into communities;
-    * detects communities by searching over possible divisions of a network for one or more that have particularly high modularity;
-    * exhaustive search over all possible divisions is usually intractable, practical algorithms are based on approximate optimization methods such as greedy algorithms, simulated annealing, or spectral optimization, with different approaches offering different balances between speed and accuracy;
-    * a popular modularity maximization approach is the Louvain method, which iteratively optimizes local communities until global modularity can no longer be improved given perturbations to the current community state;
-   * currently, the best modularity maximization algorithm (winner of the 10th DIMACS Implementation Challenge) is an iterative ensemble algorithm;
-   * usefulness of modularity optimization is questionable, as it has been shown that modularity optimization often fails to detect clusters smaller than some scale, depending on the size of the network (resolution limit);
-   * on the other hand the landscape of modularity values is characterized by a huge degeneracy of partitions with high modularity, close to the absolute maximum, which may be very different from each other;
+* uses the Modularity benefit function;
+* modularity measures the quality of a particular division of a network into communities;
+* detects communities by searching over possible divisions of a network for one or more that have particularly high modularity;
+* exhaustive search over all possible divisions is usually intractable, practical algorithms are based on approximate optimization methods such as greedy algorithms, simulated annealing, or spectral optimization, with different approaches offering different balances between speed and accuracy;
+* a popular modularity maximization approach is the Louvain method, which iteratively optimizes local communities until global modularity can no longer be improved given perturbations to the current community state;
+* currently, the best modularity maximization algorithm (winner of the 10th DIMACS Implementation Challenge) is an iterative ensemble algorithm;
+* usefulness of modularity optimization is questionable, as it has been shown that modularity optimization often fails to detect clusters smaller than some scale, depending on the size of the network (resolution limit);
+* on the other hand the landscape of modularity values is characterized by a huge degeneracy of partitions with high modularity, close to the absolute maximum, which may be very different from each other;
 
-* **[Statistical inference](https://en.wikipedia.org/wiki/Community_structure#Statistical_inference)**
+**[Statistical inference](https://en.wikipedia.org/wiki/Community_structure#Statistical_inference)**
 
-    * attempts to fit a generative model to the network data, which encodes the community structure;
-    * overall advantage of this approach compared to the alternatives is its more principled nature, and the capacity to inherently address issues of statistical significance;
-    * most methods in the literature are based on the stochastic block model as well as variants including mixed membership, degree-correction and hierarchical structures;
-    * model selection can be performed using principled approaches such as minimum description length and Bayesian model selection;
-    * currently many algorithms exist to perform efficient inference of stochastic block models, including belief propagation and agglomerative Monte Carlo;
-    * differently from approaches which attempt to cluster the network given an ad-hoc quality function, this class of methods is based on generative models which not only serve as a description of the large-scale structure of the network, but also can be used to generalize the data, and predict the occurrence of missing or spurious links in the network;
+* attempts to fit a generative model to the network data, which encodes the community structure;
+* overall advantage of this approach compared to the alternatives is its more principled nature, and the capacity to inherently address issues of statistical significance;
+* most methods in the literature are based on the stochastic block model as well as variants including mixed membership, degree-correction and hierarchical structures;
+* model selection can be performed using principled approaches such as minimum description length and Bayesian model selection;
+* currently many algorithms exist to perform efficient inference of stochastic block models, including belief propagation and agglomerative Monte Carlo;
+* differently from approaches which attempt to cluster the network given an ad-hoc quality function, this class of methods is based on generative models which not only serve as a description of the large-scale structure of the network, but also can be used to generalize the data, and predict the occurrence of missing or spurious links in the network;
 
-* **[Clique based methods](https://en.wikipedia.org/wiki/Community_structure#Clique_based_methods)**
+**[Clique based methods](https://en.wikipedia.org/wiki/Community_structure#Clique_based_methods)**
 
-    * cliques are subgraphs in which every node is connected to every other node in the clique;
-    * as nodes can not be more tightly connected than this, it is not surprising that there are many approaches to community detection in networks based on the detection of cliques in a graph and the analysis of how these overlap;
-    * as a node can be a member of more than one clique, a node can be a member of more than one community in these methods giving an overlapping community structure;
-    * one approach is to find the maximal cliques, that is find the cliques which are not the subgraph of any other clique;
-    * the classic algorithm to find these is the Bron-Kerbosch algorithm;
-    * the overlap of these can be used to define communities in several ways;
-    * the simplest is to consider only maximal cliques bigger than a minimum size (number of nodes);
-    * the union of these cliques then defines a subgraph whose components (disconnected parts) then define communities;
-    * the alternative approach to is to use cliques of fixed size, *k*;
-    * the overlap of these can be used to define a type of k-regular hypergraph or a structure which is a generalisation of the line graph (the case when *k*=2) known as a **Clique graph**;
+* cliques are subgraphs in which every node is connected to every other node in the clique;
+* as nodes can not be more tightly connected than this, it is not surprising that there are many approaches to community detection in networks based on the detection of cliques in a graph and the analysis of how these overlap;
+* as a node can be a member of more than one clique, a node can be a member of more than one community in these methods giving an overlapping community structure;
+* one approach is to find the maximal cliques, that is find the cliques which are not the subgraph of any other clique;
+* the classic algorithm to find these is the Bron-Kerbosch algorithm;
+* the overlap of these can be used to define communities in several ways;
+* the simplest is to consider only maximal cliques bigger than a minimum size (number of nodes);
+* the union of these cliques then defines a subgraph whose components (disconnected parts) then define communities;
+* the alternative approach to is to use cliques of fixed size, *k*;
+* the overlap of these can be used to define a type of k-regular hypergraph or a structure which is a generalisation of the line graph (the case when *k*=2) known as a **Clique graph**;
 
 #### Testing methods of finding communities algorithms
 
@@ -104,7 +104,7 @@ The evaluation of algorithms, to detect which are better at detecting community 
 * at the end, the network reaches a point where it is essentially random;
 * this kind of benchmark may be called "open";
 * the performance on these benchmarks is evaluated by measures such as normalized mutual information or variation of information;
-* they compare the solution obtained by an algorithm with the original community structure, evaluating the similarity of both partitions.
+* they compare the solution obtained by an algorithm with the original community structure, evaluating the similarity of both partitions;
 
 ---
 
@@ -112,11 +112,11 @@ The evaluation of algorithms, to detect which are better at detecting community 
 
 #### Community Structure
 
-   A community (group, cluster, cohesive subgroups, modules) is a set of nodes between which the interactions are (relatively) frequent.
-   * **Community**: People in a group interact with each other more frequently than those outside the group
-   * friends of a friend are likely to be friends as well
-   * measured by clustering coefficient, density of connection among one's friends
-   * **Applications**: Recommendation based networks, Network Compression, Visualization of a huge network
+   A community (group, cluster, cohesive subgroups, modules) is a set of nodes between which the interactions are (relatively) frequent;
+   * **Community**: People in a group interact with each other more frequently than those outside the group;
+   * friends of a friend are likely to be friends as well;
+   * measured by clustering coefficient, density of connection among one's friends;
+   * **Applications**: Recommendation based networks, Network Compression, Visualization of a huge network;
 
 #### Community Detection
 
@@ -124,38 +124,38 @@ Community Detection involves discovering groups in a network where individuals g
 
 Roughly, community detection methods can be divided into 4 categories (not exclusive):
 
-* **Node-Centric Community** each node is a group that satisfies certain properties
-    * cliques, k-cliques, k-clubs
-* **Group-Centric Community** consider the connections within a group as a whole, the group has to satisfy certain properties without zooming into node-level
-    * quasi-cliques
-* **Network-Centric Community** partition the whole network into several disjoint sets
-    * clustering based on vertex similarity
-    * latent space models, block models, spectral clustering, modularity maximization
-* **Hierarchy-Centric Community** construct a hierarchical structure of communities
-    * divisive clustering
-    * agglomerative clustering
+* **Node-Centric Community** - each node is a group that satisfies certain properties;
+    * cliques, k-cliques, k-clubs;
+* **Group-Centric Community** - consider the connections within a group as a whole, the group has to satisfy certain properties without zooming into node-level;
+    * quasi-cliques;
+* **Network-Centric Community** - partition the whole network into several disjoint sets;
+    * clustering based on vertex similarity;
+    * latent space models, block models, spectral clustering, modularity maximization;
+* **Hierarchy-Centric Community** - construct a hierarchical structure of communities;
+    * divisive clustering;
+    * agglomerative clustering;
 
-#### Community Evaluation
+#### Community Detection Evaluation
 
 * **For groups with clear definitions**
-    * e.g. cliques, k-cliques, k-clubs, quasi-cliques
-    * verify whether the extracted communities satisfy the definition
+    * e.g. cliques, k-cliques, k-clubs, quasi-cliques;
+    * verify whether the extracted communities satisfy the definition;
 * **For networks with ground truth information**
-    * normalized mutual information
-    * accuracy of pairwise community memberships
+    * normalized mutual information;
+    * accuracy of pairwise community memberships;
 * **For networks with semantics**
-    * networks come with semantic or attribute information of nodes or connections
-    * human subjects can verify whether the extracted communities are coherent
-    * evaluation is qualitative
-    * it is also intuitive and helps understand a community
+    * networks come with semantic or attribute information of nodes or connections;
+    * human subjects can verify whether the extracted communities are coherent;
+    * evaluation is qualitative;
+    * it is also intuitive and helps understand a community;
 * **For networks without ground truth or semantic information**
-    * this is the most common situation
-    * an option is to resort to cross-validation
+    * this is the most common situation;
+    * an option is to resort to cross-validation;
         * extract communities from a (training) network
-        * evaluate the quality of the community structure on a network constructed from a different date or based of a related type of interaction
-    * quantitative evaluation functions
-        * modularity
-        * block model approximation error
+        * evaluate the quality of the community structure on a network constructed from a different date or based of a related type of interaction;
+    * quantitative evaluation functions;
+        * modularity;
+        * block model approximation error;
 
 ---
 
