@@ -121,9 +121,9 @@ The evaluation of algorithms, to detect which are better at detecting community 
 
 #### Community Detection
 
-    Community Detection involves discovering groups in a network where individuals group memberships are not explicitly given.
+Community Detection involves discovering groups in a network where individuals group memberships are not explicitly given.
 
-    Roughly, community detection methods can be divided into 4 categories (not exclusive):
+Roughly, community detection methods can be divided into 4 categories (not exclusive):
 
     * **Node-Centric Community** each node is a group that satisfies certain properties
         * cliques, k-cliques, k-clubs
