@@ -125,14 +125,14 @@ The evaluation of algorithms, to detect which are better at detecting community 
 
     Roughly, community detection methods can be divided into 4 categories (not exclusive):
 
-    * **Node-Centric Community**: each node is a group that satisfies certain properties
+    * **Node-Centric Community** each node is a group that satisfies certain properties
         * cliques, k-cliques, k-clubs
-    * **Group-Centric Community**: consider the connections within a group as a whole, the group has to satisfy certain properties without zooming into node-level
+    * **Group-Centric Community** consider the connections within a group as a whole, the group has to satisfy certain properties without zooming into node-level
         * quasi-cliques
-    * **Network-Centric Community**: partition the whole network into several disjoint sets
+    * **Network-Centric Community** partition the whole network into several disjoint sets
         * clustering based on vertex similarity
         * latent space models, block models, spectral clustering, modularity maximization
-    * **Hierarchy-Centric Community**: construct a hierarchical structure of communities
+    * **Hierarchy-Centric Community** construct a hierarchical structure of communities
         * divisive clustering
         * agglomerative clustering
 
