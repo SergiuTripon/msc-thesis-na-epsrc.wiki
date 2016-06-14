@@ -40,7 +40,11 @@ Finds the community structure of the network according to the Infomap method of 
 
 #####Description
 
-A naive implementation of Newman's eigenvector community structure detection. This function splits the network into two components according to the leading eigenvector of the modularity matrix and then recursively takes the given number of steps by splitting the communities as individual networks. This is not the correct way, however, see the reference for explanation. Consider using the correct **community_leading_eigenvector** method instead.
+A naive implementation of Newman's eigenvector community structure detection.
+
+This function splits the network into two components according to the leading eigenvector of the modularity matrix and then recursively takes the given number of steps by splitting the communities as individual networks. 
+
+This is not the correct way, however, see the reference for explanation. Consider using the correct **community_leading_eigenvector** method instead.
 
 #####Reference
 
@@ -65,7 +69,11 @@ Newman's leading eigenvector method for detecting community structure. This is t
 
 #####Description
 
-Finds the community structure of the graph according to the label propagation method of Raghavan et al. Initially, each vertex is assigned a different label. After that, each vertex chooses the dominant label in its neighbourhood in each iteration. Ties are broken randomly and the order in which the vertices are updated is randomized before every iteration. The algorithm ends when vertices reach a consensus. Note that since ties are broken randomly, there is no guarantee that the algorithm returns the same community structure after each run. In fact, they frequently differ. See the paper of Raghavan et al on how to come up with an aggregated community structure.
+Finds the community structure of the graph according to the label propagation method of Raghavan et al.
+
+Initially, each vertex is assigned a different label. After that, each vertex chooses the dominant label in its neighbourhood in each iteration. Ties are broken randomly and the order in which the vertices are updated is randomized before every iteration. The algorithm ends when vertices reach a consensus. Note that since ties are broken randomly, there is no guarantee that the algorithm returns the same community structure after each run. In fact, they frequently differ.
+
+See the paper of Raghavan et al on how to come up with an aggregated community structure.
 
 #####Reference
 
@@ -88,7 +96,6 @@ This algorithm is said to run almost in linear time on sparse graphs.
 * VD Blondel, J-L Guillaume, R Lambiotte and E Lefebvre: Fast unfolding of community hierarchies in large networks, J Stat Mech P10008 (2008), [http://arxiv.org/abs/0803.0476](http://arxiv.org/abs/0803.0476)
 
 ---
-
 
 ####[community_optimal_modularity](http://igraph.org/python/doc/igraph.Graph-class.html#community_optimal_modularity)
 
