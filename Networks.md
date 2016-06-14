@@ -93,8 +93,8 @@ Therefore, by comparing the grants from each research areas and keeping note of 
 **EPSRC Tree**
 
 * Organisations
-        * Departments
-            * Grants
+    * Departments
+        * Grants
 
 ---
 
@@ -103,4 +103,4 @@ Therefore, by comparing the grants from each research areas and keeping note of 
 **EPSRC Tree**
 
 * Partners
-        * Grants
+    * Grants
