@@ -12,3 +12,12 @@ Therefore, by comparing the grants from each research areas and keeping note of 
 
 * **Nodes**: 118 (116 that have at least one edge, 2 nodes have no edges to other nodes)
 * **Edges**: 1495
+* **Average Degree**: 25.339
+* **Average Weighted Degree**: 101.356
+* **Network Diameter**: 4
+* **Average path length**: 1.885
+* **Graph Density**: 0.217
+* **Modularity**: 0.493
+* **Number of Communities**: 7
+* **Average Clustering Coefficient**: 0.526
+* **Total triangles**: 6795
