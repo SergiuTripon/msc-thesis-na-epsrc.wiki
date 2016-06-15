@@ -12,17 +12,17 @@ EPSRC provides both its current research areas and research topics. The number o
 
 By revealing and analysing the communities in the topic-based network, I believe that it would provide a better understanding of how one would proceed to categorise the topics within a research area.
 
-* create the research topic-based network
+* **create the research topic-based network**
     * apply several community detection algorithms to the created network
     * format the retrieved communities for analysis
     * plot retrieved communities for analysis
     * analyse community structure through both the obtained data and visualisation
-* create the research area-based network
+* **create the research area-based network**
     * apply several community detection algorithms to the created network
     * format the retrieved communities for analysis
     * plot retrieved communities for analysis
     * analyse community structure through both the obtained data and visualisation
-* analyse the correlation between the research topic-based and area-based communities
+* **analyse the correlation between the research topic-based and area-based communities**
 
 ##### Community Detection in EPSRC's researcher-based network
 
@@ -37,7 +37,7 @@ The researcher-based network can be constructed in a number of ways:
     * draw an edge between researchers if they share the same research topic;
     * the edge weight is represented by the number of topics two research share;
 
-##### Other Potential Networks
+#### Other Potential Networks
 
 ---
 
