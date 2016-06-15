@@ -498,16 +498,15 @@ identified. Donetti and Muñoz focused on the eigenvectors of the Laplacian matr
 
 * **Expectation-maximization algorithm by Newman and Leicht**
 
-Here Bayesian inference is used to deduce the best fit of a given model to the data
+    Here Bayesian inference is used to deduce the best fit of a given model to the data
 represented by the actual graph structure. The goodness of the fit is expressed by a likelihood
 that is maximized by means of the expectation-maximization technique [40].
 
-This leads to a system of self-consistent equations, that can be solved by iteration starting from suitable initial conditions. The equations can be solved rather quickly and fairly large systems can be analyzed in this way (up until 10<sup>6</sup> nodes).
+    This leads to a system of self-consistent equations, that can be solved by iteration starting from suitable initial conditions. The equations can be solved rather quickly and fairly large systems can be analyzed in this way (up until 10<sup>6</sup> nodes).
 
-A nice feature of the method is that it finds the most relevant group structure of the graph, whether the groups are communities or not (in graphs with multipartite structure the classes are rather anti-communities, as there are very few links inside the groups).
+    A nice feature of the method is that it finds the most relevant group structure of the graph, whether the groups are communities or not (in graphs with multipartite structure the classes are rather anti-communities, as there are very few links inside the groups).
 
-A drawback of the method is the fact that one needs to feed the number of groups, which is usually not known a
-*priori*. In the following we will refer to the method as **EM**.
+    A drawback of the method is the fact that one needs to feed the number of groups, which is usually not known a *priori*. In the following we will refer to the method as **EM**.
 
 * **Potts model approach by Ronhovde and Nussinov**
 
