@@ -1,5 +1,22 @@
 ### Contents
 
+* Networks
+    * Main Networks
+        * Community Detection in EPSRC's Research topic-based and area-based networks
+        * Community Detection in EPSRC's researcher-based network
+    * Other Potential Networks
+* Community Detection Methods
+    * Infomap
+    * Girvan-Newman
+* Tools
+    * Analysis Tools
+        * iGraph
+        * NetworkX
+        * Stanford SNAP
+    * Visualisation Tools
+        * Gephi
+        * Graphistry
+
 ---
 
 ### Networks
@@ -51,13 +68,13 @@ The researcher-based network can be constructed in a number of ways:
 
 ### Tools
 
-#### Analysis
+#### Analysis Tools
 
 ##### iGraph
 ##### NetworkX
 ##### Stanford SNAP
 
-#### Visualisation
+#### Visualisation Tools
 
 ##### Gephi
 ##### Graphistry
