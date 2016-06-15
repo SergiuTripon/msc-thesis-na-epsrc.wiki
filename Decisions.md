@@ -43,6 +43,21 @@ The researcher-based network can be constructed in a number of ways:
 
 ### Community detection methods
 
+#### Infomap
+
+#### Girvan-Newman
+
 ---
 
 ### Tools
+
+#### Analysis
+
+##### iGraph
+##### NetworkX
+##### Stanford SNAP
+
+#### Visualisation
+
+##### Gephi
+##### Graphistry
