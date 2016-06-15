@@ -27,6 +27,8 @@
         * [Tests on the LFR benchmark](#user-content-tests-on-the-lfr-benchmark)
         * [Summary](#user-content-summary)
 
+---
+
 ### Overview
 
 A network is said to have **community structure** if the nodes of the network can be easily grouped into (potentially overlapping) sets of nodes such that each set of nodes is densely connected internally.
