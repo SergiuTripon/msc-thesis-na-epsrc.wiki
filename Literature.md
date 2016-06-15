@@ -1,6 +1,6 @@
 ###Contents
 
-* **[Overview](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-overview)**
+* **[Overview](#user-content-overview)**
     * [Properties](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-properties)
     * [Applications](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-applications)
     * [Algorithms for finding communities](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-algorithms-for-finding-communities)
