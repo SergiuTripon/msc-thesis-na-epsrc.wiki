@@ -26,6 +26,7 @@
         * [Tests on the GN benchmark](#user-content-tests-on-the-gn-benchmark)
         * [Tests on the LFR benchmark](#user-content-tests-on-the-lfr-benchmark)
         * [Summary](#user-content-summary)
+    * [Empirical Comparison of Algorithms for Network Community Detection (2010)](#user-content-empirical-comparison-of-algorithms-for-network-community-detection-2010)
 
 ---
 
@@ -701,10 +702,10 @@ Good methods must be able to understand when a network has no communities, a fla
 
 There is actually a hierarchical version of the GN benchmark, not yet one of the LFR benchmark, which is sorely needed. Methods to find communities in multipartite graphs have yet to be tested as well.
 
-#### Empirical Comparison of Algorithms for Network Community Detection
+#### Empirical Comparison of Algorithms for Network Community Detection (Leskovec et al., 2010)
 
-#### Qualitative Comparison of Community Detection Algorithms
+#### Qualitative Comparison of Community Detection Algorithms (Orman et al.)
 
-#### A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network
+#### A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network (Choudhary et al., 2014)
 
-#### A Comparison of Community Detection Algorithms on Artificial Networks
+#### A Comparison of Community Detection Algorithms on Artificial Networks (Orman et al., 2009)
