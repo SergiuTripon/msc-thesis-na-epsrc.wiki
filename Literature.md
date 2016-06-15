@@ -306,9 +306,13 @@ communities, with P<sub>out</sub> \< P<sub>in</sub>. The probabilities were chos
 
 #### Finding and evaluating community structure in networks
 
+Similar to **Community structure in social and biological networks** above.
+
 #### Topic-oriented community detection of rating-based social networks
 
-#### Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media (not sure if useful)
+#### Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media
+
+Uncertain whether this paper is useful or not.
 
 ---
 
