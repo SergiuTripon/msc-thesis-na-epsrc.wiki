@@ -58,6 +58,7 @@ The researcher-based network can be constructed in a number of ways:
 #### Other Potential Networks
 
 ##### Community Detection in EPSRC's organisation-based network
+##### Community Detection in EPSRC's region-based network
 
 ---
 
