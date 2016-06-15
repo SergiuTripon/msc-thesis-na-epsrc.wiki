@@ -582,12 +582,7 @@ Most methods perform rather well, although all of them start to fail much earlie
 
 #####Tests on the LFR benchmark
 
-The following input parameters are the same for all benchmark graphs used: 
-
-* the average degree is 20;
-* the maximum degree 50;
-* the exponent of the degree distribution is −2;
-* the exponent of the community size distribution is −1;
+The following input parameters are the same for all benchmark graphs used: the average degree is 20, the maximum degree 50, the exponent of the degree distribution is −2 and that of the community size distribution is −1.
 
 * **Undirected and unweighted graphs**
 
