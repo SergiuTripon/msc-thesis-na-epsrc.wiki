@@ -4,7 +4,7 @@
     * [Properties](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-properties)
     * [Applications](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-applications)
     * [Algorithms for finding communities](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-algorithms-for-finding-communities)
-    * Testing methods of finding communities algorithms(https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-testing-methods-of-finding-communities-algorithms)
+    * [Testing methods of finding communities algorithms](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-testing-methods-of-finding-communities-algorithms)
 * **[Community Detection and Mining in Social Media Class](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-detection-and-mining-in-social-media-class)**
     * Community Structure
     * Community Detection
