@@ -403,8 +403,8 @@ Uncertain whether this paper is useful or not.
 
 #### Community detection algorithms: a comparative analysis
 
-**Year**: 2010
-**Authors**: Andrea Lancichinetti and Santo Fortunato
+* **Year**: 2010
+* **Authors**: Andrea Lancichinetti and Santo Fortunato
 
 Many methods have been developed, using tools and techniques from disciplines like physics, biology, applied mathematics, computer and social sciences.
 
