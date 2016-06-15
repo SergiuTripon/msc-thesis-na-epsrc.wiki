@@ -9,14 +9,12 @@
     * Community Structure
     * Community Detection
     * Community Detection Evaluation
-
 * [Community Detection]()
     * Community structure in social and biological networks
         * Detecting Community Structure
         * Edge "Betweenness" and Community Structure
         * Tests of the Method
         * Applications
-
 * [Finding and evaluating community structure in networks]()
 * [Topic-oriented community detection of rating-based social networks]()
 * [Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media]()
