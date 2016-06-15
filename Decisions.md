@@ -1,14 +1,14 @@
 ### Contents
 
-* Networks
+* **Networks**
     * Main Networks
         * Community Detection in EPSRC's Research topic-based and area-based networks
         * Community Detection in EPSRC's researcher-based network
     * Other Potential Networks
-* Community Detection Methods
+* **Community Detection Methods**
     * Infomap
     * Girvan-Newman
-* Tools
+* **Tools**
     * Analysis Tools
         * iGraph
         * NetworkX
