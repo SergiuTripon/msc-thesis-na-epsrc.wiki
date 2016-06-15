@@ -17,7 +17,7 @@
         * [Applications](#user-content-applications-1)
     * [Finding and evaluating community structure in networks](#user-content-finding-and-evaluating-community-structure-in-networks)
     * [Topic-oriented community detection of rating-based social networks](#user-content-topic-oriented-community-detection-of-rating-based-social-networks)
-    * [Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media](#user-content-social-features-of-online-networks-the-strength-of-intermediary-ties-in-online-social-media-not-sure-if-useful)
+    * [Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media](#user-content-social-features-of-online-networks-the-strength-of-intermediary-ties-in-online-social-media)
 * **[Comparison of Community Detection methods](#user-content-comparison-of-community-detection-methods)**
     * [Community detection algorithms: a comparative analysis](#user-content-community-detection-algorithms-a-comparative-analysis)
         * [GN (Girvan and Newman) benchmark](#user-content-gn-girvan-and-newman-benchmark)
@@ -28,7 +28,7 @@
         * [Summary](#user-content-summary)
     * [Empirical Comparison of Algorithms for Network Community Detection](#user-content-empirical-comparison-of-algorithms-for-network-community-detection)
     * [Qualitative Comparison of Community Detection Algorithms](#user-content-qualitative-comparison-of-community-detection-algorithms)
-    * [A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network](user-content-a-comparative-study-of-various-frameworks-for-community-detection-in-dynamic-social-network-choudhary)
+    * [A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network](#user-content-a-comparative-study-of-various-frameworks-for-community-detection-in-dynamic-social-network-choudhary)
     * [A Comparison of Community Detection Algorithms on Artificial Networks](#user-content-a-comparison-of-community-detection-algorithms-on-artificial-networks)
 
 ---
@@ -403,6 +403,9 @@ Uncertain whether this paper is useful or not.
 
 #### Community detection algorithms: a comparative analysis
 
+**Year**: 2010
+**Authors**: Andrea Lancichinetti and Santo Fortunato
+
 Many methods have been developed, using tools and techniques from disciplines like physics, biology, applied mathematics, computer and social sciences.
 
 However, it is still not clear which algorithms are reliable and shall be used in applications. The question of the reliability itself is tricky, as it requires shared definitions of community and partition which are, at present, still missing.
@@ -715,16 +718,28 @@ There is actually a hierarchical version of the GN benchmark, not yet one of the
 
 #### Empirical Comparison of Algorithms for Network Community Detection
 
+**Year**: 2010
+**Authors**: Jure Leskovec, Kevin J. Lang and Michael W. Mahoney
+
 [Go to top](#user-content-contents)
 
 #### Qualitative Comparison of Community Detection Algorithms
+
+**Year**: N/A
+**Authors**: Günce Keziban Orman, Vincent Labatut, Hocine Cherifi
 
 [Go to top](#user-content-contents)
 
 #### A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network
 
+**Year**: 2014
+**Authors**: Atul S Choudhary, Sunil S Mhamane
+
 [Go to top](#user-content-contents)
 
 #### A Comparison of Community Detection Algorithms on Artificial Networks
+
+**Year**: 2009
+**Authors**: Günce Keziban Orman, Vincent Labatut
 
 [Go to top](#user-content-contents)
