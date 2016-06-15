@@ -21,7 +21,7 @@
 * **[Project partner-based network](#user-content-project-partner-based-network)**
     * [Research Tree](#user-content-epsrc-tree-8)
 * **[Researcher-based network](#user-content-researcher-based-network)**
-    * [Research Tree](#user-content-epsrc-tree-9)]
+    * [Research Tree](#user-content-epsrc-tree-9)
 
 ---
 
