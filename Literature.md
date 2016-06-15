@@ -1,3 +1,7 @@
+###Contents
+
+* [Overview](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-overview)
+
 ### Overview
 
 A network is said to have **community structure** if the nodes of the network can be easily grouped into (potentially overlapping) sets of nodes such that each set of nodes is densely connected internally.
