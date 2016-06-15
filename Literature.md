@@ -17,8 +17,8 @@
         * [Applications](#user-content-applications-1)
     * [Finding and evaluating community structure in networks](#user-content-finding-and-evaluating-community-structure-in-networks)
     * [Topic-oriented community detection of rating-based social networks](#user-content-topic-oriented-community-detection-of-rating-based-social-networks)
-    * [Community Detection in Networks using Graph Distance](#user-content-community-detection-in-networks-using-graph-distance)
-    * [Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media](#user-content-social-features-of-online-networks-the-strength-of-intermediary-ties-in-online-social-media)
+        * [Topic-oriented community detection in a social network](#user-content-topic-oriented-community-detection-in-a-social-network)
+        * [Experiment and analysis](#user-content-experiment-and-analysis) 
 * **[Comparison of Community Detection methods](#user-content-comparison-of-community-detection-methods)**
     * [Community detection algorithms: a comparative analysis](#user-content-community-detection-algorithms-a-comparative-analysis)
         * [GN (Girvan and Newman) benchmark](#user-content-gn-girvan-and-newman-benchmark)
@@ -27,10 +27,6 @@
         * [Tests on the GN benchmark](#user-content-tests-on-the-gn-benchmark)
         * [Tests on the LFR benchmark](#user-content-tests-on-the-lfr-benchmark)
         * [Summary](#user-content-summary)
-    * [Empirical Comparison of Algorithms for Network Community Detection](#user-content-empirical-comparison-of-algorithms-for-network-community-detection)
-    * [Qualitative Comparison of Community Detection Algorithms](#user-content-qualitative-comparison-of-community-detection-algorithms)
-    * [A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network](#user-content-a-comparative-study-of-various-frameworks-for-community-detection-in-dynamic-social-network-choudhary)
-    * [A Comparison of Community Detection Algorithms on Artificial Networks](#user-content-a-comparison-of-community-detection-algorithms-on-artificial-networks)
 
 ---
 
@@ -399,22 +395,6 @@ social objects they are involved in;
 
 [Go to top](#user-content-contents)
 
-#### Community Detection in Networks using Graph Distance
-
-* **Year**: 2013
-* **Authors**: Sharmodeep Bhattacharyya, Peter J. Bickel
-
-[Go to top](#user-content-contents)
-
-#### Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media
-
-* **Year**: 2012
-* **Authors**: Przemyslaw A. Grabowicz, José J. Ramasco, Esteban Moro, Josep M. Pujol, Victor M. Eguiluz
-
-Uncertain whether this paper is useful or not.
-
-[Go to top](#user-content-contents)
-
 ---
 
 ### Comparison of Community Detection methods
@@ -731,33 +711,5 @@ Another important remark is in order. Our whole analysis has made use of graphs 
 Good methods must be able to understand when a network has no communities, a flat or a hierarchical community structure. For an analysis of this kind we would need hierarchical benchmarks.
 
 There is actually a hierarchical version of the GN benchmark, not yet one of the LFR benchmark, which is sorely needed. Methods to find communities in multipartite graphs have yet to be tested as well.
-
-[Go to top](#user-content-contents)
-
-#### Empirical Comparison of Algorithms for Network Community Detection
-
-* **Year**: 2010
-* **Authors**: Jure Leskovec, Kevin J. Lang and Michael W. Mahoney
-
-[Go to top](#user-content-contents)
-
-#### Qualitative Comparison of Community Detection Algorithms
-
-* **Year**: N/A
-* **Authors**: Günce Keziban Orman, Vincent Labatut, Hocine Cherifi
-
-[Go to top](#user-content-contents)
-
-#### A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network
-
-* **Year**: 2014
-* **Authors**: Atul S Choudhary, Sunil S Mhamane
-
-[Go to top](#user-content-contents)
-
-#### A Comparison of Community Detection Algorithms on Artificial Networks
-
-* **Year**: 2009
-* **Authors**: Günce Keziban Orman, Vincent Labatut
 
 [Go to top](#user-content-contents)
