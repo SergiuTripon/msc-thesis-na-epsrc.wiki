@@ -2,12 +2,13 @@
 
 * **[iGraph](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-igraph)**
     * [Functions related to communities](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-functions-related-to-communities)
-* [NetworkX](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-networkx)
-* [Stanford SNAP](https://github.com/snap-stanford/snap-python)
-* [Gephi](https://gephi.org/)
-* [Graphistry](https://github.com/graphistry/pygraphistry)
+* **[NetworkX](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-networkx)**
+* **[Stanford SNAP](https://github.com/snap-stanford/snap-python)**
+* **[Gephi](https://gephi.org/)**
+* **[Graphistry](https://github.com/graphistry/pygraphistry)**
 
 ---
+
 ###[iGraph](http://igraph.org/python/)
 
 ####Functions related to communities
@@ -26,8 +27,6 @@
 
     * A Clauset, MEJ Newman and C Moore: Finding community structure in very large networks. Phys Rev E 70, 066111 (2004).
 
----
-
 * **[community_infomap](http://igraph.org/python/doc/igraph.Graph-class.html#community_infomap)**
 
     **Description**
@@ -38,8 +37,6 @@
 
     * M. Rosvall and C. T. Bergstrom: Maps of information flow reveal community structure in complex networks, PNAS 105, 1118 (2008). [http://dx.doi.org/10.1073/pnas.0706851105](http://dx.doi.org/10.1073/pnas.0706851105), [http://arxiv.org/abs/0707.0609](http://arxiv.org/abs/0707.0609);
     * M. Rosvall, D. Axelsson, and C. T. Bergstrom: The map equation, Eur. Phys. J. Special Topics 178, 13 (2009). [http://dx.doi.org/10.1140/epjst/e2010-01179-1](http://dx.doi.org/10.1140/epjst/e2010-01179-1), [http://arxiv.org/abs/0906.1405](http://arxiv.org/abs/0906.1405);
-
----
 
 * **[community_leading_eigenvector_naive](http://igraph.org/python/doc/igraph.Graph-class.html#community_leading_eigenvector_naive)**
 
@@ -55,8 +52,6 @@
 
     * MEJ Newman: Finding community structure in networks using the eigenvectors of matrices, arXiv:physics/0605087
 
----
-
 * **[community_leading_eigenvector](http://igraph.org/python/doc/igraph.Graph-class.html#community_leading_eigenvector)**
 
     **Description**
@@ -66,8 +61,6 @@
     **Reference**
 
     * MEJ Newman: Finding community structure in networks using the eigenvectors of matrices, arXiv:physics/0605087
-
----
 
 * **[community_label_propagation](http://igraph.org/python/doc/igraph.Graph-class.html#community_label_propagation)**
 
@@ -83,8 +76,6 @@
 
     * Raghavan, U.N. and Albert, R. and Kumara, S. Near linear time algorithm to detect community structures in large-scale networks. Phys Rev E 76:036106, 2007. [http://arxiv.org/abs/0709.2938](http://arxiv.org/abs/0709.2938).
 
----
-
 * **[community_multilevel](http://igraph.org/python/doc/igraph.Graph-class.html#community_multilevel)**
 
     **Description**
@@ -99,8 +90,6 @@
 
     * VD Blondel, J-L Guillaume, R Lambiotte and E Lefebvre: Fast unfolding of community hierarchies in large networks, J Stat Mech P10008 (2008), [http://arxiv.org/abs/0803.0476](http://arxiv.org/abs/0803.0476)
 
----
-
 * **[community_optimal_modularity](http://igraph.org/python/doc/igraph.Graph-class.html#community_optimal_modularity)**
 
     **Description**
@@ -109,8 +98,6 @@
 
     This function uses the GNU Linear Programming Kit to solve a large integer optimization problem in order to find the optimal modularity score and the corresponding community structure, therefore it is unlikely to work for graphs larger than a few (less than a hundred) vertices. Consider using one of the heuristic approaches instead if you have such a large graph.
 
----
-
 * **[community_edge_betweenness](http://igraph.org/python/doc/igraph.Graph-class.html#community_edge_betweenness)**
 
     **Description**
@@ -118,8 +105,6 @@
     Community structure based on the betweenness of the edges in the network.
 
     The idea is that the betweenness of the edges connecting two communities is typically high, as many of the shortest paths between nodes in separate communities go through them. So we gradually remove the edge with the highest betweenness and recalculate the betweennesses after every removal. This way sooner or later the network falls of to separate components. The result of the clustering will be represented by a dendrogram.
-
----
 
 * **[community_spinglass](http://igraph.org/python/doc/igraph.Graph-class.html#community_spinglass)**
 
@@ -131,8 +116,6 @@
 
     * Reichardt J and Bornholdt S: Statistical mechanics of community detection. Phys Rev E 74:016110 (2006). [http://arxiv.org/abs/cond-mat/0603718](http://arxiv.org/abs/cond-mat/0603718).
 * Traag VA and Bruggeman J: Community detection in networks with positive and negative links. Phys Rev E 80:036115 (2009). [http://arxiv.org/abs/0811.2329](http://arxiv.org/abs/0811.2329).
-
----
 
 * **[community_walktrap](http://igraph.org/python/doc/igraph.Graph-class.html#community_walktrap)**
 
@@ -152,4 +135,72 @@
 
 ####Functions related to communities
 
-* **[]()**
+* **[kernighan_lin_bisection](http://networkx.readthedocs.io/en/latest/reference/generated/networkx.algorithms.community.kernighan_lin.kernighan_lin_bisection.html#networkx.algorithms.community.kernighan_lin.kernighan_lin_bisection)**
+
+    **Description**
+
+    Partition a graph into two blocks using the Kernighan–Lin algorithm.
+
+    This algorithm paritions a network into two sets by iteratively swapping pairs of nodes to reduce the edge cut between the two sets.
+
+    **Reference**
+
+    * Kernighan, B. W.; Lin, Shen (1970). “An efficient heuristic procedure for partitioning graphs.” Bell Systems Technical Journal 49: 291–307. Oxford University Press 2011.
+
+* **[k_clique_communities](http://networkx.readthedocs.io/en/latest/reference/generated/networkx.algorithms.community.kclique.k_clique_communities.html#networkx.algorithms.community.kclique.k_clique_communities)**
+
+    **Description**
+
+    Find k-clique communities in graph using the percolation method.
+
+    A k-clique community is the union of all cliques of size k that can be reached through adjacent (sharing k-1 nodes) k-cliques.
+
+    **Reference**
+
+    * Gergely Palla, Imre Derényi, Illés Farkas1, and Tamás Vicsek, Uncovering the overlapping community structure of complex networks in nature and society Nature 435, 814-818, 2005, doi:10.1038/nature03607
+
+* **[asyn_lpa_communities](http://networkx.readthedocs.io/en/latest/reference/generated/networkx.algorithms.community.asyn_lpa.asyn_lpa_communities.html#networkx.algorithms.community.asyn_lpa.asyn_lpa_communities)**
+
+    **Description**
+
+    Returns communities in G as detected by asynchronous label propagation.
+
+    The asynchronous label propagation algorithm is described in the reference. The algorithm is probabilistic and the found communities may vary on different executions.
+
+    The algorithm proceeds as follows. After initializing each node with a unique label, the algorithm repeatedly sets the label of a node to be the label that appears most frequently among that nodes neighbors. The algorithm halts when each node has the label that appears most frequently among its neighbors. The algorithm is asynchronous because each node is updated without waiting for updates on the remaining nodes.
+
+    This generalized version of the algorithm in [1] accepts edge weights.
+
+    **Reference**
+
+    * Raghavan, Usha Nandini, Réka Albert, and Soundar Kumara. “Near linear time algorithm to detect community structures in large-scale networks.” Physical Review E 76.3 (2007): 036106.
+
+* **[coverage](http://networkx.readthedocs.io/en/latest/reference/generated/networkx.algorithms.community.quality.coverage.html#networkx.algorithms.community.quality.coverage)**
+
+    **Description**
+
+    Returns the coverage of a partition.
+
+    The coverage of a partition is the ratio of the number of intra-community edges to the total number of edges in the graph.
+
+    **Reference**
+
+    * Santo Fortunato. “Community Detection in Graphs”. Physical Reports, Volume 486, Issue 3–5 pp. 75–174 [http://arxiv.org/abs/0906.0612](http://arxiv.org/abs/0906.0612)
+
+* **[performance](http://networkx.readthedocs.io/en/latest/reference/generated/networkx.algorithms.community.quality.performance.html#networkx.algorithms.community.quality.performance)**
+
+    **Description**
+
+    Returns the performance of a partition.
+
+    The performance of a partition is the ratio of the number of intra-community edges plus inter-community non-edges with the total number of potential edges.
+
+    **Reference**
+
+    * Santo Fortunato. “Community Detection in Graphs”. Physical Reports, Volume 486, Issue 3–5 pp. 75–174 [http://arxiv.org/abs/0906.0612](http://arxiv.org/abs/0906.0612)
+
+* **[girvan_newman](http://networkx.readthedocs.io/en/latest/reference/generated/networkx.algorithms.community.centrality.girvan_newman.html#networkx.algorithms.community.centrality.girvan_newman)**
+
+    **Description**
+
+    Finds communities in a graph using the Girvan–Newman method.
