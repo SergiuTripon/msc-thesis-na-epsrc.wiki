@@ -18,6 +18,14 @@
     * [Finding and evaluating community structure in networks](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-finding-and-evaluating-community-structure-in-networks)
     * [Topic-oriented community detection of rating-based social networks](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-topic-oriented-community-detection-of-rating-based-social-networks)
     * [Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-social-features-of-online-networks-the-strength-of-intermediary-ties-in-online-social-media-not-sure-if-useful)
+* **[Comparison of Community Detection methods](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-comparison-of-community-detection-methods)**
+    * [Community detection algorithms: a comparative analysis (2010)](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-detection-algorithms-a-comparative-analysis-2010)
+        * [GN (Girvan and Newman) benchmark](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-gn-girvan-and-newman-benchmark)
+        * [LFR benchmark](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-lfr-benchmark)
+        * [The Algorithms](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-the-algorithms)
+        * [Tests on the GN benchmark](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-tests-on-the-gn-benchmark)
+        * [Tests on the LFR benchmark](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-tests-on-the-lfr-benchmark)
+        * [Summary](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-summary)
 
 ### Overview
 
@@ -414,7 +422,7 @@ Moreover, the LFR benchmark graphs can be built very quickly: the complexity of 
 
 #####The Algorithms
 
-* **Algorithm of Girvan and Newman**
+* **Algorithm of Girvan and Newman (GN)**
 
     It is the first algorithm of the modern age of community detection in graphs. It is a hierarchical divisive algorithm, in which links are iteratively removed based on the value of their betweenness, which expresses
 the number of shortest paths between pairs of nodes that pass through the link.
@@ -424,23 +432,23 @@ the number of shortest paths between pairs of nodes that pass through the link.
     The algorithm has a complexity *O(N<sup>3</sup>)* on a sparse graph. In the following we will refer to it
 as **GN**.
 
-* **Fast greedy modularity optimization by Clauset, Newman and Moore**
+* **Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)**
 
     This method is essentially a fast implementation of a previous technique proposed by Newman. Starting from a set of isolated nodes, the links of the original graph are iteratively added such to produce the largest possible increase of the modularity of Newman and Girvan at each step.
 
     The fast version of Clauset, Newman and Moore, which uses more efficient data structures, has a complexity of *O(N log<sup>2</sup> N)* on sparse graphs.
 
-* **Exhaustive modularity optimization via simulated annealing**
+* **Exhaustive modularity optimization via simulated annealing (simulated annealing)**
 
     The goal is the same as in the previous algorithm, but the precision of the final estimate of the maximum is far higher, due to the exhaustive optimization, at the expense of the computational speed. The latter cannot be expressed in closed form, as in the cases above, as it depends on the parameters used for the optimization. We will stick to the procedure used by Guimerá and Amaral.
 
-* **Fast modularity optimization by Blondel et al.**
+* **Fast modularity optimization by Blondel et al. (Blondel et al.)**
 
     This is a multistep technique based on a local optimization of Newman-Girvan modularity in the neighborhood of each node. After a partition is identified in this way, communities are replaced by supernodes, yielding a smaller weighted network.
 
     The procedure is then iterated, until modularity (which is always computed with respect to the original graph) does not increase any further. This method offers a fair compromise between the accuracy of the estimate of the modularity maximum, which is better than that delivered by greedy techniques like the one by Clauset et al. above, and computational complexity, which is essentially linear in the number of links of the graph.
 
-* **Algorithm by Radicchi et al.**
+* **Algorithm by Radicchi et al. (Radicchi et al.)**
 
     This algorithm is in the spirit of that by Girvan and Newman above. In fact, it is a divisive hierarchical method, where links are iteratively removed based on the value of their edge clustering coefficient, which is defined as the ratio between the number of loops based on the link and the largest possible number of loops that
 can be based on the link.
@@ -457,7 +465,7 @@ can be based on the link.
 
     The complexity of this procedure can be high, as the computational time needed to find all *k*-cliques of a graph is an exponentially growing function of the graph size, but in practical applications the method is rather fast, enabling one to analyze systems with up to 10<sup>5</sup> nodes.
 
-* **Markov Cluster Algorithm**
+* **Markov Cluster Algorithm (MCL)**
 
     This is an algorithm developed by S. Van Dongen, which simulates a peculiar diffusion process on the graph. One starts from the right stochastic matrix (or diffusion matrix) of the graph, which is obtained from the adjacency matrix of the original graph by dividing the elements of each row by their sum.
 
@@ -469,7 +477,7 @@ can be based on the link.
 
     Its complexity can be lowered to *O(Nk<sup>2</sup>)* if, after each inflation steps, only the k largest elements of the resulting matrix are kept, whereas the others are set to zero. In the following we will refer to the method as **MCL**.
 
-* **Structural algorithm by Rosvall and Bergstrom**
+* **Structural algorithm by Rosvall and Bergstrom (Infomod)**
 
     Here the problem of finding the best cluster structure of a graph is turned into the problem of optimally compressing the information on the structure of the graph, so that one can recover as closely
 as possible the original structure when the compressed information is decoded.
@@ -478,7 +486,7 @@ as possible the original structure when the compressed information is decoded.
 
     The optimization of the function is carried out via simulated annealing, which makes the algorithm quite slow, although one could always go for a faster and less accurate optimization. In the following we will refer to the method as **Infomod**.
 
-* **Dynamic algorithm by Rosvall and Bergstrom**
+* **Dynamic algorithm by Rosvall and Bergstrom (Infomap)**
 
     This technique is based on the same principle as the previous one. The difference is that before one was
 compressing the information on the structure of the graph, here one wishes to compress the information
@@ -486,7 +494,7 @@ of a dynamic process taking place on the graph, namely a random walk.
 
     The optimal compression is achieved again by optimizing a quality function, which is the Minimum Description Length of the random walk. Such optimization can be carried out rather quickly with a combination of greedy search and simulated annealing. In the following we will refer to the method as **Infomap**.
 
-* **Spectral algorithm by Donetti and Muñoz**
+* **Spectral algorithm by Donetti and Muñoz (DM)**
 
     This is a method based on spectral properties of the graph. The idea is that eigenvector components
 corresponding to nodes in the same community should have similar values, if communities are well
@@ -496,7 +504,7 @@ identified. Donetti and Muñoz focused on the eigenvectors of the Laplacian matr
 
     Of the resulting partitions, one picks the one that maximizes the modularity by Newman and Girvan. The method is rather quick when only a few eigenvectors are computed, which is usually the case, as this can be done via the Lanczos method. In the following we will refer to the method as **DM**.
 
-* **Expectation-maximization algorithm by Newman and Leicht**
+* **Expectation-maximization algorithm by Newman and Leicht (EM)**
 
     Here Bayesian inference is used to deduce the best fit of a given model to the data
 represented by the actual graph structure. The goodness of the fit is expressed by a likelihood
@@ -508,7 +516,7 @@ that is maximized by means of the expectation-maximization technique [40].
 
     A drawback of the method is the fact that one needs to feed the number of groups, which is usually not known a *priori*. In the following we will refer to the method as **EM**.
 
-* **Potts model approach by Ronhovde and Nussinov**
+* **Potts model approach by Ronhovde and Nussinov (RN)**
 
     This method is based on the minimization of the Hamiltonian of a Potts-like spin model, where the spin state represents the membership of the node in a given community. A resolution parameter enables one to span several community scales, from very small to very large communities.
 
@@ -613,11 +621,11 @@ The following input parameters are the same for all benchmark graphs used: the a
     In the literature there has been no benchmark for directed graphs with communities for a long time. However, we have recently extended the LFR benchmark to directed networks, so we are in the position to evaluate the performance of community detection algorithms in this case.
 
     The presence of directed links is a serious obstacle towards a generalization of an algorithm for community detection. Therefore, very few algorithms currently available are able to handle directed graphs. In the set of methods we consider here, only five can be used as well for directed networks:
-    * Clauset et al.
-    * simulated annealing for modularity
+    * Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)
+    * Exhaustive modularity optimization via simulated annealing (simulated annealing)
     * Cfinder
-    * Infomap
-    * EM
+    * Dynamic algorithm by Rosvall and Bergstrom (Infomap)
+    * Expectation-maximization algorithm by Newman and Leicht (EM)
 
     The EM method, in its original definition, has actually problems to deal with directed graphs. We present here a comparison of the performances of two methods, exhaustive modularity optimization via simulated annealing and Infomap.
 
@@ -639,9 +647,9 @@ to a power law as in the original undirected benchmark, while the outdegree is k
     We remind that the strength of the node is the sum of the weights of its links. Moreover, there is an additional parameter, i.e. the exponent of the distribution for the strength: we have set it to 1.5 for all realizations. All other parameters are the same as the ones specified in the other sections.
 
     We consider only three methods:
-    * Infomap;
-    * MCL;
-    * exhaustive modularity optimization via simulated annealing;
+    * Dynamic algorithm by Rosvall and Bergstrom (Infomap)
+    * Markov Cluster Algorithm (MCL);
+    * Exhaustive modularity optimization via simulated annealing (simulated annealing)
 
     The other methods have no weighted counterpart or the code for the weighted version was not available.
 
@@ -663,7 +671,7 @@ to a power law as in the original undirected benchmark, while the outdegree is k
 
     In general, we notice that triangles (k = 3) yield the worst performance, whereas 4- and 5-cliques give better results. The algorithm performs better when communities are (on average) smaller and networks larger in size.
 
-**Summary**
+#####Summary
 
 We have carried out a comparative analysis of the performances of algorithms for community detection on various graphs: the GN and LFR benchmarks and random graphs.
 
