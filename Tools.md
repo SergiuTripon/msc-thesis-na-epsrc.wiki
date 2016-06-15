@@ -1,11 +1,11 @@
 ### Contents
 
-* **[iGraph](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-igraph)**
-    * [Functions related to communities](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-functions-related-to-communities)
-* **[NetworkX](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-networkx)**
-    * [Functions related to communities](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-functions-related-to-communities-1)
-* **[Stanford SNAP](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-stanford-snap)**
-    * [Functions related to communities](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-functions-related-to-communities-2)
+* **[iGraph](#user-content-igraph)**
+    * [Functions related to communities](#user-content-functions-related-to-communities)
+* **[NetworkX](#user-content-networkx)**
+    * [Functions related to communities](#user-content-functions-related-to-communities-1)
+* **[Stanford SNAP](#user-content-stanford-snap)**
+    * [Functions related to communities](#user-content-functions-related-to-communities-2)
 * **[Gephi](https://gephi.org/)**
 * **[Graphistry](https://github.com/graphistry/pygraphistry)**
 
