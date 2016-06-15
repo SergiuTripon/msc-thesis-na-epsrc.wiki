@@ -4,7 +4,8 @@
     * [Functions related to communities](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-functions-related-to-communities)
 * **[NetworkX](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-networkx)**
     * [Functions related to communities](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-functions-related-to-communities-1)
-* **[Stanford SNAP](https://github.com/snap-stanford/snap-python)**
+* **[Stanford SNAP](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-stanford-snap)**
+    * [Functions related to communities](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-functions-related-to-communities-2)
 * **[Gephi](https://gephi.org/)**
 * **[Graphistry](https://github.com/graphistry/pygraphistry)**
 
