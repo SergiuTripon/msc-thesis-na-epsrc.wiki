@@ -15,9 +15,9 @@
         * [Edge "Betweenness" and Community Structure](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-edge-betweenness-and-community-structure)
         * [Tests of the Method](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-tests-of-the-method)
         * [Applications](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-applications-1)
-    * [Finding and evaluating community structure in networks]()
-    * [Topic-oriented community detection of rating-based social networks]()
-    * [Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media]()
+    * [Finding and evaluating community structure in networks](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-finding-and-evaluating-community-structure-in-networks)
+    * [Topic-oriented community detection of rating-based social networks](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-topic-oriented-community-detection-of-rating-based-social-networks)
+    * [Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-social-features-of-online-networks-the-strength-of-intermediary-ties-in-online-social-media-not-sure-if-useful)
 
 ### Overview
 
