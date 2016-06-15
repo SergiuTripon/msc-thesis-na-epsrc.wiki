@@ -19,6 +19,8 @@
 
 #####Disadvantages
 
+---
+
 ####Infomod (Structural algorithm by Rosvall and Bergstrom)
 
 #####Description
