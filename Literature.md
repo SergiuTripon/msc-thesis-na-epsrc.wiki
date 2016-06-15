@@ -19,14 +19,17 @@
     * [Topic-oriented community detection of rating-based social networks](#user-content-topic-oriented-community-detection-of-rating-based-social-networks)
     * [Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media](#user-content-social-features-of-online-networks-the-strength-of-intermediary-ties-in-online-social-media-not-sure-if-useful)
 * **[Comparison of Community Detection methods](#user-content-comparison-of-community-detection-methods)**
-    * [Community detection algorithms: a comparative analysis (Lancichinetti et al., 2010)](#user-content-community-detection-algorithms-a-comparative-analysis-2010)
+    * [Community detection algorithms: a comparative analysis](#user-content-community-detection-algorithms-a-comparative-analysis)
         * [GN (Girvan and Newman) benchmark](#user-content-gn-girvan-and-newman-benchmark)
         * [LFR benchmark](#user-content-lfr-benchmark)
         * [The Algorithms](#user-content-the-algorithms)
         * [Tests on the GN benchmark](#user-content-tests-on-the-gn-benchmark)
         * [Tests on the LFR benchmark](#user-content-tests-on-the-lfr-benchmark)
         * [Summary](#user-content-summary)
-    * [Empirical Comparison of Algorithms for Network Community Detection (2010)](#user-content-empirical-comparison-of-algorithms-for-network-community-detection-2010)
+    * [Empirical Comparison of Algorithms for Network Community Detection](#user-content-empirical-comparison-of-algorithms-for-network-community-detection)
+    * [Qualitative Comparison of Community Detection Algorithms](#user-content-qualitative-comparison-of-community-detection-algorithms)
+    * [A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network](user-content-a-comparative-study-of-various-frameworks-for-community-detection-in-dynamic-social-network-choudhary)
+    * [A Comparison of Community Detection Algorithms on Artificial Networks](#user-content-a-comparison-of-community-detection-algorithms-on-artificial-networks)
 
 ---
 
@@ -382,9 +385,9 @@ social objects they are involved in;
 
     Modularity and Purity has higher values in the topic-oriented framework, since the basic network is partitioned into topical clusters, and each identified community includes members who have the same topic of interest.
 
-#### Community Detection in Networks using Graph Distance (2013)
+#### Community Detection in Networks using Graph Distance
 
-#### Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media (2012)
+#### Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media
 
 Uncertain whether this paper is useful or not.
 
@@ -392,7 +395,7 @@ Uncertain whether this paper is useful or not.
 
 ### Comparison of Community Detection methods
 
-#### Community detection algorithms: a comparative analysis (Lancichinetti et al., 2010)
+#### Community detection algorithms: a comparative analysis
 
 Many methods have been developed, using tools and techniques from disciplines like physics, biology, applied mathematics, computer and social sciences.
 
@@ -702,10 +705,10 @@ Good methods must be able to understand when a network has no communities, a fla
 
 There is actually a hierarchical version of the GN benchmark, not yet one of the LFR benchmark, which is sorely needed. Methods to find communities in multipartite graphs have yet to be tested as well.
 
-#### Empirical Comparison of Algorithms for Network Community Detection (Leskovec et al., 2010)
+#### Empirical Comparison of Algorithms for Network Community Detection
 
-#### Qualitative Comparison of Community Detection Algorithms (Orman et al.)
+#### Qualitative Comparison of Community Detection Algorithms
 
-#### A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network (Choudhary et al., 2014)
+#### A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network
 
-#### A Comparison of Community Detection Algorithms on Artificial Networks (Orman et al., 2009)
+#### A Comparison of Community Detection Algorithms on Artificial Networks
