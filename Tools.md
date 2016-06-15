@@ -1,11 +1,14 @@
+### Contents
 
-* **Gephi** | [https://gephi.org/](https://gephi.org/)
-* **Graphistry** | [https://github.com/graphistry/pygraphistry](https://github.com/graphistry/pygraphistry)
-* **NetworkX** | [https://github.com/networkx/networkx](https://github.com/networkx/networkx)
-* **Stanford SNAP** | [https://github.com/snap-stanford/snap-python](https://github.com/snap-stanford/snap-python)
-* **iGraph** | [http://igraph.org/python/](http://igraph.org/python/)
+* **[iGraph](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-igraph)**
+    * [Functions related to communities](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-functions-related-to-communities)
+* [NetworkX](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-networkx)
+* [Stanford SNAP](https://github.com/snap-stanford/snap-python)
+* [Gephi](https://gephi.org/)
+* [Graphistry](https://github.com/graphistry/pygraphistry)
 
-###iGraph
+---
+###[iGraph](http://igraph.org/python/)
 
 ####Functions related to communities
 
@@ -142,3 +145,11 @@
     **Reference**
 
     * Pascal Pons, Matthieu Latapy: Computing communities in large networks using random walks, http://arxiv.org/abs/physics/0512106.
+
+---
+
+###[NetworkX](https://github.com/networkx/networkx)
+
+####Functions related to communities
+
+* **[]()**
