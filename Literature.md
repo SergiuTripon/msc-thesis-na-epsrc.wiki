@@ -538,7 +538,7 @@ Most methods perform rather well, although all of them start to fail much earlie
 
     The MCL is better than the method by Radicchi et al., but is outperformed by modularity-based methods (simulated annealing, Clauset et al., Blondel et al.), which generally do quite well on the GN benchmark, something that was already known from the literature.
 
-* **Algorithm by Radicchi et al.**
+* **Algorithm by Radicchi et al. (Radicchi et al.)**
 
     The method by Radicchi et al. does not have a remarkable performance either, as it also starts to fail for low values of *μ<sub>t</sub>*, although it does better than the Cfinder.
 
@@ -565,6 +565,20 @@ Most methods perform rather well, although all of them start to fail much earlie
 * **Potts model approach by Ronhovde and Nussinov (RN)**
 
     The DM and RN methods have a comparable performance as the exhaustive optimization of modularity via simulated annealing.
+
+**Ranking**
+
+1. Dynamic algorithm by Rosvall and Bergstrom (Infomap)
+1. Structural algorithm by Rosvall and Bergstrom (Infomod)
+2. Exhaustive modularity optimization via simulated annealing (simulated annealing)
+2. Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)
+2. Fast modularity optimization by Blondel et al. (Blondel et al.)
+2. Spectral algorithm by Donetti and Muñoz (DM)
+2. Potts model approach by Ronhovde and Nussinov (RN)
+3. Algorithm of Girvan and Newman (GN)
+3. Markov Cluster Algorithm (MCL)
+4. Algorithm by Radicchi et al. (Radicchi et al.)
+5. Cfinder
 
 #####Tests on the LFR benchmark
 
