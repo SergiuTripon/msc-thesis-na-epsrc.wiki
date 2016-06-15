@@ -314,7 +314,7 @@ The goal of this paper is to demonstrate the effect of topic consideration in fi
 
 #####Topic-oriented community detection in a social network
 
-* Preprocessing and annotating topic labels
+* **Preprocessing and annotating topic labels**
 
     * people communicate with each other through social objects;
     * these objects often imply the topics which people are interested in;
@@ -329,12 +329,12 @@ The goal of this paper is to demonstrate the effect of topic consideration in fi
     * topics of each social object in a data set are retrieved;
     * each social object is labelled by its corresponding topic;
 
-* Clustering social objects
+* **Clustering social objects**
     * social objects in a network are partitioned into different clusters;
     * Each cluster represents a unique topic which is shared by its members;
     * Since the data sets which are used in this paper contain social objects with labelled topics, we manually partition these social objects into different clusters;
 
-* Creating topical clusters
+* **Creating topical clusters**
     * partition the members of the network into different topical clusters;
     * in the first step, each social object has been annotated with a topic label;
     * in this step, members are partitioned into different topical clusters considering the topic labels of the
@@ -343,7 +343,7 @@ social objects they are involved in;
     * therefore the total number of topical clusters is equal to the number of topics of interest in the network;
     * a user can be a member of several topical clusters, since it is common for a user to be interested in several topics;
 
-* Applying a community detection algorithm to the topical clusters
+* **Applying a community detection algorithm to the topical clusters**
 
     * this step aims to find communities in each of the topical clusters which were created in the previous step;
     * members in each topical cluster are connected to each other with different strengths;
@@ -355,21 +355,23 @@ social objects they are involved in;
 
 #####Experiment and analysis
 
-* Real life data sets and performance metric
+* **Real life data sets and performance metric**
     * used the publicly available data sets in our experiments which are Movielens 100k, Book-Crossing, CIAO, MovieTweetings and Movielens Latest;
     Zhao et al. (2012) introduced a performance evaluation metric which considers both topic and linkage structure.
 
-* Experiments
+* **Experiments**
     * purity has its maximum value in each of the five data sets.
     * the reason is that, the topical clusters created in each data set incorporate members which are interested in the same unique topics;
 
-* Comparison
+* **Comparison**
 
     In order to prove the superiority of the results of detecting communities with topic consideration, in this section, we compare the results of topic-oriented community detection, with the results of classical community detection in which no content analysis is performed.
 
     In the process of classical community detection approach, a community detection algorithm is applied to a network in which the weight of the edges represents the number of communications between relevant nodes. In this condition, no content analysis is done.
 
     Modularity and Purity has higher values in the topic-oriented framework, since the basic network is partitioned into topical clusters, and each identified community includes members who have the same topic of interest.
+
+#### Community Detection in Networks using Graph Distance
 
 #### Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media
 
@@ -379,13 +381,150 @@ Uncertain whether this paper is useful or not.
 
 ### Comparison of Community Detection methods
 
-#### Community detection algorithms: a comparative analysis
+#### Community detection algorithms: a comparative analysis (2010)
+
+Many methods have been developed, using tools and techniques from disciplines like physics, biology, applied mathematics, computer and social sciences.
+
+However, it is still not clear which algorithms are reliable and shall be used in applications. The question of the reliability itself is tricky, as it requires shared definitions of community and partition which are, at present, still missing.
+
+This essentially means that, despite the huge literature on the topic, there is still no agreement among scholars on what a network with communities looks like.
+
+Nevertheless, there has been a silent acceptance of a simple network model, the planted *l-partition model*, which is often used in the literature in various versions. In this model one "plants" a partition, consisting of a certain number of groups of nodes. Each node has a probability *p<sub>in</sub>* of being connected to nodes of its group and a probability *p<sub>out</sub>* of being connected to nodes of different groups.
+
+As long as *p<sub>in</sub>* \> *p<sub>out</sub>* the groups are communities, whereas when *p<sub>in</sub>* <= *p<sub>out</sub>* the network is essentially a random graph, without community structure.
+
+#####GN (Girvan and Newman) benchmark
+
+* The most popular version of the planted *l-partition model* was proposed by Girvan and Newman;
+* the graph consists of 128 nodes, each with expected degree 16, which are divided into four groups of 32;
+* The GN benchmark is regularly used to test algorithms for community detection. Indeed, algorithms can be compared based on their performance on this benchmark;
+* However, the GN benchmark has two drawbacks:
+    * all nodes have the same expected degree;
+    * all communities have equal size;
+
+    These features are unrealistic, as complex networks are known to be characterized by heterogeneous distributions of degree and community sizes.
+
+#####LFR benchmark
+
+    In recent papers, we have introduced a new class of benchmark graphs (LFR benchmark), that generalize the GN benchmark by introducing power law distributions of degree and community size.
+
+    The new graphs are a real generalization, in that the GN benchmark is recovered in the limit case in which the exponents of the distributions of degree and community sizes go to infinity. Most community detection algorithms perform very well on the GN benchmark, due to the simplicity of its structure. The LFR benchmark, instead, poses a much harder test to algorithms, and makes it easier to disclose their limits.
+
+    Moreover, the LFR benchmark graphs can be built very quickly: the complexity of the construction algorithms is linear in the number of links of the graph, so one can perform tests on very large systems, provided the method at study is fast enough to analyze them.
+
+#####The Algorithms
+
+* **Algorithm of Girvan and Newman**
+
+It is the first algorithm of the modern age of community detection in graphs. It is a hierarchical divisive algorithm, in which links are iteratively removed based on the value of their betweenness, which expresses
+the number of shortest paths between pairs of nodes that pass through the link.
+
+    In its most popular implementation, the procedure of link removal ends when the modularity of the resulting partition reaches a maximum. The modularity of Newman and Girvan is a well known quality function that estimates the goodness of a partition based on the comparison between the graph at hand and a null model, which is a class of random graphs with the same expected degree sequence of the original graph.
+
+    The algorithm has a complexity *O(N<sup>3</sup>)* on a sparse graph. In the following we will refer to it
+as **GN**.
+
+* **Fast greedy modularity optimization by Clauset, Newman and Moore**
+
+    This method is essentially a fast implementation of a previous technique proposed by Newman. Starting from a set of isolated nodes, the links of the original graph are iteratively added such to produce the largest possible increase of the modularity of Newman and Girvan at each step.
+
+    The fast version of Clauset, Newman and Moore, which uses more efficient data structures, has a complexity of *O(N log<sup>2</sup> N)* on sparse graphs.
+
+* **Exhaustive modularity optimization via simulated annealing**
+
+    The goal is the same as in the previous algorithm, but the precision of the final estimate of the maximum is far higher, due to the exhaustive optimization, at the expense of the computational speed. The latter cannot be expressed in closed form, as in the cases above, as it depends on the parameters used for the optimization. We will stick to the procedure used by Guimerá and Amaral.
+
+* **Fast modularity optimization by Blondel et al.**
+
+    This is a multistep technique based on a local optimization of Newman-Girvan modularity in the neighborhood of each node. After a partition is identified in this way, communities are replaced by supernodes, yielding a smaller weighted network.
+
+    The procedure is then iterated, until modularity (which is always computed with respect to the original graph) does not increase any further. This method offers a fair compromise between the accuracy of the estimate of the modularity maximum, which is better than that delivered by greedy techniques like the one by Clauset et al. above, and computational complexity, which is essentially linear in the number of links of the graph.
+
+* **Algorithm by Radicchi et al.**
+
+    This algorithm is in the spirit of that by Girvan and Newman above. In fact, it is a divisive hierarchical method, where links are iteratively removed based on the value of their edge clustering coefficient, which is defined as the ratio between the number of loops based on the link and the largest possible number of loops that
+can be based on the link.
+
+    The edge clustering co-efficient is a local measure, so its computation is not so heavy as that of edge betweenness, which yields a significant improvement in the complexity of the algorithm, which is *O(N<sup>2</sup>)* on a sparse graph. Another major difference from the GN algorithm is the stopping criterion of the procedure, which depends on the properties of the communities themselves and not on the values of a quality function like modularity.
+
+    Radicchi et al. considered two types of communities: strong communities are groups of nodes such that the internal degree of each node exceeds its external degree; weak communities are groups of nodes such that the total internal degree of the nodes of the group exceeds their total external degree.
+
+* **Cfinder**
+
+    This is a local algorithm proposed by Palla et al. that looks for communities that may overlap, i.e. share nodes. It was the first paper in the physics literature on community detection to address this problem, which is important in many systems like, e. g., social networks.
+
+    Communities are defined as the largest possible subgraphs that can be explored by rolling k-cliques across the network, where a k-clique rolls by rotating about any of its component (*k* − 1)-cliques (which are links when *k* = 3).
+
+    The complexity of this procedure can be high, as the computational time needed to find all *k*-cliques of a graph is an exponentially growing function of the graph size, but in practical applications the method is rather fast, enabling one to analyze systems with up to 10<sup>5</sup> nodes.
+
+* **Markov Cluster Algorithm**
+
+    This is an algorithm developed by S. Van Dongen, which simulates a peculiar diffusion process on the graph. One starts from the right stochastic matrix (or diffusion matrix) of the graph, which is obtained from the adjacency matrix of the original graph by dividing the elements of each row by their sum.
+
+    Then one computes an integer power of this matrix (usually the square), which yields the probability matrix of a random walk after a number of steps equal to the number of powers of the right stochastic matrix considered. This step is called expansion.
+
+    Next, each element of the matrix is raised to some power α, in order to enhance (artificially) the probability of the walker to be trapped within a community. This step is called inflation.
+
+    The expansion and inflation steps are iterated until one obtains the adjacency matrix of a forest (i. e. a disconnected tree), whose components are the communities. This method, widely used in bioinformatics, is strongly dependent on the choice of the parameter α.
+
+    Its complexity can be lowered to *O(Nk<sup>2</sup>)* if, after each inflation steps, only the k largest elements of the resulting matrix are kept, whereas the others are set to zero. In the following we will refer to the method as **MCL**.
+
+* **Structural algorithm by Rosvall and Bergstrom**
+
+    Here the problem of finding the best cluster structure of a graph is turned into the problem of optimally compressing the information on the structure of the graph, so that one can recover as closely
+as possible the original structure when the compressed information is decoded.
+
+    This is achieved by computing the minimum of a function which expresses the best tradeoff between the minimal conditional information between the original and the compressed information (maximal faithfulness to the original information) and the maximal compression (least possible information to transmit).
+
+    The optimization of the function is carried out via simulated annealing, which makes the algorithm quite slow, although one could always go for a faster and less accurate optimization. In the following we will refer to the method as **Infomod**.
+
+* **Dynamic algorithm by Rosvall and Bergstrom**
+
+    This technique is based on the same principle as the previous one. The difference is that before one was
+compressing the information on the structure of the graph, here one wishes to compress the information
+of a dynamic process taking place on the graph, namely a random walk.
+
+    The optimal compression is achieved again by optimizing a quality function, which is the Minimum Description Length of the random walk. Such optimization can be carried out rather quickly with a combination of greedy search and simulated annealing. In the following we will refer to the method as **Infomap**.
+
+* **Spectral algorithm by Donetti and Muñoz**
+
+    This is a method based on spectral properties of the graph. The idea is that eigenvector components
+corresponding to nodes in the same community should have similar values, if communities are well
+identified. Donetti and Muñoz focused on the eigenvectors of the Laplacian matrix.
+
+    They considered a limited number of eigenvectors, say g, and represented each node of the graph as a geometric point in an Euclidean g-dimensional space, whose coordinates are the eigenvector components corresponding to the node. The points are then grouped with traditional hierarchical clustering techniques.
+
+    Of the resulting partitions, one picks the one that maximizes the modularity by Newman and Girvan. The method is rather quick when only a few eigenvectors are computed, which is usually the case, as this can be done via the Lanczos method. In the following we will refer to the method as **DM**.
+
+* **Expectation-maximization algorithm by Newman and Leicht**
+
+Here Bayesian inference is used to deduce the best fit of a given model to the data
+represented by the actual graph structure. The goodness of the fit is expressed by a likelihood
+that is maximized by means of the expectation-maximization technique [40].
+
+This leads to a system of self-consistent equations, that can be solved by iteration starting from suitable initial conditions. The equations can be solved rather quickly and fairly large systems can be analyzed in this way (up until 10<sup>6</sup> nodes).
+
+A nice feature of the method is that it finds the most relevant group structure of the graph, whether the groups are communities or not (in graphs with multipartite structure the classes are rather anti-communities, as there are very few links inside the groups).
+
+A drawback of the method is the fact that one needs to feed the number of groups, which is usually not known a
+*priori*. In the following we will refer to the method as **EM**.
+
+* **Potts model approach by Ronhovde and Nussinov**
+
+    This method is based on the minimization of the Hamiltonian of a Potts-like spin model, where the spin state represents the membership of the node in a given community. A resolution parameter enables one to span several community scales, from very small to very large communities.
+
+    The relevant scales are identified by checking for the stability of the partitions obtained for given values of the resolution parameter. This is done by computing the similarity of partitions obtained for the same resolution parameter but starting from different initial conditions.
+
+    Peaks in the similarity spectrum correspond to stable/relevant partitions. The method is rather fast, its complexity is slightly superlinear in the number of links of the graph. In the following we will refer to the method as RN.
+
+#####Tests on the GN benchmark
+
+#####Tests on the LFR benchmark
+
 
 #### Empirical Comparison of Algorithms for Network Community Detection
 
 #### Qualitative Comparison of Community Detection Algorithms
-
-#### Community Detection in Networks using Graph Distance
 
 #### A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network
 
