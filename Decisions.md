@@ -5,17 +5,18 @@
         * [Community Detection in EPSRC's Research topic-based and area-based networks](#user-content-community-detection-in-epsrcs-research-topic-based-and-area-based-networks)
         * [Community Detection in EPSRC's researcher-based network](#user-content-community-detection-in-epsrcs-researcher-based-network)
     * [Other Potential Networks](#user-content-other-potential-networks)
+        * [Community Detection in EPSRC's organisation-based network](#user-content-community-detection-in-epsrcs-organisation-based-network)
 * **[Community Detection Methods](#user-content-community-detection-methods)**
-    * [Dynamic algorithm by Rosvall and Bergstrom (Infomap)](#user-content-dynamic-algorithm-by-rosvall-and-bergstrom-(infomap))
-    * [Algorithm of Girvan and Newman (GN)](#user-content-algorithm-of-girvan-and-newman-(gn))
-* **Tools**
-    * Analysis Tools
-        * iGraph
-        * NetworkX
-        * Stanford SNAP
-    * Visualisation Tools
-        * Gephi
-        * Graphistry
+    * [Dynamic algorithm by Rosvall and Bergstrom (Infomap)](#user-content-dynamic-algorithm-by-rosvall-and-bergstrom-infomap)
+    * [Algorithm of Girvan and Newman (GN)](#user-content-algorithm-of-girvan-and-newman-gn)
+* **[Tools](#user-content-tools)**
+    * [Analysis Tools](#user-content-analysis-tools)
+        * [iGraph](#user-content-igraph)
+        * [NetworkX](#user-content-networkx)
+        * [Stanford SNAP](#user-content-stanford-snap)
+    * [Visualisation Tools](#user-content-visualisation-tools)
+        * [Gephi](#user-content-gephi)
+        * [Graphistry](#user-content-graphistry)
 
 ---
 
@@ -55,6 +56,8 @@ The researcher-based network can be constructed in a number of ways:
     * the edge weight is represented by the number of topics two research share;
 
 #### Other Potential Networks
+
+##### Community Detection in EPSRC's organisation-based network
 
 ---
 
