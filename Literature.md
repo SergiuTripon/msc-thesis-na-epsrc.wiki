@@ -17,6 +17,7 @@
         * [Applications](#user-content-applications-1)
     * [Finding and evaluating community structure in networks](#user-content-finding-and-evaluating-community-structure-in-networks)
     * [Topic-oriented community detection of rating-based social networks](#user-content-topic-oriented-community-detection-of-rating-based-social-networks)
+    * [Community Detection in Networks using Graph Distance](#user-content-community-detection-in-networks-using-graph-distance)
     * [Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media](#user-content-social-features-of-online-networks-the-strength-of-intermediary-ties-in-online-social-media)
 * **[Comparison of Community Detection methods](#user-content-comparison-of-community-detection-methods)**
     * [Community detection algorithms: a comparative analysis](#user-content-community-detection-algorithms-a-comparative-analysis)
