@@ -1,31 +1,31 @@
 ###Contents
 
 * **[Overview](#user-content-overview)**
-    * [Properties](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-properties)
-    * [Applications](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-applications)
-    * [Algorithms for finding communities](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-algorithms-for-finding-communities)
-    * [Testing methods of finding communities algorithms](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-testing-methods-of-finding-communities-algorithms)
-* **[Community Detection and Mining in Social Media Class](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-detection-and-mining-in-social-media-class)**
-    * [Community Structure](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-structure)
-    * [Community Detection](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-detection)
-    * [Community Detection Evaluation](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-detection-evaluation)
-* **[Community Detection](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-detection-1)**
-    * [Community structure in social and biological networks](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-structure-in-social-and-biological-networks)
-        * [Detecting Community Structure](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-detecting-community-structure)
-        * [Edge "Betweenness" and Community Structure](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-edge-betweenness-and-community-structure)
-        * [Tests of the Method](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-tests-of-the-method)
-        * [Applications](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-applications-1)
-    * [Finding and evaluating community structure in networks](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-finding-and-evaluating-community-structure-in-networks)
-    * [Topic-oriented community detection of rating-based social networks](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-topic-oriented-community-detection-of-rating-based-social-networks)
-    * [Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-social-features-of-online-networks-the-strength-of-intermediary-ties-in-online-social-media-not-sure-if-useful)
-* **[Comparison of Community Detection methods](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-comparison-of-community-detection-methods)**
-    * [Community detection algorithms: a comparative analysis (2010)](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-detection-algorithms-a-comparative-analysis-2010)
-        * [GN (Girvan and Newman) benchmark](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-gn-girvan-and-newman-benchmark)
-        * [LFR benchmark](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-lfr-benchmark)
-        * [The Algorithms](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-the-algorithms)
-        * [Tests on the GN benchmark](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-tests-on-the-gn-benchmark)
-        * [Tests on the LFR benchmark](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-tests-on-the-lfr-benchmark)
-        * [Summary](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-summary)
+    * [Properties](#user-content-properties)
+    * [Applications](#user-content-applications)
+    * [Algorithms for finding communities](#user-content-algorithms-for-finding-communities)
+    * [Testing methods of finding communities algorithms](#user-content-testing-methods-of-finding-communities-algorithms)
+* **[Community Detection and Mining in Social Media Class](#user-content-community-detection-and-mining-in-social-media-class)**
+    * [Community Structure](#user-content-community-structure)
+    * [Community Detection](#user-content-community-detection)
+    * [Community Detection Evaluation](#user-content-community-detection-evaluation)
+* **[Community Detection](#user-content-community-detection-1)**
+    * [Community structure in social and biological networks](#user-content-community-structure-in-social-and-biological-networks)
+        * [Detecting Community Structure](#user-content-detecting-community-structure)
+        * [Edge "Betweenness" and Community Structure](#user-content-edge-betweenness-and-community-structure)
+        * [Tests of the Method](#user-content-tests-of-the-method)
+        * [Applications](#user-content-applications-1)
+    * [Finding and evaluating community structure in networks](#user-content-finding-and-evaluating-community-structure-in-networks)
+    * [Topic-oriented community detection of rating-based social networks](#user-content-topic-oriented-community-detection-of-rating-based-social-networks)
+    * [Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media](#user-content-social-features-of-online-networks-the-strength-of-intermediary-ties-in-online-social-media-not-sure-if-useful)
+* **[Comparison of Community Detection methods](#user-content-comparison-of-community-detection-methods)**
+    * [Community detection algorithms: a comparative analysis (2010)](#user-content-community-detection-algorithms-a-comparative-analysis-2010)
+        * [GN (Girvan and Newman) benchmark](#user-content-gn-girvan-and-newman-benchmark)
+        * [LFR benchmark](#user-content-lfr-benchmark)
+        * [The Algorithms](#user-content-the-algorithms)
+        * [Tests on the GN benchmark](#user-content-tests-on-the-gn-benchmark)
+        * [Tests on the LFR benchmark](#user-content-tests-on-the-lfr-benchmark)
+        * [Summary](#user-content-summary)
 
 ### Overview
 
