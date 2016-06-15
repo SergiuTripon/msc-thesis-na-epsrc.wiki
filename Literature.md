@@ -6,15 +6,15 @@
     * [Algorithms for finding communities](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-algorithms-for-finding-communities)
     * [Testing methods of finding communities algorithms](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-testing-methods-of-finding-communities-algorithms)
 * **[Community Detection and Mining in Social Media Class](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-detection-and-mining-in-social-media-class)**
-    * Community Structure
-    * Community Detection
-    * Community Detection Evaluation
-* **[Community Detection]()**
-    * [Community structure in social and biological networks]()
-        * Detecting Community Structure
-        * Edge "Betweenness" and Community Structure
-        * Tests of the Method
-        * Applications
+    * [Community Structure](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-structure)
+    * [Community Detection](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-detection)
+    * [Community Detection Evaluation](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-detection-evaluation)
+* **[Community Detection](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-detection-1)**
+    * [Community structure in social and biological networks](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-structure-in-social-and-biological-networks)
+        * [Detecting Community Structure](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-detecting-community-structure)
+        * [Edge "Betweenness" and Community Structure](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-edge-betweenness-and-community-structure)
+        * [Tests of the Method](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-tests-of-the-method)
+        * [Applications](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-applications-1)
     * [Finding and evaluating community structure in networks]()
     * [Topic-oriented community detection of rating-based social networks]()
     * [Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media]()
