@@ -385,11 +385,17 @@ social objects they are involved in;
 
     Modularity and Purity has higher values in the topic-oriented framework, since the basic network is partitioned into topical clusters, and each identified community includes members who have the same topic of interest.
 
+[Go to top](#user-content-contents)
+
 #### Community Detection in Networks using Graph Distance
+
+[Go to top](#user-content-contents)
 
 #### Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media
 
 Uncertain whether this paper is useful or not.
+
+[Go to top](#user-content-contents)
 
 ---
 
@@ -705,10 +711,20 @@ Good methods must be able to understand when a network has no communities, a fla
 
 There is actually a hierarchical version of the GN benchmark, not yet one of the LFR benchmark, which is sorely needed. Methods to find communities in multipartite graphs have yet to be tested as well.
 
+[Go to top](#user-content-contents)
+
 #### Empirical Comparison of Algorithms for Network Community Detection
+
+[Go to top](#user-content-contents)
 
 #### Qualitative Comparison of Community Detection Algorithms
 
+[Go to top](#user-content-contents)
+
 #### A Comparative Study of Various Frameworks for Community Detection in Dynamic Social Network
 
+[Go to top](#user-content-contents)
+
 #### A Comparison of Community Detection Algorithms on Artificial Networks
+
+[Go to top](#user-content-contents)
