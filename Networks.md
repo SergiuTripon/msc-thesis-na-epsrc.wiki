@@ -27,6 +27,8 @@
 
 ### [Research area-based network](http://gow.epsrc.ac.uk/NGBOListResearchAreas.aspx)
 
+Research areas linked by research grants.
+
 ####EPSRC Tree
 
 * Research Areas
@@ -58,6 +60,8 @@ Therefore, by comparing the grants from each research areas and keeping note of 
 
 #### [Research topic-based network](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
 
+Research topics linked by research grants.
+
 #### EPSRC Tree
 
 * Research Topics
@@ -67,6 +71,8 @@ Therefore, by comparing the grants from each research areas and keeping note of 
 
 #### [Industrial sector-based network](http://gow.epsrc.ac.uk/NGBOListSectors.aspx)
 
+Industrial sectors linked by research grants.
+
 #### EPSRC Tree
 
 * Industrial sectors
@@ -75,6 +81,8 @@ Therefore, by comparing the grants from each research areas and keeping note of 
 ---
 
 #### [Scheme-based network](http://gow.epsrc.ac.uk/NGBOListSchemes.aspx)
+
+Schemes linked by research grants.
 
 #### EPSRC Tree
 
@@ -87,6 +95,8 @@ Therefore, by comparing the grants from each research areas and keeping note of 
 
 #### [Socio-economic theme-based network](http://gow.epsrc.ac.uk/NGBOListSocioThemes.aspx)
 
+Socio-economic themes linked by research grants.
+
 #### EPSRC Tree
 
 * Socio-economics themes
@@ -95,6 +105,8 @@ Therefore, by comparing the grants from each research areas and keeping note of 
 ---
 
 #### [Theme-based network](http://gow.epsrc.ac.uk/NGBOListThemes.aspx)
+
+Themes linked by research grants.
 
 #### EPSRC Tree
 
@@ -105,6 +117,8 @@ Therefore, by comparing the grants from each research areas and keeping note of 
 ---
 
 #### [Region-based network](http://gow.epsrc.ac.uk/NGBOChooseRegion.aspx)
+
+Regions linked by research grants.
 
 #### EPSRC Tree
 
@@ -117,6 +131,8 @@ Therefore, by comparing the grants from each research areas and keeping note of 
 
 #### [Organisation-based network](http://gow.epsrc.ac.uk/NGBOListOrganisations.aspx)
 
+Organisations linked by research grants.
+
 #### EPSRC Tree
 
 * Organisations
@@ -127,12 +143,16 @@ Therefore, by comparing the grants from each research areas and keeping note of 
 
 #### [Project partner-based network](http://gow.epsrc.ac.uk/NGBOListPartners.aspx)
 
+Project partners linked by research grants.
+
 #### EPSRC Tree
 
 * Partners
     * Grants
 
 #### [Researcher-based network](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1)
+
+Researchers linked by either research grants or research topics.
 
 #### EPSRC Tree
 
