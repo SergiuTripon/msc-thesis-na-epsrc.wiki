@@ -544,7 +544,7 @@ Most methods perform rather well, although all of them start to fail much earlie
 
 * **Cfinder**
 
-    The Cfinder fails to detect the communities even when *μ<sub>t</sub>*∼0, when they are very well identified. This is due to the fact that, even when *μ<sub>t</sub>* is small, the probe clique that explores the system manages to pass from one group to the other and yields much larger groups, often spanning the whole graph.
+    The Cfinder fails to detect the communities even when *μ<sub>t</sub>* ∼ 0, when they are very well identified. This is due to the fact that, even when *μ<sub>t</sub>* is small, the probe clique that explores the system manages to pass from one group to the other and yields much larger groups, often spanning the whole graph.
 
 * **Markov Cluster Algorithm (MCL)**
 
@@ -566,22 +566,135 @@ Most methods perform rather well, although all of them start to fail much earlie
 
     The DM and RN methods have a comparable performance as the exhaustive optimization of modularity via simulated annealing.
 
-**Ranking**
+**Approximate Ranking on the GN benchmark**
 
-1. Dynamic algorithm by Rosvall and Bergstrom (Infomap)
-1. Structural algorithm by Rosvall and Bergstrom (Infomod)
-2. Exhaustive modularity optimization via simulated annealing (simulated annealing)
-2. Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)
-2. Fast modularity optimization by Blondel et al. (Blondel et al.)
-2. Spectral algorithm by Donetti and Muñoz (DM)
-2. Potts model approach by Ronhovde and Nussinov (RN)
-3. Algorithm of Girvan and Newman (GN)
-3. Markov Cluster Algorithm (MCL)
-4. Algorithm by Radicchi et al. (Radicchi et al.)
-5. Cfinder
+* Dynamic algorithm by Rosvall and Bergstrom (Infomap)
+* Structural algorithm by Rosvall and Bergstrom (Infomod)
+* Exhaustive modularity optimization via simulated annealing (simulated annealing)
+* Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)
+* Fast modularity optimization by Blondel et al. (Blondel et al.)
+* Spectral algorithm by Donetti and Muñoz (DM)
+* Potts model approach by Ronhovde and Nussinov (RN)
+* Algorithm of Girvan and Newman (GN)
+* Markov Cluster Algorithm (MCL)
+* Algorithm by Radicchi et al. (Radicchi et al.)
+* Cfinder
 
 #####Tests on the LFR benchmark
 
+The following input parameters are the same for all benchmark graphs used: 
+
+* the average degree is 20;
+* the maximum degree 50;
+* the exponent of the degree distribution is −2;
+* the exponent of the community size distribution is −1;
+
+* **Undirected and unweighted graphs**
+
+    Modularity-based methods have a rather poor performance, which worsens for larger systems and smaller communities, due to the well known resolution limit of the measure. The only exception is represented by the algorithm by Blondel et al., whose performance is very good, probably because the estimated modularity maximum is not a very good approximation of the real one, which is more likely found by simulated annealing.
+
+    The Cfinder, the MCL and the method by Radicchi et al. do not have impressive performances either, and display a similar pattern, i.e. the performance is severely affected by the size of the communities (for larger communities it gets worse, whereas for small communities it is decent), whereas it looks rather insensitive to the size of the network.
+
+    The DM has a fair performance, but it gets worse if the network size increases.
+
+    The same trend is shown by Infomod, where the performance worsens considerably with the increase of the network size.
+
+    Infomap and RN have the best performances, with the same pattern with respect to the size of the network and of the communities: up to values of *μ<sub>t</sub>* ∼ 1/2 both methods are capable to derive the planted partition in the 100% of cases.
+
+    We conclude that Infomap, the RN method and the method by Blondel et al. are the best performing algorithms on the LFR undirected and unweighted benchmark.
+
+    Since Infomap and the method by Blondel et al. are also very fast, essentially linear in the network size, we wonder how good their performance is on much larger graphs than those considered.
+
+    For this reason we carried out another set of tests of these two algorithms on the LFR benchmark, by considering graphs with 50000 and 100000 nodes. We have done so also because in the tests that can be found in the literature on community detection one typically uses very small graphs, and the performance can change considerably on large graphs.
+
+    Remarkably, the performance of the method by Blondel et al. is worse than on the smaller graphs, whereas that of Infomap is stable and does not seem to be affected.
+
+* **Directed and unweighted graphs**
+
+    Directedness is an essential features of many real networks. Ignoring direction, as one often does or is forced to do, may reduce considerably the information that one can extract from the network structure.
+
+    In particular, neglecting link directedness when looking for communities may lead to partial, or even misleading, results.
+
+    In the literature there has been no benchmark for directed graphs with communities for a long time. However, we have recently extended the LFR benchmark to directed networks, so we are in the position to evaluate the performance of community detection algorithms in this case.
+
+    The presence of directed links is a serious obstacle towards a generalization of an algorithm for community detection. Therefore, very few algorithms currently available are able to handle directed graphs. In the set of methods we consider here, only five can be used as well for directed networks:
+    * Clauset et al.
+    * simulated annealing for modularity
+    * Cfinder
+    * Infomap
+    * EM
+
+    The EM method, in its original definition, has actually problems to deal with directed graphs. We present here a comparison of the performances of two methods, exhaustive modularity optimization via simulated annealing and Infomap.
+
+    Here the topological mixing parameter μ t refers to the indegree of the nodes, which are distributed according
+to a power law as in the original undirected benchmark, while the outdegree is kept constant for all nodes, a choice made to avoid an unnecessary proliferation of input parameters.
+
+    Again, we considered two different network sizes and ranges for the community size. The other input parameters for the benchmark are the same that we have given previously.
+
+    As expected, modularity optimization shows the same limits that emerged in the previous section. On the other hand, the performance of Infomap is still very good.
+
+* **Undirected and weighted graphs**
+
+    In this section we focus on undirected graphs with weighted links. Weights are also precious sources of information. Just as in the case of link directedness above, neglecting weights may imply a significant limitation of the information on a graph’s properties, concealing features of real systems which may be very important and not deducible from the mere topology.
+
+    Ideally, one should exploit the information from both topology and weights for a reliable analysis of a network. The LFR benchmark has been extended to weighted graphs as well.
+
+    Now there are two mixing parameters, one for topology, which is the same μ t we have defined and used so far, and the other for the weights, *μ<sub>w</sub>* , which is the weighted counter-part of μ<sub>t</sub>, i.e. it expresses the fraction of the strength of the node that lies on links connecting the node to the nodes outside its community, with respect to the total strength of the node.
+
+    We remind that the strength of the node is the sum of the weights of its links. Moreover, there is an additional parameter, i.e. the exponent of the distribution for the strength: we have set it to 1.5 for all realizations. All other parameters are the same as the ones specified in the other sections.
+
+    We consider only three methods:
+    * Infomap;
+    * MCL;
+    * exhaustive modularity optimization via simulated annealing;
+
+    The other methods have no weighted counterpart or the code for the weighted version was not available.
+
+    Four choices are used: two choices for the topological mixing parameter *μ<sub>t</sub>* and the two usual ranges of small (S) and big (B) communities that we have used so far. The network size is 5000 nodes in each case. 
+
+    The Infomap by Rosvall and Bergstrom has, once more, a remarkable performance, although it worsens if communities are topologically more mixed (higher *μ<sub>t</sub>*) and larger in size (B).
+
+    The MCL has a fair performance only in one case, for *μ<sub>t</sub>* = 0.5 and small communities, whereas in the other extreme of big topological mixture and big communities it fails for any value of *μ<sub>w</sub>*. Modularity optimization seems to be more sensitive to the community size than to the other parameters.
+
+* **Undirected and unweighted graphs with overlapping communities**
+
+    The fact that communities in real systems often overlap has attracted a lot of attention in the last years, leading to the creation of new algorithms able to deal with this special circumstance, starting from the first work by Palla et al.
+
+    Meanwhile, a few methods have been developed, but none of them has been thoroughly tested, except on a bunch of specific networks taken from the real world. Indeed, there have been no suitable benchmark graphs with overlapping community structure, until recently. In particular, the LFR benchmark has been extended to the case of overlapping communities, and we use it here.
+
+    Of our set of algorithms, only the Cfinder is able to find overlapping communities. In principle also the EM method assigns to each node the probability that it belongs to any community, but then one would need a criterion to define which, among such probability values, is significant and shall be taken or is not significant and shall be neglected. For this reason we report the results of tests carried out with the Cfinder only.
+
+    The topological mixing parameter *μ<sub>t</sub>* is fixed and one varies the fraction of overlapping nodes between communities. We have run the Cfinder for different types of *k*-cliques (*k* indicates the number of nodes of the clique), with *k* = 3, 4, 5, 6.
+
+    In general, we notice that triangles (k = 3) yield the worst performance, whereas 4- and 5-cliques give better results. The algorithm performs better when communities are (on average) smaller and networks larger in size.
+
+**Summary**
+
+We have carried out a comparative analysis of the performances of algorithms for community detection on various graphs: the GN and LFR benchmarks and random graphs.
+
+Link direction, weights and the possibility for communities to overlap have been taken into account in dedicated tests.
+
+We conclude that the Infomap method by Rosvall and Bergstrom is the best performing on the set of benchmarks we have examined here. In particular, its results on the LFR benchmark graphs, which are much more difficult to examine than the GN benchmark graphs, are encouraging about the reliability of the method in applications
+to real graphs. Among the other things, the method can be applied to weighted and directed graphs as well, with excellent performances, so it has a large spectrum of potential applications.
+
+The algorithms by Blondel et al. and by Ronhovde and Nussinov (RN) also look very good from our analysis and could be used as well. In fact, for a study of the community structure in real graphs, one could think of using all three methods, to be able to extract some algorithm-independent information.
+
+Furthermore, these methods have a low computational complexity, so one could use them on graphs with millions of nodes and links. On the other hand, the algorithms are not able to account for overlapping communities, so they need to be properly refined to deal with this possibility, which is common in many real systems.
+
+One may object that, despite the features planted in the LFR benchmark, i. e. the fat-tailed distributions of
+degree and community size, which are actually observed in real networks, our artificial graphs are still different from real systems.
+
+For instance, the clustering coefficient of the LFR benchmark is very low, due to the very small number of triangles, whereas real networks are characterized by many triangles and consequently a high clustering coefficient.
+
+On the one hand the GN benchmark also has very few triangles and low clustering coefficient (the LFR benchmark is just a generalization of the GN benchmark), nevertheless people have used it extensively for testing algorithms.
+
+On the other hand, nothing forbids to modify the building mechanism of the LFR benchmark so that it does include triangles. This is actually a potentially interesting improvement of the benchmark, that deserves some attention in the future.
+
+Another important remark is in order. Our whole analysis has made use of graphs with a “flat” community structure, without hierarchy. Many real networks instead have a hierarchical community structure, with communities inside other communities.
+
+Good methods must be able to understand when a network has no communities, a flat or a hierarchical community structure. For an analysis of this kind we would need hierarchical benchmarks.
+
+There is actually a hierarchical version of the GN benchmark, not yet one of the LFR benchmark, which is sorely needed. Methods to find communities in multipartite graphs have yet to be tested as well.
 
 #### Empirical Comparison of Algorithms for Network Community Detection
 
