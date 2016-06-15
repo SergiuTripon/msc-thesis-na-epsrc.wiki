@@ -1,23 +1,23 @@
 ###Contents
 
-* [Overview](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-overview)
-    * Properties
-    * Applications
-    * Algorithms for finding communities
-    * Testing methods of finding communities algorithms
-* [Community Detection and Mining in Social Media Class](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-detection-and-mining-in-social-media-class)
+* **[Overview](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-overview)**
+    * [Properties](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-properties)
+    * [Applications](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-applications)
+    * [Algorithms for finding communities](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-algorithms-for-finding-communities)
+    * Testing methods of finding communities algorithms(https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-testing-methods-of-finding-communities-algorithms)
+* **[Community Detection and Mining in Social Media Class](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature#user-content-community-detection-and-mining-in-social-media-class)**
     * Community Structure
     * Community Detection
     * Community Detection Evaluation
-* [Community Detection]()
-    * Community structure in social and biological networks
+* **[Community Detection]()**
+    * [Community structure in social and biological networks]()
         * Detecting Community Structure
         * Edge "Betweenness" and Community Structure
         * Tests of the Method
         * Applications
-* [Finding and evaluating community structure in networks]()
-* [Topic-oriented community detection of rating-based social networks]()
-* [Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media]()
+    * [Finding and evaluating community structure in networks]()
+    * [Topic-oriented community detection of rating-based social networks]()
+    * [Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media]()
 
 ### Overview
 
