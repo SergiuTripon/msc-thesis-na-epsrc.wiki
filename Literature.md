@@ -514,9 +514,57 @@ that is maximized by means of the expectation-maximization technique [40].
 
     The relevant scales are identified by checking for the stability of the partitions obtained for given values of the resolution parameter. This is done by computing the similarity of partitions obtained for the same resolution parameter but starting from different initial conditions.
 
-    Peaks in the similarity spectrum correspond to stable/relevant partitions. The method is rather fast, its complexity is slightly superlinear in the number of links of the graph. In the following we will refer to the method as RN.
+    Peaks in the similarity spectrum correspond to stable/relevant partitions. The method is rather fast, its complexity is slightly superlinear in the number of links of the graph. In the following we will refer to the method as **RN**.
 
 #####Tests on the GN benchmark
+
+As we have explained, for the GN benchmark communities are well defined (in principle) up until a value 3/4 = 0.75 for the mixing parameter. We will indicate the mixing parameter with the symbol *μ<sub>t</sub>* to mean that we refer to topology.
+
+Most methods perform rather well, although all of them start to fail much earlier than the expected threshold of 3/4.
+
+* **Algorithm of Girvan and Newman (GN)**
+
+    The GN algorithm performs about as well as the MCL.
+
+* **Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)**
+
+    The MCL is better than the method by Radicchi et al., but is outperformed by modularity-based methods (simulated annealing, Clauset et al., Blondel et al.), which generally do quite well on the GN benchmark, something that was already known from the literature.
+
+* **Exhaustive modularity optimization via simulated annealing (simulated annealing)**
+
+    The MCL is better than the method by Radicchi et al., but is outperformed by modularity-based methods (simulated annealing, Clauset et al., Blondel et al.), which generally do quite well on the GN benchmark, something that was already known from the literature.
+
+* **Fast modularity optimization by Blondel et al. (Blondel et al.)**
+
+    The MCL is better than the method by Radicchi et al., but is outperformed by modularity-based methods (simulated annealing, Clauset et al., Blondel et al.), which generally do quite well on the GN benchmark, something that was already known from the literature.
+
+* **Algorithm by Radicchi et al.**
+
+    The method by Radicchi et al. does not have a remarkable performance either, as it also starts to fail for low values of *μ<sub>t</sub>*, although it does better than the Cfinder.
+
+* **Cfinder**
+
+    The Cfinder fails to detect the communities even when *μ<sub>t</sub>*∼0, when they are very well identified. This is due to the fact that, even when *μ<sub>t</sub>* is small, the probe clique that explores the system manages to pass from one group to the other and yields much larger groups, often spanning the whole graph.
+
+* **Markov Cluster Algorithm (MCL)**
+
+    The MCL is better than the method by Radicchi et al., but is outperformed by modularity-based methods (simulated annealing, Clauset et al., Blondel et al.), which generally do quite well on the GN benchmark, something that was already known from the literature.
+
+* **Structural algorithm by Rosvall and Bergstrom (Infomod)**
+
+    Both methods by Rosvall and Bergstrom have a good performance. In fact, up until *μ<sub>t</sub>*, they always guess the planted partition in four clusters.
+
+* **Dynamic algorithm by Rosvall and Bergstrom (Infomap)**
+
+    Both methods by Rosvall and Bergstrom have a good performance. In fact, up until *μ<sub>t</sub>*, they always guess the planted partition in four clusters.
+
+* **Spectral algorithm by Donetti and Muñoz (DM)**
+
+    The DM and RN methods have a comparable performance as the exhaustive optimization of modularity via simulated annealing.
+
+* **Potts model approach by Ronhovde and Nussinov (RN)**
+
+    The DM and RN methods have a comparable performance as the exhaustive optimization of modularity via simulated annealing.
 
 #####Tests on the LFR benchmark
 
