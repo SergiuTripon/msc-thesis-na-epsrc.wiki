@@ -21,6 +21,11 @@
         * [Experiment and analysis](#user-content-experiment-and-analysis)
 * **[Community Detection Projects](#user-content-community-detection-projects)**
     * [Analysis of citation networks](#user-content-analysis-of-citation-networks)
+        * [Introduction](#user-content-introduction)
+        * [Data collection and network construction](#user-content-data-collection-and-network-construction)
+        * [Community detection and naming the communities](#user-content-community-detection-and-naming-the-communities)
+        * [Results](#user-content-results)
+        * [Conclusion](#user-content-conclusion)
 * **[Comparison of Community Detection methods](#user-content-comparison-of-community-detection-methods)**
     * [Community detection algorithms: a comparative analysis](#user-content-community-detection-algorithms-a-comparative-analysis)
         * [GN (Girvan and Newman) benchmark](#user-content-gn-girvan-and-newman-benchmark)
