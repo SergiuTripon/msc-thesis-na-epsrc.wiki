@@ -196,7 +196,7 @@ Roughly, community detection methods can be divided into 4 categories (not exclu
 
 ### Community Detection
 
-#### Community structure in social and biological networks (2002)
+#### Community structure in social and biological networks
 
 Authors propose a method for detecting community structure and apply it to the study of a number of different social and biological networks.
 
@@ -322,7 +322,7 @@ communities, with P<sub>out</sub> \< P<sub>in</sub>. The probabilities were chos
 
 Similar to **Community structure in social and biological networks** above.
 
-#### Topic-oriented community detection of rating-based social networks (2015)
+#### Topic-oriented community detection of rating-based social networks
 
 The goal of this paper is to demonstrate the effect of topic consideration in finding more meaningful communities in social networking sites in which the users express their feelings toward different objects (like movies) by means of rating.
 
