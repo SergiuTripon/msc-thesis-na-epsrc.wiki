@@ -1,13 +1,13 @@
 ### Contents
 
-* **Networks**
-    * Main Networks
-        * Community Detection in EPSRC's Research topic-based and area-based networks
-        * Community Detection in EPSRC's researcher-based network
-    * Other Potential Networks
-* **Community Detection Methods**
-    * Infomap
-    * Girvan-Newman
+* **[Networks](#user-content-networks)**
+    * [Main Networks](#user-content-main-networks)
+        * [Community Detection in EPSRC's Research topic-based and area-based networks](#user-content-community-detection-in-epsrcs-research-topic-based-and-area-based-networks)
+        * [Community Detection in EPSRC's researcher-based network](#user-content-community-detection-in-epsrcs-researcher-based-network)
+    * [Other Potential Networks](#user-content-other-potential-networks)
+* **[Community Detection Methods](#user-content-community-detection-methods)**
+    * [Dynamic algorithm by Rosvall and Bergstrom (Infomap)](user-content-dynamic-algorithm-by-rosvall-and-bergstrom-(infomap))
+    * [Algorithm of Girvan and Newman (GN)](user-content-algorithm-of-girvan-and-newman-(gn))
 * **Tools**
     * Analysis Tools
         * iGraph
@@ -60,9 +60,9 @@ The researcher-based network can be constructed in a number of ways:
 
 ### Community detection methods
 
-#### Infomap
+#### Dynamic algorithm by Rosvall and Bergstrom (Infomap)
 
-#### Girvan-Newman
+#### Algorithm of Girvan and Newman (GN)
 
 ---
 
