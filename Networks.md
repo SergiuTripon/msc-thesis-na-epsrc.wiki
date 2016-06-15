@@ -156,9 +156,8 @@ Researchers linked by either research grants or research topics.
 
 #### EPSRC Tree
 
-* Research area/topic
+* **Research area/topic**
     * Grants
     * Principal Investigator/Other Investigator/Researcher Co-Investigators
-
-* Researcher Details
+* **Researcher Details**
     * Current EPSRC-Supported Research Topics
