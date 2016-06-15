@@ -19,7 +19,7 @@
     * [Topic-oriented community detection of rating-based social networks](#user-content-topic-oriented-community-detection-of-rating-based-social-networks)
     * [Social Features of Online Networks: The Strength of Intermediary Ties in Online Social Media](#user-content-social-features-of-online-networks-the-strength-of-intermediary-ties-in-online-social-media-not-sure-if-useful)
 * **[Comparison of Community Detection methods](#user-content-comparison-of-community-detection-methods)**
-    * [Community detection algorithms: a comparative analysis (2010)](#user-content-community-detection-algorithms-a-comparative-analysis-2010)
+    * [Community detection algorithms: a comparative analysis (Lancichinetti et al., 2010)](#user-content-community-detection-algorithms-a-comparative-analysis-2010)
         * [GN (Girvan and Newman) benchmark](#user-content-gn-girvan-and-newman-benchmark)
         * [LFR benchmark](#user-content-lfr-benchmark)
         * [The Algorithms](#user-content-the-algorithms)
@@ -392,7 +392,7 @@ Uncertain whether this paper is useful or not.
 
 ### Comparison of Community Detection methods
 
-#### Community detection algorithms: a comparative analysis (2010)
+#### Community detection algorithms: a comparative analysis (Lancichinetti et al., 2010)
 
 Many methods have been developed, using tools and techniques from disciplines like physics, biology, applied mathematics, computer and social sciences.
 
