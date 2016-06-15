@@ -6,8 +6,8 @@
         * [Community Detection in EPSRC's researcher-based network](#user-content-community-detection-in-epsrcs-researcher-based-network)
     * [Other Potential Networks](#user-content-other-potential-networks)
 * **[Community Detection Methods](#user-content-community-detection-methods)**
-    * [Dynamic algorithm by Rosvall and Bergstrom (Infomap)](user-content-dynamic-algorithm-by-rosvall-and-bergstrom-(infomap))
-    * [Algorithm of Girvan and Newman (GN)](user-content-algorithm-of-girvan-and-newman-(gn))
+    * [Dynamic algorithm by Rosvall and Bergstrom (Infomap)](#user-content-dynamic-algorithm-by-rosvall-and-bergstrom-(infomap))
+    * [Algorithm of Girvan and Newman (GN)](#user-content-algorithm-of-girvan-and-newman-(gn))
 * **Tools**
     * Analysis Tools
         * iGraph
