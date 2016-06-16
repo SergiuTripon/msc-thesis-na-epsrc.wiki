@@ -35,6 +35,9 @@
         * [Tests on the LFR benchmark](#user-content-tests-on-the-lfr-benchmark)
         * [Summary](#user-content-summary)
     * [On Accuracy of Community Structure Discovery Algorithms](#user-content-on-accuracy-of-community-structure-discovery-algorithms)
+        * [Community Detection Algorithms]()
+        * [Method]()
+        * [Results]()
 
 ---
 
@@ -801,7 +804,7 @@ ones;
     * to compare the algorithms, we average the measured NMI values over the 25 networks of each sample;
     * to assess their influence, we calculate Pearson’s correlation between each parameter and the NMI values;
 
-##### Results & Discussion
+##### Results
 
 * In all cases Infomap outperforms all the other algorithms under investigation. It succeeds in identifying the communities even for high mixing coefficient values.
 * Walktrap, MarkovCluster, SpinGlass and Louvain also have an excellent performance level, although not as good.
