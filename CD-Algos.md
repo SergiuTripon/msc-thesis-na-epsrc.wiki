@@ -1,9 +1,10 @@
 ####Contents
 
-* **[Infomap](#user-content-infomap-dynamic-algorithm-by-rosvall-and-bergstrom)**
-    * [Description](#user-content-description)
-    * [Advantages](#user-content-advantages)
-    * [Disadvantages](#user-content-disadvantages)
+* **[Infomap (INP by Rosvall and Bergstrom)](#user-content-infomap-inp-by-rosvall-and-bergstrom)**
+* **[Walktrap (WT by Pons and Latapy)](#user-content-walktrap-wt-by-pons-and-latapy)**
+* **[Spinglass (SG by Reichardt and Bornholdt)](#user-content-spinglass-sg-by-reichardt-and-bornholdt)**
+* **[Louvain (LV by Blondel et al.)](#user-content-louvain-lv-by-blondel-et-al)**
+* **[Commfind (CF by Donetti and Muñoz)](#user-content-commfind-cf-by-donetti-and-muñoz)**
 
 ---
 
