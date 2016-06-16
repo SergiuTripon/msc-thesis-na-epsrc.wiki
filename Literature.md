@@ -34,6 +34,7 @@
         * [Tests on the GN benchmark](#user-content-tests-on-the-gn-benchmark)
         * [Tests on the LFR benchmark](#user-content-tests-on-the-lfr-benchmark)
         * [Summary](#user-content-summary)
+    * [On Accuracy of Community Structure Discovery Algorithms](#user-content-on-accuracy-of-community-structure-discovery-algorithms)
 
 ---
 
@@ -755,3 +756,9 @@ Good methods must be able to understand when a network has no communities, a fla
 There is actually a hierarchical version of the GN benchmark, not yet one of the LFR benchmark, which is sorely needed. Methods to find communities in multipartite graphs have yet to be tested as well.
 
 [Go to top](#user-content-contents)
+
+#### On Accuracy of Community Structure Discovery Algorithms
+
+* **Year**: 
+* **Authors**: Günce Keziban Orman, Vincent Labatut, Hocine Cherifi 
+
