@@ -35,9 +35,9 @@
         * [Tests on the LFR benchmark](#user-content-tests-on-the-lfr-benchmark)
         * [Summary](#user-content-summary)
     * [On Accuracy of Community Structure Discovery Algorithms](#user-content-on-accuracy-of-community-structure-discovery-algorithms)
-        * [Community Detection Algorithms]()
-        * [Method]()
-        * [Results]()
+        * [Community Detection Algorithms](#user-content-community-detection-algorithms)
+        * [Method](#user-content-method)
+        * [Results](#user-content-results-1)
 
 ---
 
@@ -762,7 +762,7 @@ There is actually a hierarchical version of the GN benchmark, not yet one of the
 
 #### On Accuracy of Community Structure Discovery Algorithms
 
-* **Year**: 
+* **Year**: 2011
 * **Authors**: Günce Keziban Orman, Vincent Labatut, Hocine Cherifi 
 
 ##### Community Detection Algorithms
