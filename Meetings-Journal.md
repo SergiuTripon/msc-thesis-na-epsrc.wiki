@@ -1,7 +1,13 @@
 ### Contents
 
 * **[7th June 2016](#user-content-7th-june-2016-3pm-340pm)**
+    * [Discussed](#user-content-discussed)
+    * [Done](#user-content-done)
+    * [To Do](#user-content-to-do)
 * **[16th June 2016](#user-content-16th-june-2016-2pm-240pm)**
+    * [Discussed](#user-content-discussed-1)
+    * [Done](#user-content-done-1)
+    * [To Do](#user-content-to-do-1)
 
 ---
 
@@ -9,10 +15,10 @@
 
 #### Discussed
 
-* check the data provided by EPSRC and what can be done with it
-* find research papers about community detection
-* find research papers about community detection methods
-* find research papers about comparison of community detection methods
+* <del>check the data provided by EPSRC and what can be done with it</del>
+* <del>find research papers about community detection</del>
+* <del>find research papers about community detection methods</del>
+* <del>find research papers about comparison of community detection methods</del>
 * find information about other research councils
 * find library studies related to classification of topics or areas
 
