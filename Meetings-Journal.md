@@ -35,6 +35,8 @@
 
 ### 16th June 2016 (2pm-2:40pm)
 
+#### Discussed
+
 * see how other website categorise information (e.g. Wikipedia)
 * decide which networks to create and how to create them
 * decide which data to use and how to use it
