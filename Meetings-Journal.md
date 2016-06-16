@@ -1,13 +1,7 @@
 ### Contents
 
-* **[7th June 2016](#user-content-7th-june-2016-3pm-340pm)**
-    * [To Do](#user-content-to-do)
-    * [Doing](#user-content-doing)
-    * [Done](#user-content-done)    
+* **[7th June 2016](#user-content-7th-june-2016-3pm-340pm)** 
 * **[16th June 2016](#user-content-16th-june-2016-2pm-240pm)**
-    * [To Do](#user-content-to-do-1)
-    * [Doing](#user-content-doing-1)
-    * [Done](#user-content-done-1)
 
 ---
 
@@ -22,7 +16,9 @@
 * find information about other research councils
 * find library studies related to classification of topics or areas
 
-#### Doing
+---
+
+### 16th June 2016 (2pm-2:40pm)
 
 #### Done
 
@@ -34,10 +30,6 @@
 * created a research area-based network
 * documented and experimented with different network analysis and visualisation tools
 
----
-
-### 16th June 2016 (2pm-2:40pm)
-
 #### To Do
 
 * see how other website categorise information (e.g. Wikipedia)
@@ -46,7 +38,3 @@
 * see what the Research Data Management Plan involves
 * extract past grant portfolio (1990-2000 and 2000-2010)
 * create plan (maybe flowchart) of future actions to be taken
-
-#### Doing
-
-#### Done
