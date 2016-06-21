@@ -46,21 +46,34 @@ Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/
 
 ### Tools
 
-#### iGraph
-* 10 functions related to communities
+#### IDEs
 
-#### NetworkX
-* 6 functions related to communities
+* **PyCharm**
+    * develop web-scraper
+    * integrate analysis and visualisation tools 
 
-#### Stanford SNAP
-* 4 functions related to communities
+#### Analysis and Visualisation Tools
 
-#### Gephi
-* provides quick way to visualise networks
-* allows export of network in various formats
-
-#### Graphistry
-* provides quick way to visualise networks
-* produces "pleasing to the eye" networks
-* provides complex interface for basic analysis
-* provides loading and visualisation of extremely large networks
+* **iGraph**
+    * 10 functions related to communities
+    * analysing the networks
+    * visualising the networks
+    * applying community detection algorithms to the networks
+* **NetworkX**
+    * 6 functions related to communities
+    * analysing the networks
+    * visualising the networks
+    * applying community detection algorithms to the networks
+* **Stanford SNAP**
+    * 4 functions related to communities
+    * analysing the networks
+    * visualising the networks
+    * applying community detection algorithms to the networks
+* **Gephi**
+    * visualising networks quickly
+    * exporting network in various formats
+* **Graphistry**
+    * visualising networks quickly
+    * performing basic analysis on the networks
+    * visualising the networks
+    * loading and visualising extremely large networks
