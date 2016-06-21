@@ -1,8 +1,12 @@
 ### Scope
 
+---
+
 ### Literature Survey
 
 The Literature Survey can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey).
+
+---
 
 ### Data
 
