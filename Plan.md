@@ -40,7 +40,10 @@ Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/
 
 ---
 
-### Methods
+### Community Detection Methods
+
+#### Dynamic algorithm by Rosvall and Bergstrom (Infomap)
+#### Algorithm of Girvan and Newman (GN)
 
 ---
 
