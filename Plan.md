@@ -10,7 +10,7 @@
 
 [[https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_flow_chart.png|alt=Research Topic-based Network - Flow Chart]]
 
-Click [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_flow_chart.png) to see full image.
+Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/topic_network_flow_chart.png?token=AJsbIy_GNrgYXgOe7FEg-9Jn35_W4NvOks5XcvbHwA%3D%3D) to see full image.
 
 #### Researcher-based network
 
