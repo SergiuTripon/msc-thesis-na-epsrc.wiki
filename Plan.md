@@ -8,7 +8,7 @@
 * **Edges**: Common Research Grants
 * **Edge Weight**: Number and Value of Common Research Grants
 
-[[https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_flow_chart.png|alt=Research Topic-based Network - Flow Chart]]
+[[https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_flow_chart.png|alt=Research Topic-based Network - Flow Chart]](https://github.com/SergiuTripon/)
 
 #### Researcher-based network
 
