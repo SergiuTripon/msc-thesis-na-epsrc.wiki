@@ -1,4 +1,10 @@
-### Networks
+### Scope
+
+### Literature Survey
+
+The Literature Survey can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey).
+
+### Data
 
 #### Research topic-based network
 
@@ -40,7 +46,7 @@ Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/
 
 ---
 
-### Community Detection Methods
+### Algorithms
 
 #### Dynamic algorithm by Rosvall and Bergstrom (Infomap)
 #### Algorithm of Girvan and Newman (GN)
