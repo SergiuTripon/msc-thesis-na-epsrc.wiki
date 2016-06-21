@@ -14,6 +14,14 @@ Taking into account the volume of funding, the application successful rate, and 
 
 ---
 
+### Research Questions
+
+---
+
+### Value
+
+---
+
 ### Literature Survey
 
 The Literature Survey can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey).
