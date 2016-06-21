@@ -52,7 +52,11 @@ Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/
     * develop web-scraper
     * integrate analysis and visualisation tools 
 
-#### Analysis and Visualisation Tools
+#### Spreadsheet
+
+* **Microsoft Excel**
+
+#### Analysis and Visualisation
 
 * **iGraph**
     * 10 functions related to communities
