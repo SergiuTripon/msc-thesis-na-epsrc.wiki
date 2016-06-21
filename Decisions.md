@@ -23,9 +23,7 @@
 
 ### Networks
 
-#### Main Networks
-
-##### Community Detection in EPSRC's Research topic-based and area-based networks
+#### Research topic-based network
 
 EPSRC provides both its current research areas and research topics. The number of research topics is larger than the number of research areas. My understanding is that a significant number of research topics have to be to be covered by a few research areas. Currently, EPSRC's Grants on Web (GoW) lists 118 research areas and 223 research topics. Interestingly, there are 24 research areas and topics which share the same name.
 
@@ -43,7 +41,7 @@ By revealing and analysing the communities in the topic-based network, I believe
     * analyse community structure through both the obtained data and visualisation
 * **analyse the correlation between the research topic-based and area-based communities**
 
-##### Community Detection in EPSRC's researcher-based network
+#### Researcher-based network
 
 The researcher-based network can be constructed in a number of ways:
 
@@ -58,8 +56,8 @@ The researcher-based network can be constructed in a number of ways:
 
 #### Other Potential Networks
 
-##### Community Detection in EPSRC's organisation-based network
-##### Community Detection in EPSRC's region-based network
+##### Organisation-based network
+##### Region-based network
 
 ---
 
