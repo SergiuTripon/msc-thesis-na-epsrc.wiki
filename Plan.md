@@ -38,25 +38,29 @@ Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/
 
 Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_b_flow_chart.png?token=AJsbIyRvnzwz9j71-bg3knS0UzWjIsY5ks5XcvcHwA%3D%3D) to see full image.
 
-#### Methods
+---
+
+### Methods
+
+---
 
 ### Tools
 
 #### iGraph
-    * 10 functions related to communities
+* 10 functions related to communities
 
 #### NetworkX
-    * 6 functions related to communities
+* 6 functions related to communities
 
 #### Stanford SNAP
-    * 4 functions related to communities
+* 4 functions related to communities
 
 #### Gephi
-    * provides quick way to visualise networks
-    * allows export of network in various formats
+* provides quick way to visualise networks
+* allows export of network in various formats
 
 #### Graphistry
-    * provides quick way to visualise networks
-    * produces "pleasing to the eye" networks
-    * provides complex interface for basic analysis
-    * provides loading and visualisation of extremely large networks
+* provides quick way to visualise networks
+* produces "pleasing to the eye" networks
+* provides complex interface for basic analysis
+* provides loading and visualisation of extremely large networks
