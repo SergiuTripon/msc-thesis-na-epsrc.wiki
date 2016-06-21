@@ -22,7 +22,7 @@ Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/
 * **Edges**: Common Research Topics
 * **Edge Weight**: Number and Value (Maybe) of Common Research Topics 
 
-[[https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_a_flow_chart.png|alt=Researcher-based Network (Plan A) - Flow Chart]]
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_a_flow_chart.png "Researcher-based Network (Plan A) - Flow Chart"]
 
 Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_a_flow_chart.png?token=AJsbIy46PckQERxMkj9Bia1HHONFeaymks5XcvbswA%3D%3D) to see full image.
 
@@ -34,7 +34,7 @@ Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/
 * **Edges**: Common Research Grants
 * **Edge Weight**: Number and Value of Common Research Grants
 
-[[https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_b_flow_chart.png|alt=Researcher-based Network (Plan B) - Flow Chart]]
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_b_flow_chart.png "Researcher-based Network (Plan B) - Flow Chart")
 
 Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_b_flow_chart.png?token=AJsbIyRvnzwz9j71-bg3knS0UzWjIsY5ks5XcvcHwA%3D%3D) to see full image.
 
