@@ -1,4 +1,4 @@
-### Objective
+### Scope
 
 [EPSRC](https://www.epsrc.ac.uk/) is one of the UK’s research councils.
 
