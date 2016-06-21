@@ -8,6 +8,8 @@
 * **Edges**: Common Research Grants
 * **Edge Weight**: Number and Value of Common Research Grants
 
+[[https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_flow_chart.png|alt=Research Topic-based Network - Flow Chart]]
+
 #### Researcher-based network
 
 ##### Plan A
@@ -18,6 +20,8 @@
 * **Edges**: Common Research Topics
 * **Edge Weight**: Number and Value (Maybe) of Common Research Topics 
 
+[[https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_a_flow_chart.png|alt=Researcher-based Network (Plan A) - Flow Chart]]
+
 ##### Plan B
 
 * **Type**: Undirected
@@ -25,3 +29,5 @@
 * **Node Size**: Number and Value of Research Grants related to the Researchers
 * **Edges**: Common Research Grants
 * **Edge Weight**: Number and Value of Common Research Grants
+
+[[https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_b_flow_chart.png|alt=Researcher-based Network (Plan B) - Flow Chart]]
