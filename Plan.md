@@ -37,3 +37,7 @@ Click [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wik
 [[https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_b_flow_chart.png|alt=Researcher-based Network (Plan B) - Flow Chart]]
 
 Click [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_b_flow_chart.png) to see full image.
+
+#### Methods
+
+#### Tools
