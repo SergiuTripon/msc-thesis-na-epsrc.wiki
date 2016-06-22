@@ -132,6 +132,17 @@ Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/
 
 ---
 
+### [Industrial sector-based network](http://gow.epsrc.ac.uk/NGBOListSectors.aspx)
+
+Industrial sectors linked by research grants.
+
+#### EPSRC Tree
+
+* Industrial sectors
+    * Grants
+
+---
+
 ### [Region-based network](http://gow.epsrc.ac.uk/NGBOChooseRegion.aspx)
 
 Regions linked by research grants.
@@ -187,17 +198,6 @@ Therefore, by comparing the grants from each research areas and keeping note of 
 * **Number of Communities**: 7
 * **Average Clustering Coefficient**: 0.526
 * **Total triangles**: 6795
-
----
-
-### [Industrial sector-based network](http://gow.epsrc.ac.uk/NGBOListSectors.aspx)
-
-Industrial sectors linked by research grants.
-
-#### EPSRC Tree
-
-* Industrial sectors
-    * Grants
 
 ---
 
