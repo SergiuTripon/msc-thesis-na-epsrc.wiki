@@ -58,7 +58,7 @@ Therefore, by comparing the grants from each research areas and keeping note of 
 
 ---
 
-#### [Research topic-based network (A)](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
+### [Research topic-based network (A)](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
 
 Research topics linked by research grants.
 
@@ -83,7 +83,7 @@ Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/
 
 ---
 
-#### [Research topic-based network (A)](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
+### [Research topic-based network (A)](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
 
 Research topics linked by researchers.
 
@@ -103,7 +103,8 @@ Research topics linked by researchers.
 #### Workflow
 
 ---
-#### [Industrial sector-based network](http://gow.epsrc.ac.uk/NGBOListSectors.aspx)
+
+### [Industrial sector-based network](http://gow.epsrc.ac.uk/NGBOListSectors.aspx)
 
 Industrial sectors linked by research grants.
 
@@ -114,7 +115,7 @@ Industrial sectors linked by research grants.
 
 ---
 
-#### [Scheme-based network](http://gow.epsrc.ac.uk/NGBOListSchemes.aspx)
+### [Scheme-based network](http://gow.epsrc.ac.uk/NGBOListSchemes.aspx)
 
 Schemes linked by research grants.
 
@@ -127,7 +128,7 @@ Schemes linked by research grants.
 
 ---
 
-#### [Socio-economic theme-based network](http://gow.epsrc.ac.uk/NGBOListSocioThemes.aspx)
+### [Socio-economic theme-based network](http://gow.epsrc.ac.uk/NGBOListSocioThemes.aspx)
 
 Socio-economic themes linked by research grants.
 
@@ -138,7 +139,7 @@ Socio-economic themes linked by research grants.
 
 ---
 
-#### [Theme-based network](http://gow.epsrc.ac.uk/NGBOListThemes.aspx)
+### [Theme-based network](http://gow.epsrc.ac.uk/NGBOListThemes.aspx)
 
 Themes linked by research grants.
 
@@ -150,7 +151,7 @@ Themes linked by research grants.
 
 ---
 
-#### [Region-based network](http://gow.epsrc.ac.uk/NGBOChooseRegion.aspx)
+### [Region-based network](http://gow.epsrc.ac.uk/NGBOChooseRegion.aspx)
 
 Regions linked by research grants.
 
@@ -163,7 +164,7 @@ Regions linked by research grants.
 
 ---
 
-#### [Organisation-based network](http://gow.epsrc.ac.uk/NGBOListOrganisations.aspx)
+### [Organisation-based network](http://gow.epsrc.ac.uk/NGBOListOrganisations.aspx)
 
 Organisations linked by research grants.
 
@@ -175,7 +176,7 @@ Organisations linked by research grants.
 
 ---
 
-#### [Project partner-based network](http://gow.epsrc.ac.uk/NGBOListPartners.aspx)
+### [Project partner-based network](http://gow.epsrc.ac.uk/NGBOListPartners.aspx)
 
 Project partners linked by research grants.
 
@@ -183,6 +184,8 @@ Project partners linked by research grants.
 
 * Partners
     * Grants
+
+---
 
 ### [Researcher-based network (A)](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1)
 
@@ -206,6 +209,8 @@ Researchers linked by either research grants or research topics.
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_a_flow_chart.png "Researcher-based Network (Plan A) - Flow Chart")
 
 Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_a_flow_chart.png?token=AJsbIy46PckQERxMkj9Bia1HHONFeaymks5XcvbswA%3D%3D) to see full image.
+
+---
 
 ### [Researcher-based network (B)](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1)
 
