@@ -340,8 +340,6 @@ communities, with P<sub>out</sub> \< P<sub>in</sub>. The probabilities were chos
 
 Similar to **Community structure in social and biological networks** above.
 
-[Go to top](#user-content-contents)
-
 #### Topic-oriented community detection of rating-based social networks
 
 * **Year**: 2015
@@ -407,8 +405,6 @@ social objects they are involved in;
     In the process of classical community detection approach, a community detection algorithm is applied to a network in which the weight of the edges represents the number of communications between relevant nodes. In this condition, no content analysis is done.
 
     Modularity and Purity has higher values in the topic-oriented framework, since the basic network is partitioned into topical clusters, and each identified community includes members who have the same topic of interest.
-
-[Go to top](#user-content-contents)
 
 ---
 
@@ -762,8 +758,6 @@ Good methods must be able to understand when a network has no communities, a fla
 
 There is actually a hierarchical version of the GN benchmark, not yet one of the LFR benchmark, which is sorely needed. Methods to find communities in multipartite graphs have yet to be tested as well.
 
-[Go to top](#user-content-contents)
-
 #### On Accuracy of Community Structure Discovery Algorithms
 
 * **Year**: 2011
@@ -817,5 +811,3 @@ ones;
 * The network size and the average degree are two other parameters which influence algorithms performance.
 * When the network size increases, some algorithms (Infomap, Infomod, Louvain) perform better, some others perform worse (Commfind, SpinGlass, LeadingEigenvector, Louvain, Radetal) and for the rest of the algorithms (Walktrap, FastGreedy, MarkovCluster), the performances does not change.
 * For all algorithms, the higher the degree, the better the performance.
-
-[Go to top](#user-content-contents)
