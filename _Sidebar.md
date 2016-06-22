@@ -8,3 +8,4 @@
 * **[Algorithms](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms)**
 * **[Tools](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools)**
 * **[Plan](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Plan)**
+* **[Meetings Journal](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Meetings-Journal)
