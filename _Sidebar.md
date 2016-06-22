@@ -6,4 +6,4 @@
 * **[Literature Survey](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey)**
 * **[Data](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Data)**
 * **[Algorithms](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms)**
-* **[Tools](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms)**
+* **[Tools](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools)**
