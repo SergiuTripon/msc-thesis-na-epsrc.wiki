@@ -1,4 +1,4 @@
-> [Wiki](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ **Plan**
+> [Plan](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ **Plan**
 
 ---
 
