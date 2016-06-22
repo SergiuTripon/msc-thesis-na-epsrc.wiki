@@ -4,11 +4,11 @@
     * [EPSRC Tree](#user-content-epsrc-tree)
     * [Description](#user-content-description)
     * [Network Metrics](#user-content-network-metrics)
-* **[Research topic-based network](#user-content-research-topic-based-network-a)**
+* **[Research topic-based network (A)](#user-content-research-topic-based-network-a)**
     * [EPSRC Tree](#user-content-epsrc-tree-1)
     * [Description](#user-content-description-1)
     * [Workflow](#user-content-workflow)
-* **[Research topic-based network](#user-content-research-topic-based-network-b)**
+* **[Research topic-based network (B)](#user-content-research-topic-based-network-b)**
     * [EPSRC Tree](#user-content-epsrc-tree-2)
     * [Description](#user-content-description-2)
     * [Workflow](#user-content-workflow-1)
