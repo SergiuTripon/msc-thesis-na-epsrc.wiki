@@ -36,7 +36,7 @@
 
 ### Analysis and Visualisation
 
-#### [iGraph](http://igraph.org/python/)
+#### <a href="http://igraph.org/python/" target="_blank">iGraph</a>
 
 * 10 functions related to communities
 * analysing the networks
