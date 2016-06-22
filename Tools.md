@@ -1,19 +1,44 @@
 ### Contents
 
-* **[iGraph](#user-content-igraph)**
-    * [Functions related to communities](#user-content-functions-related-to-communities)
-* **[NetworkX](#user-content-networkx)**
-    * [Functions related to communities](#user-content-functions-related-to-communities-1)
-* **[Stanford SNAP](#user-content-stanford-snap)**
-    * [Functions related to communities](#user-content-functions-related-to-communities-2)
-* **[Gephi](https://gephi.org/)**
-* **[Graphistry](https://github.com/graphistry/pygraphistry)**
+* **[IDEs](user-content-ides)**
+    * [JetBrains PyCharm](#user-content-jetbrains-pycharm)
+* **[Spreadsheet](#user-content-spreadsheet)**
+    * [Microsoft Excel](#user-content-microsoft-excel)
+* **[Analysis and Visualisation](#user-content-analysis-and-visualisation)**
+    * [iGraph](#user-content-igraph)
+    * [NetworkX](#user-content-networkx)
+    * [Stanford SNAP](#user-content-stanford-snap)
+    * [Gephi](https://gephi.org/)
+    * [Graphistry](https://github.com/graphistry/pygraphistry)
 
 ---
 
-###[iGraph](http://igraph.org/python/)
+### IDEs
 
-####Functions related to communities
+#### JetBrains PyCharm
+
+* develop web-scraper
+* integrate analysis and visualisation tools
+
+---
+
+### Spreadsheet
+
+#### Microsoft Excel
+
+* performing statistical analysis on the data
+
+---
+
+### Analysis and Visualisation
+#### [iGraph](http://igraph.org/python/)
+
+* 10 functions related to communities
+* analysing the networks
+* visualising the networks
+* applying community detection algorithms to the networks
+
+##### Functions related to communities
 
 * **[community_fastgreedy](http://igraph.org/python/doc/igraph.Graph-class.html#community_fastgreedy)**
 
@@ -131,11 +156,14 @@
 
     * Pascal Pons, Matthieu Latapy: Computing communities in large networks using random walks, http://arxiv.org/abs/physics/0512106.
 
----
+#### [NetworkX](https://github.com/networkx/networkx)
 
-###[NetworkX](https://github.com/networkx/networkx)
+* 6 functions related to communities
+* analysing the networks
+* visualising the networks
+* applying community detection algorithms to the networks
 
-####Functions related to communities
+##### Functions related to communities
 
 * **[kernighan_lin_bisection](http://networkx.readthedocs.io/en/latest/reference/generated/networkx.algorithms.community.kernighan_lin.kernighan_lin_bisection.html#networkx.algorithms.community.kernighan_lin.kernighan_lin_bisection)**
 
@@ -207,11 +235,14 @@
 
     Finds communities in a graph using the Girvan–Newman method.
 
----
+#### [Stanford SNAP](https://github.com/snap-stanford/snap-python)
 
-###[Stanford SNAP](https://github.com/snap-stanford/snap-python)
+* 4 functions related to communities
+* analysing the networks
+* visualising the networks
+* applying community detection algorithms to the networks
 
-####Functions related to communities
+##### Functions related to communities
 
 * **[CommunityCNM](http://snap.stanford.edu/snappy/doc/reference/CommunityCNM.html)**
 
@@ -236,3 +267,15 @@
     **Description**
 
     Computes the modularity score of a set of node ids NIdV in Graph. The function runs much faster if the number of edges in Graph is provided in the optional GEdges parameter.
+
+#### [Gephi](https://github.com/gephi/gephi)
+
+* visualising networks quickly
+* exporting network in various formats
+
+#### [Graphistry](https://github.com/graphistry/pygraphistry)
+
+* visualising networks quickly
+* performing basic analysis on the networks
+* visualising the networks
+* loading and visualising extremely large networks
