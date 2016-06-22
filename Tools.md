@@ -15,7 +15,7 @@
 
 ### IDEs
 
-#### JetBrains PyCharm
+#### [JetBrains PyCharm](https://www.jetbrains.com/pycharm/)
 
 * develop web-scraper
 * integrate analysis and visualisation tools
@@ -26,7 +26,7 @@
 
 ### Spreadsheet
 
-#### Microsoft Excel
+#### [Microsoft Excel](https://products.office.com/en-gb/excel)
 
 * performing statistical analysis on the data
 
@@ -36,7 +36,7 @@
 
 ### Analysis and Visualisation
 
-#### <a href="http://igraph.org/python/" target="_blank">iGraph</a>
+#### [iGraph](http://igraph.org/python/")
 
 * 10 functions related to communities
 * analysing the networks
