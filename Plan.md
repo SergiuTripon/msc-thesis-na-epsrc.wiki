@@ -2,6 +2,13 @@
 
 ---
 
+### Overall Workflow
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/overall_workflow_flow_chart.png "Overall Workflow - Flow Chart")
+
+Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/overall_workflow_flow_chart.png?token=AJsbIy_GNrgYXgOe7FEg-9Jn35_W4NvOks5XcvbHwA%3D%3D) to see full image.
+
+---
 ### Scope
 
 The Scope section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/Scope/).
