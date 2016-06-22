@@ -1,26 +1,18 @@
-### Scope
+> [Wiki](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ **Plan**
+
+## Scope
 
 The Scope can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/).
 
----
+## Research
 
-### Research
+## Value
 
----
+## Background
 
-### Value
-
----
-
-### Background
-
----
-
-### Literature Survey
+## Literature Survey
 
 The Literature Survey can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey).
-
----
 
 ### Data
 
@@ -66,45 +58,6 @@ Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/
 
 ### Algorithms
 
-#### Dynamic algorithm by Rosvall and Bergstrom (Infomap)
-#### Algorithm of Girvan and Newman (GN)
-
 ---
 
 ### Tools
-
-#### IDEs
-
-* **PyCharm**
-    * develop web-scraper
-    * integrate analysis and visualisation tools 
-
-#### Spreadsheet
-
-* **Microsoft Excel**
-
-#### Analysis and Visualisation
-
-* **iGraph**
-    * 10 functions related to communities
-    * analysing the networks
-    * visualising the networks
-    * applying community detection algorithms to the networks
-* **NetworkX**
-    * 6 functions related to communities
-    * analysing the networks
-    * visualising the networks
-    * applying community detection algorithms to the networks
-* **Stanford SNAP**
-    * 4 functions related to communities
-    * analysing the networks
-    * visualising the networks
-    * applying community detection algorithms to the networks
-* **Gephi**
-    * visualising networks quickly
-    * exporting network in various formats
-* **Graphistry**
-    * visualising networks quickly
-    * performing basic analysis on the networks
-    * visualising the networks
-    * loading and visualising extremely large networks
