@@ -1,3 +1,7 @@
+### MSc Thesis
+
+#### Menu
+
 * **[Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Home)**
 * **[Scope](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Scope)**
 * **[Research](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Research)**
