@@ -1,1 +1,12 @@
-The Scope of the project can be found **[here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Scope)**, while the Research section can be accessed **[here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Research)**. The Value of the project can be discovered **[here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Value)** and the Background section is **[here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Background)**. The Literature Survey was conducted **[here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey)** and the Data used can be found **[here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms)**. The Algorithms used can be accessed **[here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms)** and the Tools used are **[here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms)**.
+## MSc Thesis
+
+* **[Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Home)**
+* **[Scope](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Scope)**
+* **[Research](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Research)**
+* **[Value](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Value)**
+* **[Background](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Background)**
+* **[Literature Survey](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey)**
+* **[Data](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Data)**
+* **[Algorithms](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms)**
+* **[Tools](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools)**
+* **[Plan](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Plan)**
