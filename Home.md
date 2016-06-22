@@ -1,2 +1,9 @@
-* Scope
-* Background
+* **[Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Home)**
+* **[Scope](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Scope)**
+* **[Research](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Research)**
+* **[Value](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Value)**
+* **[Background](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Background)**
+* **[Literature Survey](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey)**
+* **[Data](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms)**
+* **[Algorithms](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms)**
+* **[Tools](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms)**
