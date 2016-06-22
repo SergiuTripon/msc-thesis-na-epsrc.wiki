@@ -1,1 +1,1 @@
-[Home]() [Scope]()
+[Home]() | [Scope]()
