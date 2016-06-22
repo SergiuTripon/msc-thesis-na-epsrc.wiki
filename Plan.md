@@ -95,34 +95,34 @@ More information on Spinglass can be found by clicking [here](https://github.com
 
 ##### JetBrains PyCharm
 
-More information on the JetBrains PyCharm can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-jetbrains-pycharm).
+More information on JetBrains PyCharm can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-jetbrains-pycharm).
 
 #### Spreadsheet
 
 ##### Microsoft Excel
 
-More information on the Microsoft Excel can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-microsoft-excel).
+More information on Microsoft Excel can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-microsoft-excel).
 
 #### Network Analysis and Visualisation
 
 ##### iGraph
 
-More information on the iGraph can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-igraph).
+More information on iGraph can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-igraph).
 
 ##### NetworkX
 
-More information on the NetworkX can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-networkx).
+More information on NetworkX can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-networkx).
 
 ##### Stanford SNAP
 
-More information on the Stanford SNAP can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-stanford-snap).
+More information on Stanford SNAP can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-stanford-snap).
 
 ##### Gephi
 
-More information on the Gephi can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-gephi).
+More information on Gephi can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-gephi).
 
 ##### Graphistry
 
-More information on the Stanford SNAP can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-graphistry).
+More information on Stanford SNAP can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-graphistry).
 
 ---
