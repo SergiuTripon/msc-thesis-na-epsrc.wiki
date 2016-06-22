@@ -49,7 +49,7 @@ The Background section can be accessed by clicking [here](https://github.com/Ser
 
 ### Literature Survey
 
-The Literature Survey section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey).
+The Literature Survey section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey/).
 
 ---
 
@@ -57,19 +57,19 @@ The Literature Survey section can be accessed by clicking [here](https://github.
 
 #### Research Topic-based Network (Plan A)
 
-The Research Topic-based Network section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey).
+The Research Topic-based Network section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Data#user-content-research-topic-based-network-a).
 
 #### Research Topic-based Network (Plan B)
 
-The Research Topic-based Network section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey).
+The Research Topic-based Network section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Data#user-content-research-topic-based-network-b).
 
 #### Researcher-based Network (Plan A)
 
-The Research Topic-based Network section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey).
+The Research Topic-based Network section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Data#user-content-researcher-based-network-a).
 
 #### Researcher-based Network (Plan B)
 
-The Research Topic-based Network section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey).
+The Research Topic-based Network section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Data#user-content-researcher-based-network-b).
 
 ---
 
@@ -77,22 +77,52 @@ The Research Topic-based Network section can be accessed by clicking [here](http
 
 #### Infomap (INP by Rosvall and Bergstrom)
 
-More information on the Infomap algorithm can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey).
+More information on Infomap can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms#user-content-infomap-inp-by-rosvall-and-bergstrom).
 
 #### Walktrap (WT by Pons and Latapy)
 
-More information on the Walktrap algorithm can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey).
+More information on Walktrap can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms#user-content-walktrap-wt-by-pons-and-latapy).
 
 #### Spinglass (SG by Reichardt and Bornholdt)
 
-More information on the Spinglass algorithm can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey).
+More information on Spinglass can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms#user-content-spinglass-sg-by-reichardt-and-bornholdt).
 
 ---
 
 ### Tools
 
-#### JetBrains PyCharm
+#### IDEs
 
-More information on the JetBrains PyCharm IDE can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey).
+##### JetBrains PyCharm
+
+More information on the JetBrains PyCharm can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-jetbrains-pycharm).
+
+#### Spreadsheet
+
+##### Microsoft Excel
+
+More information on the Microsoft Excel can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-microsoft-excel).
+
+#### Network Analysis and Visualisation
+
+##### iGraph
+
+More information on the iGraph can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-igraph).
+
+##### NetworkX
+
+More information on the NetworkX can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-networkx).
+
+##### Stanford SNAP
+
+More information on the Stanford SNAP can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-stanford-snap).
+
+##### Gephi
+
+More information on the Gephi can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-gephi).
+
+##### Graphistry
+
+More information on the Stanford SNAP can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools#user-content-graphistry).
 
 ---
