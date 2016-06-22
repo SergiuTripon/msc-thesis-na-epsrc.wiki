@@ -1,5 +1,3 @@
-### Scope
-
 [EPSRC](https://www.epsrc.ac.uk/) is one of the UK’s research councils.
 
 Recently, Dr. Shi Zhou, attended a talk where an EPSRC officer said there were a lot complains about the way they defined research areas and research communities.
