@@ -1,4 +1,4 @@
-### MSc Thesis
+## MSc Thesis
 
 #### Menu
 
