@@ -1,27 +1,39 @@
 ### Contents
 
 * **[Research area-based network](#user-content-research-area-based-network)**
-    * [Research Tree](#user-content-epsrc-tree)
+    * [EPSRC Tree](#user-content-epsrc-tree)
     * [Description](#user-content-description)
     * [Network Metrics](#user-content-network-metrics)
-* **[Research topic-based network](#user-content-research-topic-based-network)**
-    * [Research Tree](#user-content-epsrc-tree-1)
+* **[Research topic-based network](#user-content-research-topic-based-network-a)**
+    * [EPSRC Tree](#user-content-epsrc-tree-1)
+    * [Description](#user-content-description-1)
+    * [Workflow](#user-content-workflow)
+* **[Research topic-based network](#user-content-research-topic-based-network-b)**
+    * [EPSRC Tree](#user-content-epsrc-tree-2)
+    * [Description](#user-content-description-2)
+    * [Workflow](#user-content-workflow-1)
 * **[Industrial sector-based network](#user-content-industrial-sector-based-network)**
-    * [Research Tree](#user-content-epsrc-tree-2)
+    * [EPSRC Tree](#user-content-epsrc-tree-3)
 * **[Scheme-based network](#user-content-scheme-based-network)**
-    * [Research Tree](#user-content-epsrc-tree-3)
+    * [EPSRC Tree](#user-content-epsrc-tree-4)
 * **[Socio-economic theme-based network](#user-content-socio-economic-theme-based-network)**
-    * [Research Tree](#user-content-epsrc-tree-4)
+    * [EPSRC Tree](#user-content-epsrc-tree-5)
 * **[Theme-based network](#user-content-theme-based-network)**
-    * [Research Tree](#user-content-epsrc-tree-5)
+    * [EPSRC Tree](#user-content-epsrc-tree-6)
 * **[Region-based network](#id="user-content-region-based-network")**
-    * [Research Tree](#user-content-epsrc-tree-6)
+    * [EPSRC Tree](#user-content-epsrc-tree-7)
 * **[Organisation-based network](#user-content-organisation-based-network)**
-    * [Research Tree](#user-content-epsrc-tree-7)
+    * [EPSRC Tree](#user-content-epsrc-tree-8)
 * **[Project partner-based network](#user-content-project-partner-based-network)**
-    * [Research Tree](#user-content-epsrc-tree-8)
-* **[Researcher-based network](#user-content-researcher-based-network)**
-    * [Research Tree](#user-content-epsrc-tree-9)
+    * [EPSRC Tree](#user-content-epsrc-tree-9)
+* **[Researcher-based network (A)](#user-content-researcher-based-network-a)**
+    * [EPSRC Tree](#user-content-epsrc-tree-10)
+    * [Description](#user-content-description-3)
+    * [Workflow](#user-content-workflow-2)
+* **[Researcher-based network (B)](#user-content-researcher-based-network-b)**
+    * [EPSRC Tree](#user-content-epsrc-tree-11)
+    * [Description](#user-content-description)
+    * [Workflow](#user-content-workflow-4)
 
 ---
 
@@ -233,3 +245,5 @@ Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_b_flow_chart.png "Researcher-based Network (Plan B) - Flow Chart")
 
 Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_b_flow_chart.png?token=AJsbIyRvnzwz9j71-bg3knS0UzWjIsY5ks5XcvcHwA%3D%3D) to see full image.
+
+---
