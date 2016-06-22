@@ -1,39 +1,39 @@
 ### Contents
 
-* **[Research area-based network](#user-content-research-area-based-network)**
+* **[Research topic-based network (A)](#user-content-research-topic-based-network-a)**
     * [EPSRC Tree](#user-content-epsrc-tree)
     * [Description](#user-content-description)
-    * [Network Metrics](#user-content-network-metrics)
-* **[Research topic-based network (A)](#user-content-research-topic-based-network-a)**
-    * [EPSRC Tree](#user-content-epsrc-tree-1)
-    * [Description](#user-content-description-1)
     * [Workflow](#user-content-workflow)
 * **[Research topic-based network (B)](#user-content-research-topic-based-network-b)**
+    * [EPSRC Tree](#user-content-epsrc-tree-1)
+    * [Description](#user-content-description-1)
+    * [Workflow](#user-content-workflow-1)
+* **[Researcher-based network (A)](#user-content-researcher-based-network-a)**
     * [EPSRC Tree](#user-content-epsrc-tree-2)
     * [Description](#user-content-description-2)
-    * [Workflow](#user-content-workflow-1)
-* **[Industrial sector-based network](#user-content-industrial-sector-based-network)**
-    * [EPSRC Tree](#user-content-epsrc-tree-3)
-* **[Scheme-based network](#user-content-scheme-based-network)**
-    * [EPSRC Tree](#user-content-epsrc-tree-4)
-* **[Socio-economic theme-based network](#user-content-socio-economic-theme-based-network)**
-    * [EPSRC Tree](#user-content-epsrc-tree-5)
-* **[Theme-based network](#user-content-theme-based-network)**
-    * [EPSRC Tree](#user-content-epsrc-tree-6)
-* **[Region-based network](#id="user-content-region-based-network")**
-    * [EPSRC Tree](#user-content-epsrc-tree-7)
-* **[Organisation-based network](#user-content-organisation-based-network)**
-    * [EPSRC Tree](#user-content-epsrc-tree-8)
-* **[Project partner-based network](#user-content-project-partner-based-network)**
-    * [EPSRC Tree](#user-content-epsrc-tree-9)
-* **[Researcher-based network (A)](#user-content-researcher-based-network-a)**
-    * [EPSRC Tree](#user-content-epsrc-tree-10)
-    * [Description](#user-content-description-3)
     * [Workflow](#user-content-workflow-2)
 * **[Researcher-based network (B)](#user-content-researcher-based-network-b)**
-    * [EPSRC Tree](#user-content-epsrc-tree-11)
-    * [Description](#user-content-description)
+    * [EPSRC Tree](#user-content-epsrc-tree-3)
+    * [Description](#user-content-description-3)
     * [Workflow](#user-content-workflow-3)
+* **[Industrial sector-based network](#user-content-industrial-sector-based-network)**
+    * [EPSRC Tree](#user-content-epsrc-tree-4)
+* **[Organisation-based network](#user-content-organisation-based-network)**
+    * [EPSRC Tree](#user-content-epsrc-tree-5)
+* **[Region-based network](#id="user-content-region-based-network")**
+    * [EPSRC Tree](#user-content-epsrc-tree-6)
+* **[Research area-based network](#user-content-research-area-based-network)**
+    * [EPSRC Tree](#user-content-epsrc-tree-7)
+    * [Description](#user-content-description-4)
+    * [Network Metrics](#user-content-network-metrics)
+* **[Theme-based network](#user-content-theme-based-network)**
+    * [EPSRC Tree](#user-content-epsrc-tree-8)
+* **[Socio-economic theme-based network](#user-content-socio-economic-theme-based-network)**
+    * [EPSRC Tree](#user-content-epsrc-tree-9)
+* **[Project partner-based network](#user-content-project-partner-based-network)**
+    * [EPSRC Tree](#user-content-epsrc-tree-10)
+* **[Scheme-based network](#user-content-scheme-based-network)**
+    * [EPSRC Tree](#user-content-epsrc-tree-11)
 
 ---
 
