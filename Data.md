@@ -201,16 +201,15 @@ Therefore, by comparing the grants from each research areas and keeping note of 
 
 ---
 
-### [Scheme-based network](http://gow.epsrc.ac.uk/NGBOListSchemes.aspx)
+### [Theme-based network](http://gow.epsrc.ac.uk/NGBOListThemes.aspx)
 
-Schemes linked by research grants.
+Themes linked by research grants.
 
 #### EPSRC Tree
 
-* Schemes
-    * Organisations
-        * Departments
-            * Grants
+* Themes
+    * Research areas
+        * Grants
 
 ---
 
@@ -225,18 +224,6 @@ Socio-economic themes linked by research grants.
 
 ---
 
-### [Theme-based network](http://gow.epsrc.ac.uk/NGBOListThemes.aspx)
-
-Themes linked by research grants.
-
-#### EPSRC Tree
-
-* Themes
-    * Research areas
-        * Grants
-
----
-
 ### [Project partner-based network](http://gow.epsrc.ac.uk/NGBOListPartners.aspx)
 
 Project partners linked by research grants.
@@ -245,5 +232,18 @@ Project partners linked by research grants.
 
 * Partners
     * Grants
+
+---
+
+### [Scheme-based network](http://gow.epsrc.ac.uk/NGBOListSchemes.aspx)
+
+Schemes linked by research grants.
+
+#### EPSRC Tree
+
+* Schemes
+    * Organisations
+        * Departments
+            * Grants
 
 ---
