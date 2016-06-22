@@ -2,6 +2,20 @@
 
 ---
 
+### Contents
+
+* [Overall Workflow](#user-content-overall-workflow)
+* [Scope](#user-content-scope)
+* [Research](#user-content-research)
+* [Value](#user-content-value)
+* [Background](#user-content-background)
+* [Literature Survey](#user-content-literature-survey)
+* [Data](#user-content-data)
+* [Algorithms](#user-content-algorithms)
+* [Tools](#user-content-tools)
+
+---
+
 ### Overall Workflow
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/overall_workflow_flow_chart.png "Overall Workflow - Flow Chart")
