@@ -4,15 +4,15 @@
 
 ### Contents
 
-* [Overall Workflow](#user-content-overall-workflow)
-* [Scope](#user-content-scope)
-* [Research](#user-content-research)
-* [Value](#user-content-value)
-* [Background](#user-content-background)
-* [Literature Survey](#user-content-literature-survey)
-* [Data](#user-content-data)
-* [Algorithms](#user-content-algorithms)
-* [Tools](#user-content-tools)
+* **[Overall Workflow](#user-content-overall-workflow)**
+* **[Scope](#user-content-scope)**
+* **[Research](#user-content-research)**
+* **[Value](#user-content-value)**
+* **[Background](#user-content-background)**
+* **[Literature Survey](#user-content-literature-survey)**
+* **[Data](#user-content-data)**
+* **[Algorithms](#user-content-algorithms)**
+* **[Tools](#user-content-tools)**
 
 ---
 
