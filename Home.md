@@ -1,5 +1,3 @@
-## MSc Thesis
-
 * **[Scope](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Scope)**
 * **[Research](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Research)**
 * **[Value](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Value)**
