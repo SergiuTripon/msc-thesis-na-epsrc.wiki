@@ -58,7 +58,7 @@ Therefore, by comparing the grants from each research areas and keeping note of 
 
 ---
 
-#### [Research topic-based network](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
+#### [Research topic-based network (A)](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
 
 Research topics linked by research grants.
 
@@ -66,6 +66,18 @@ Research topics linked by research grants.
 
 * Research Topics
     * Grants
+
+#### Details
+
+* **Type**: Undirected
+* **Nodes**: Research Topics
+* **Node Size**: Number and Value of Research Grants related to the Research Topics
+* **Edges**: Common Research Grants
+* **Edge Weight**: Number and Value of Common Research Grants
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_flow_chart.png "Research Topic-based Network - Flow Chart")
+
+Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/topic_network_flow_chart.png?token=AJsbIy_GNrgYXgOe7FEg-9Jn35_W4NvOks5XcvbHwA%3D%3D) to see full image.
 
 ---
 
