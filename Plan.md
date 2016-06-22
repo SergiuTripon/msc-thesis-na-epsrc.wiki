@@ -6,21 +6,31 @@
 
 The Scope section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/Scope/).
 
+---
+
 ### Research
 
 The Research section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/Research/).
+
+---
 
 ### Value
 
 The Value section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/Value/).
 
+---
+
 ### Background
 
 The Background section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/Background/).
 
+---
+
 ### Literature Survey
 
 The Literature Survey section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey).
+
+---
 
 ### Data
 
