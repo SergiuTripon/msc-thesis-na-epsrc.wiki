@@ -811,3 +811,5 @@ ones;
 * The network size and the average degree are two other parameters which influence algorithms performance.
 * When the network size increases, some algorithms (Infomap, Infomod, Louvain) perform better, some others perform worse (Commfind, SpinGlass, LeadingEigenvector, Louvain, Radetal) and for the rest of the algorithms (Walktrap, FastGreedy, MarkovCluster), the performances does not change.
 * For all algorithms, the higher the degree, the better the performance.
+
+---
