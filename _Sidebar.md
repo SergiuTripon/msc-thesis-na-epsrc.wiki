@@ -1,1 +1,1 @@
-* [Background](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Background)
+* **[Background](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Background)**
