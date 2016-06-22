@@ -2,6 +2,6 @@
 
 ---
 
-### Research Questions
+Empty
 
 ---
