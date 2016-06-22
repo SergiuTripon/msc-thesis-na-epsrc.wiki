@@ -24,8 +24,6 @@
 * develop web-scraper
 * integrate analysis and visualisation tools
 
-<div align="right"><a href="#user-content-contents">Go to top</a></div>
-
 ---
 
 ### Spreadsheet
@@ -33,8 +31,6 @@
 #### [Microsoft Excel](https://products.office.com/en-gb/excel)
 
 * performing statistical analysis on the data
-
-<div align="right"><a href="#user-content-contents">Go to top</a></div>
 
 ---
 
@@ -165,8 +161,6 @@
 
     * Pascal Pons, Matthieu Latapy: Computing communities in large networks using random walks, http://arxiv.org/abs/physics/0512106.
 
-<div align="right"><a href="#user-content-contents">Go to top</a></div>
-
 #### [NetworkX](https://github.com/networkx/networkx)
 
 * 6 functions related to communities
@@ -246,8 +240,6 @@
 
     Finds communities in a graph using the Girvan–Newman method.
 
-<div align="right"><a href="#user-content-contents">Go to top</a></div>
-
 #### [Stanford SNAP](https://github.com/snap-stanford/snap-python)
 
 * 4 functions related to communities
@@ -281,14 +273,10 @@
 
     Computes the modularity score of a set of node ids NIdV in Graph. The function runs much faster if the number of edges in Graph is provided in the optional GEdges parameter.
 
-<div align="right"><a href="#user-content-contents">Go to top</a></div>
-
 #### [Gephi](https://github.com/gephi/gephi)
 
 * visualising networks quickly
 * exporting network in various formats
-
-<div align="right"><a href="#user-content-contents">Go to top</a></div>
 
 #### [Graphistry](https://github.com/graphistry/pygraphistry)
 
@@ -297,4 +285,4 @@
 * visualising the networks
 * loading and visualising extremely large networks
 
-<div align="right"><a href="#user-content-contents">Go to top</a></div>
+---
