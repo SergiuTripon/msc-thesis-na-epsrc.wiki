@@ -1,4 +1,8 @@
-####Contents
+> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ Algorithms
+
+---
+
+### Contents
 
 * **[Infomap (INP by Rosvall and Bergstrom)](#user-content-infomap-inp-by-rosvall-and-bergstrom)**
 * **[Walktrap (WT by Pons and Latapy)](#user-content-walktrap-wt-by-pons-and-latapy)**
@@ -8,7 +12,7 @@
 
 ---
 
-#### Infomap (INP by Rosvall and Bergstrom)
+### Infomap (INP by Rosvall and Bergstrom)
 
 The community structure is represented through a two-level nomenclature based on Huffman coding:
 * one to distinguish communities in the network;
@@ -20,7 +24,7 @@ The authors optimize their criterion using simulated annealing.
 
 ---
 
-#### Walktrap (WT by Pons and Latapy)
+### Walktrap (WT by Pons and Latapy)
 
 Walktrap uses a hierarchical agglomerative method like FastGreedy (FG) but with a different merging criterion. Unlike FG, which relies on the modularity measure, WT uses a node-to-node distance measure to identify the closest communities.
 
@@ -28,7 +32,7 @@ This distance is based on the concept of random-walk. If two nodes are in the sa
 
 ---
 
-#### Spinglass (SG by Reichardt and Bornholdt)
+### Spinglass (SG by Reichardt and Bornholdt)
 
 Spinglass relies on an analogy between a very popular statistical mechanic model called Potts spin glass, and the community structure.
 
@@ -36,7 +40,7 @@ It applies the simulated annealing optimization technique on this model to optim
 
 ---
 
-#### Louvain (LV by Blondel et al.)
+### Louvain (LV by Blondel et al.)
 
 Louvain is another optimization algorithm proposed by Blondel et al. It is an improvement of FG, introducing a two-phase hierarchical agglomerative approach.
 
@@ -48,6 +52,6 @@ The process is repeated on this new network, and stops when only one community r
 
 ---
 
-#### Commfind (CF by Donetti and Muñoz)
+### Commfind (CF by Donetti and Muñoz)
 
 It combines the analysis of the Laplacian matrix eigenvectors used in classic graph partitioning with a cluster analysis step. Instead of using the best eigenvector to iteratively perform bisections of the network, it takes advantage of the  best ones. Communities are obtained by a cluster analysis of the projected nodes in this -dimensional space.
