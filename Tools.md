@@ -8,8 +8,8 @@
     * [iGraph](#user-content-igraph)
     * [NetworkX](#user-content-networkx)
     * [Stanford SNAP](#user-content-stanford-snap)
-    * [Gephi](https://gephi.org/)
-    * [Graphistry](https://github.com/graphistry/pygraphistry)
+    * [Gephi](#user-content-gephi)
+    * [Graphistry](#user-content-graphistry)
 
 ---
 
