@@ -83,7 +83,7 @@ Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/
 
 ---
 
-### [Research topic-based network (A)](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
+### [Research topic-based network (B)](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
 
 Research topics linked by researchers.
 
