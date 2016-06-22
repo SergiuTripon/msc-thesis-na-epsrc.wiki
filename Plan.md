@@ -70,3 +70,8 @@ More information on the Spinglass algorithm can be found by clicking [here](http
 
 ### Tools
 
+#### JetBrains PyCharm
+
+More information on the JetBrains PyCharm IDE can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey).
+
+---
