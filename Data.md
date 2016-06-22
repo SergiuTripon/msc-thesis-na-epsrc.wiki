@@ -62,7 +62,7 @@ Research topics linked by research grants.
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_plan_a_flow_chart.png "Research Topic-based Network (A) - Flow Chart")
 
-Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/topic_network_plan_a_flow_chart.png?token=AJsbI8b5MS0gbrsmxf1jC1TDBM3DxIkOks5XdDm5wA%3D%3D) to see full image.
+> Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/topic_network_plan_a_flow_chart.png?token=AJsbI8b5MS0gbrsmxf1jC1TDBM3DxIkOks5XdDm5wA%3D%3D) to see full image.
 
 ---
 
@@ -87,7 +87,7 @@ Research topics linked by researchers.
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_plan_b_flow_chart.png "Research Topic-based Network (B) - Flow Chart")
 
-Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/topic_network_plan_b_flow_chart.png?token=AJsbIwc9EmavkR6LeMUeYAXkoBf26Hnpks5XdDnTwA%3D%3D) to see full image.
+> Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/topic_network_plan_b_flow_chart.png?token=AJsbIwc9EmavkR6LeMUeYAXkoBf26Hnpks5XdDnTwA%3D%3D) to see full image.
 
 ---
 
@@ -112,7 +112,7 @@ Researchers linked by either research grants or research topics.
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_a_flow_chart.png "Researcher-based Network (A) - Flow Chart")
 
-Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_a_flow_chart.png?token=AJsbI-wu40a7Y9VIlur_YkRHite8BzTVks5XdDofwA%3D%3D) to see full image.
+> Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_a_flow_chart.png?token=AJsbI-wu40a7Y9VIlur_YkRHite8BzTVks5XdDofwA%3D%3D) to see full image.
 
 ---
 
@@ -136,7 +136,7 @@ Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_b_flow_chart.png "Researcher-based Network (B) - Flow Chart")
 
-Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_b_flow_chart.png?token=AJsbI07hKKwRULd-ib9kds37HY-aFW-nks5XdDpFwA%3D%3D) to see full image.
+> Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_b_flow_chart.png?token=AJsbI07hKKwRULd-ib9kds37HY-aFW-nks5XdDpFwA%3D%3D) to see full image.
 
 ---
 
