@@ -25,25 +25,25 @@ Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/
 ---
 ### Scope
 
-The Scope section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/Scope/).
+The Scope section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Scope/).
 
 ---
 
 ### Research
 
-The Research section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/Research/).
+The Research section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Research/).
 
 ---
 
 ### Value
 
-The Value section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/Value/).
+The Value section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Value/).
 
 ---
 
 ### Background
 
-The Background section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/Background/).
+The Background section can be accessed by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Background/).
 
 ---
 
