@@ -29,7 +29,7 @@
 
 Research areas linked by research grants.
 
-####EPSRC Tree
+#### EPSRC Tree
 
 * Research Areas
     * Grants
@@ -67,7 +67,7 @@ Research topics linked by research grants.
 * Research Topics
     * Grants
 
-#### Details
+#### Description
 
 * **Type**: Undirected
 * **Nodes**: Research Topics
@@ -75,12 +75,34 @@ Research topics linked by research grants.
 * **Edges**: Common Research Grants
 * **Edge Weight**: Number and Value of Common Research Grants
 
+#### Workflow
+
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_flow_chart.png "Research Topic-based Network - Flow Chart")
 
 Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/topic_network_flow_chart.png?token=AJsbIy_GNrgYXgOe7FEg-9Jn35_W4NvOks5XcvbHwA%3D%3D) to see full image.
 
 ---
 
+#### [Research topic-based network (A)](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
+
+Research topics linked by researchers.
+
+#### EPSRC Tree
+* Research Grants
+    * Researchers
+        * Research Topics
+
+#### Description
+
+* **Type**: Undirected
+* **Nodes**: Research Topics
+* **Node Size**: Number of Researchers related to the Research Topics
+* **Edges**: Common Researchers
+* **Edge Weight**: Number of Common Researchers
+
+#### Workflow
+
+---
 #### [Industrial sector-based network](http://gow.epsrc.ac.uk/NGBOListSectors.aspx)
 
 Industrial sectors linked by research grants.
@@ -162,14 +184,47 @@ Project partners linked by research grants.
 * Partners
     * Grants
 
-#### [Researcher-based network](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1)
+### [Researcher-based network (A)](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1)
 
 Researchers linked by either research grants or research topics.
+
+#### EPSRC Tree
+
+* **Researcher Details**
+    * Current EPSRC-Supported Research Topics
+
+#### Description
+
+* **Type**: Undirected
+* **Nodes**: Researchers
+* **Node Size**: Number and Value (Maybe) of Research Topics related to Researchers
+* **Edges**: Common Research Topics
+* **Edge Weight**: Number and Value (Maybe) of Common Research Topics
+
+#### Workflow
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_a_flow_chart.png "Researcher-based Network (Plan A) - Flow Chart")
+
+Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_a_flow_chart.png?token=AJsbIy46PckQERxMkj9Bia1HHONFeaymks5XcvbswA%3D%3D) to see full image.
+
+### [Researcher-based network (B)](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1)
 
 #### EPSRC Tree
 
 * **Research area/topic**
     * Grants
     * Principal Investigator/Other Investigator/Researcher Co-Investigators
-* **Researcher Details**
-    * Current EPSRC-Supported Research Topics
+
+#### Description
+
+* **Type**: Undirected
+* **Nodes**: Researchers
+* **Node Size**: Number and Value of Research Grants related to the Researchers
+* **Edges**: Common Research Grants
+* **Edge Weight**: Number and Value of Common Research Grants
+
+#### Workflow
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_b_flow_chart.png "Researcher-based Network (Plan B) - Flow Chart")
+
+Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_b_flow_chart.png?token=AJsbIyRvnzwz9j71-bg3knS0UzWjIsY5ks5XcvcHwA%3D%3D) to see full image.
