@@ -60,7 +60,7 @@ Research topics linked by research grants.
 
 #### Workflow
 
-![alt text](/blob/master/wiki/images/topic_network_plan_a_flow_chart.png "Research Topic-based Network (A) - Flow Chart")
+![alt text](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_plan_a_flow_chart.png "Research Topic-based Network (A) - Flow Chart")
 
 > Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/topic_network_plan_a_flow_chart.png?token=AJsbI8b5MS0gbrsmxf1jC1TDBM3DxIkOks5XdDm5wA%3D%3D) to see full image.
 
