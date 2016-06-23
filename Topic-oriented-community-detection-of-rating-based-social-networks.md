@@ -6,11 +6,23 @@
 
 ---
 
+## Contents
+
+* **1. [Topic-oriented community detection in a social network](#user-content-topic-oriented-community-detection-in-a-social-network)**
+    * 1.1 [Preprocessing and annotating topic labels](#user-content-preprocessing-and-annotating-topic-labels)
+    * 1.2 [Clustering social objects](#user-content-clustering-social-objects)
+    * 1.3 [Creating topical clusters](#user-content-creating-topical-clusters)
+    * 1.4 [Applying a community detection algorithm to the topical clusters](#user-content-applying-a-community-detection-algorithm-to-the-topical-clusters)
+* **2. [Experiment and analysis](#user-content-experiment-and-analysis)**
+    * 2.1 [Real life data sets and performance metric](#user-content-real-life-data-sets-and-performance-metric)
+    * 2.2 [Experiments](#user-content-experiments)
+    * 2.3 [Comparison](#user-content-comparison)
+
 The goal of this paper is to demonstrate the effect of topic consideration in finding more meaningful communities in social networking sites in which the users express their feelings toward different objects (like movies) by means of rating.
 
-## Topic-oriented community detection in a social network
+## 1. Topic-oriented community detection in a social network
 
-### Preprocessing and annotating topic labels
+### 1.1 Preprocessing and annotating topic labels
 
 * people communicate with each other through social objects;
 * these objects often imply the topics which people are interested in;
@@ -25,13 +37,17 @@ In the second situation, each social object is attached to only one member. Ther
 * topics of each social object in a data set are retrieved;
 * each social object is labelled by its corresponding topic;
 
-### Clustering social objects
+[Back to Top](#top)
+
+### 1.2 Clustering social objects
 
 * social objects in a network are partitioned into different clusters;
 * each cluster represents a unique topic which is shared by its members;
 * since the data sets which are used in this paper contain social objects with labelled topics, we manually partition these social objects into different clusters;
 
-### Creating topical clusters
+[Back to Top](#top)
+
+### 1.3 Creating topical clusters
 
 * partition the members of the network into different topical clusters;
 * in the first step, each social object has been annotated with a topic label;
@@ -40,7 +56,9 @@ In the second situation, each social object is attached to only one member. Ther
 * therefore the total number of topical clusters is equal to the number of topics of interest in the network;
 * a user can be a member of several topical clusters, since it is common for a user to be interested in several topics;
 
-### Applying a community detection algorithm to the topical clusters
+[Back to Top](#top)
+
+### 1.4 Applying a community detection algorithm to the topical clusters
 
 * this step aims to find communities in each of the topical clusters which were created in the previous step;
 * members in each topical cluster are connected to each other with different strengths;
@@ -50,22 +68,30 @@ In order to perform this process, many community detection algorithms can be emp
 
 Since Newman’s algorithm was very time-consuming, Blondel et al. (2008) suggest the modified version of the algorithm in order to make it faster, giving rise to what is known as the "Louvain method". This algorithm is a modularity maximization algorithm which iteratively optimizes the modularity in a local way and aggregates nodes of the same community (Wang et al., 2014). In this paper, the "Louvain method" has been applied in order to find topical communities.
 
-## Experiment and analysis
+[Back to Top](#top)
 
-### Real life data sets and performance metric
+## 2. Experiment and analysis
+
+### 2.1 Real life data sets and performance metric
 
 * used the publicly available data sets in our experiments which are Movielens 100k, Book-Crossing, CIAO, MovieTweetings and Movielens Latest;
     Zhao et al. (2012) introduced a performance evaluation metric which considers both topic and linkage structure.
 
-### Experiments
+[Back to Top](#top)
+
+### 2.2 Experiments
 
 * purity has its maximum value in each of the five data sets;
 * the reason is that, the topical clusters created in each data set incorporate members which are interested in the same unique topics;
 
-### Comparison
+[Back to Top](#top)
+
+### 2.3 Comparison
 
 In order to prove the superiority of the results of detecting communities with topic consideration, in this section, we compare the results of topic-oriented community detection, with the results of classical community detection in which no content analysis is performed.
 
 In the process of classical community detection approach, a community detection algorithm is applied to a network in which the weight of the edges represents the number of communications between relevant nodes. In this condition, no content analysis is done.
 
 Modularity and Purity has higher values in the topic-oriented framework, since the basic network is partitioned into topical clusters, and each identified community includes members who have the same topic of interest.
+
+[Back to Top](#top)
