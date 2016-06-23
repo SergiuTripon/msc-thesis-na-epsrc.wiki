@@ -2,11 +2,22 @@
 
 ---
 
-## Plan A
+## Contents
+
+* **1. [Plan A](#user-content-1-plan-a)**
+    * 1.1 [EPSRC Tree](#user-content-11-epsrc-tree)
+    * 1.2 [Description](#user-content-12-description)
+    * 1.3 [Workflow](#user-content-13-workflow)
+* **2. [Plan B](#user-content-2-plan-b)**
+    * 2.1 [EPSRC Tree](#user-content-21-epsrc-tree)
+    * 2.2 [Description](#user-content-22-description)
+    * 2.3 [Workflow](#user-content-23-workflow)
+
+## 1. Plan A
 
 Research topics linked through research grants.
 
-### EPSRC Tree
+### 1.1 EPSRC Tree
 
 * Research Topics
     * Grants
@@ -15,7 +26,7 @@ Research topics linked through research grants.
 
 ---
 
-### Description
+### 1.2 Description
 
 * **Type**: Undirected
 * **Nodes**: Research Topics
@@ -25,7 +36,7 @@ Research topics linked through research grants.
 
 ---
 
-### Workflow
+### 1.3 Workflow
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_plan_a_flow_chart.png "Research Topic-based Network (A) - Flow Chart")
 
@@ -33,11 +44,12 @@ Research topics linked through research grants.
 
 [Back to Top](#top)
 
-## Plan B
+## 2. Plan B
 
 Research topics linked through researchers.
 
-### EPSRC Tree
+### 2.1 EPSRC Tree
+
 * Research Grants
     * Researchers
         * Research Topics
@@ -46,7 +58,7 @@ Research topics linked through researchers.
 
 ---
 
-### Description
+### 2.2 Description
 
 * **Type**: Undirected
 * **Nodes**: Research Topics
@@ -56,7 +68,7 @@ Research topics linked through researchers.
 
 ---
 
-### Workflow
+### 2.3 Workflow
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_plan_b_flow_chart.png "Research Topic-based Network (B) - Flow Chart")
 
