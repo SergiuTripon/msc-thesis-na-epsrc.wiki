@@ -320,7 +320,7 @@ The DM and RN methods have a comparable performance as the exhaustive optimizati
 
 ---
 
-### Approximate Ranking on the GN benchmark
+### 4.12 Approximate Ranking on the GN benchmark
 
 * Dynamic algorithm by Rosvall and Bergstrom (Infomap)
 * Structural algorithm by Rosvall and Bergstrom (Infomod)
