@@ -9,3 +9,5 @@ During the first phase, the algorithm applies a greedy optimization to identify 
 The intra-community links are represented by self-loops, whereas the inter-community links are aggregated and represented as links between the new nodes.
 
 The process is repeated on this new network, and stops when only one community remains.
+
+[Back to Top](#top)
