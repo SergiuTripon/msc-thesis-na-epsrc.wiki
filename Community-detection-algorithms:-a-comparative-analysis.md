@@ -8,33 +8,33 @@
 
 ## Contents
 
-* **1. [GN (Girvan and Newman) benchmark](#user-content-gn-girvan-and-newman-benchmark)**
-* **2. [LFR benchmark](#user-content-lfr-benchmark)**
-* **3. [The Algorithms](#user-content-the-algorithms)**
-    * 3.1 [Algorithm of Girvan and Newman (GN)](#user-content-algorithm-of-girvan-and-newman-gn)
-    * 3.2 [Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)](#user-content-fast-greedy-modularity-optimization-by-clauset-newman-and-moore-clauset-et-al)
-    * 3.3 [Exhaustive modularity optimization via simulated annealing (simulated annealing)](#user-content-exhaustive-modularity-optimization-via-simulated-annealing-simulated-annealing)
-    * 3.4 [Fast modularity optimization by Blondel et al. (Blondel et al.)](#user-content-fast-modularity-optimization-by-blondel-et-al-blondel-et-al)
-    * 3.5 [Algorithm by Radicchi et al. (Radicchi et al.)](#user-content-algorithm-by-radicchi-et-al-radicchi-et-al)
-    * 3.6 [Cfinder](#user-content-cfinder)
-    * 3.7 [Markov Cluster Algorithm (MCL)](#user-content-markov-cluster-algorithm-mcl)
-    * 3.8 [Structural algorithm by Rosvall and Bergstrom (Infomod)](#user-content-structural-algorithm-by-rosvall-and-bergstrom-infomod)
-    * 3.9 [Dynamic algorithm by Rosvall and Bergstrom (Infomap)](#user-content-dynamic-algorithm-by-rosvall-and-bergstrom-infomap)
-    * 3.10 [Spectral algorithm by Donetti and Muñoz (DM)](#user-content-spectral-algorithm-by-donetti-and-muñoz-dm)
-    * 3.11 [Expectation-maximization algorithm by Newman and Leicht (EM)](#user-content-expectation-maximization-algorithm-by-newman-and-leicht-em)
-    * 3.12 [Potts model approach by Ronhovde and Nussinov (RN)](#user-content-potts-model-approach-by-ronhovde-and-nussinov-rn)
+* **1. [GN (Girvan and Newman) benchmark](#user-content-1-gn-girvan-and-newman-benchmark)**
+* **2. [LFR benchmark](#user-content-2-lfr-benchmark)**
+* **3. [The Algorithms](#user-content-3-the-algorithms)**
+    * 3.1 [Algorithm of Girvan and Newman (GN)](#user-content-31-algorithm-of-girvan-and-newman-gn)
+    * 3.2 [Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)](#user-content-32-fast-greedy-modularity-optimization-by-clauset-newman-and-moore-clauset-et-al)
+    * 3.3 [Exhaustive modularity optimization via simulated annealing (simulated annealing)](#user-content-33-exhaustive-modularity-optimization-via-simulated-annealing-simulated-annealing)
+    * 3.4 [Fast modularity optimization by Blondel et al. (Blondel et al.)](#user-content-34-fast-modularity-optimization-by-blondel-et-al-blondel-et-al)
+    * 3.5 [Algorithm by Radicchi et al. (Radicchi et al.)](#user-content-35-algorithm-by-radicchi-et-al-radicchi-et-al)
+    * 3.6 [Cfinder](#user-content-36-cfinder)
+    * 3.7 [Markov Cluster Algorithm (MCL)](#user-content-37-markov-cluster-algorithm-mcl)
+    * 3.8 [Structural algorithm by Rosvall and Bergstrom (Infomod)](#user-content-38-structural-algorithm-by-rosvall-and-bergstrom-infomod)
+    * 3.9 [Dynamic algorithm by Rosvall and Bergstrom (Infomap)](#user-content-39-dynamic-algorithm-by-rosvall-and-bergstrom-infomap)
+    * 3.10 [Spectral algorithm by Donetti and Muñoz (DM)](#user-content-310-spectral-algorithm-by-donetti-and-muñoz-dm)
+    * 3.11 [Expectation-maximization algorithm by Newman and Leicht (EM)](#user-content-311-expectation-maximization-algorithm-by-newman-and-leicht-em)
+    * 3.12 [Potts model approach by Ronhovde and Nussinov (RN)](#user-content-312-potts-model-approach-by-ronhovde-and-nussinov-rn)
 * **4. [Tests on the GN benchmark](#user-content-tests-on-the-gn-benchmark)**
-    * 4.1 [Algorithm of Girvan and Newman (GN)](#user-content-algorithm-of-girvan-and-newman-gn-1)
-    * 4.2 [Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)](#user-content-fast-greedy-modularity-optimization-by-clauset-newman-and-moore-clauset-et-al-1)
-    * 4.3 [Exhaustive modularity optimization via simulated annealing (simulated annealing)](#user-content-exhaustive-modularity-optimization-via-simulated-annealing-simulated-annealing-1)
-    * 4.4 [Fast modularity optimization by Blondel et al. (Blondel et al.)](#user-content-fast-modularity-optimization-by-blondel-et-al-blondel-et-al-1)
-    * 4.5 [Algorithm by Radicchi et al. (Radicchi et al.)](#user-content-algorithm-by-radicchi-et-al-radicchi-et-al-1)
-    * 4.6 [Cfinder](#user-content-cfinder-1)
-    * 4.7 [Markov Cluster Algorithm (MCL)](#user-content-markov-cluster-algorithm-mcl-1)
-    * 4.8 [Structural algorithm by Rosvall and Bergstrom (Infomod)](#user-content-structural-algorithm-by-rosvall-and-bergstrom-infomod-1)
-    * 4.9 [Dynamic algorithm by Rosvall and Bergstrom (Infomap)](#user-content-dynamic-algorithm-by-rosvall-and-bergstrom-infomap-1)
-    * 4.10 [Spectral algorithm by Donetti and Muñoz (DM)](#user-content-spectral-algorithm-by-donetti-and-muñoz-dm-1)
-    * 4.11 [Potts model approach by Ronhovde and Nussinov (RN)](#user-content-potts-model-approach-by-ronhovde-and-nussinov-rn-1)
+    * 4.1 [Algorithm of Girvan and Newman (GN)](#user-content-41-algorithm-of-girvan-and-newman-gn-1)
+    * 4.2 [Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)](#user-content-42-fast-greedy-modularity-optimization-by-clauset-newman-and-moore-clauset-et-al-1)
+    * 4.3 [Exhaustive modularity optimization via simulated annealing (simulated annealing)](#user-content-43-exhaustive-modularity-optimization-via-simulated-annealing-simulated-annealing-1)
+    * 4.4 [Fast modularity optimization by Blondel et al. (Blondel et al.)](#user-content-44-fast-modularity-optimization-by-blondel-et-al-blondel-et-al-1)
+    * 4.5 [Algorithm by Radicchi et al. (Radicchi et al.)](#user-content-45-algorithm-by-radicchi-et-al-radicchi-et-al-1)
+    * 4.6 [Cfinder](#user-content-46-cfinder-1)
+    * 4.7 [Markov Cluster Algorithm (MCL)](#user-content-47-markov-cluster-algorithm-mcl-1)
+    * 4.8 [Structural algorithm by Rosvall and Bergstrom (Infomod)](#user-content-48-structural-algorithm-by-rosvall-and-bergstrom-infomod-1)
+    * 4.9 [Dynamic algorithm by Rosvall and Bergstrom (Infomap)](#user-content-49-dynamic-algorithm-by-rosvall-and-bergstrom-infomap-1)
+    * 4.10 [Spectral algorithm by Donetti and Muñoz (DM)](#user-content-410-spectral-algorithm-by-donetti-and-muñoz-dm-1)
+    * 4.11 [Potts model approach by Ronhovde and Nussinov (RN)](#user-content-411-potts-model-approach-by-ronhovde-and-nussinov-rn-1)
     * 4.12 [Approximate Ranking on the GN benchmark](#user-content-approximate-ranking-on-the-gn-benchmark)
 * **5. [Tests on the LFR benchmark](#user-content-tests-on-the-lfr-benchmark)**
     * 5.1 [Undirected and unweighted graphs](#user-content-undirected-and-unweighted-graphs)
