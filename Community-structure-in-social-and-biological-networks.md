@@ -8,16 +8,16 @@
 
 ## Contents
 
-* **1. [Detecting Community Structure](#user-content-detecting-community-structure)**
-    * 1.1 [Hierarchical clustering](#user-content-user-content-hierarchical-clustering)
-* **2. [Edge "Betweenness" and Community Structure](#user-content-edge-betweenness-and-community-structure)**
-* **3. [Tests of the Method](#user-content-tests-of-the-method)**
-    * 3.1 [Computer-Generated Graphs]()
-    * 3.2 [Zachary’s Karate Club Study](#user-content-zacharys-karate-club-study)
-    * 3.3 [College Football](#user-content-college-football)
-* **4. [Applications](#user-content-applications)**
-    * 4.1 [Collaboration Network](#user-content-collaboration-network)
-    * 4.2 [Food Web](#user-content-food-web)
+* **1. [Detecting Community Structure](#user-content-1-detecting-community-structure)**
+    * 1.1 [Hierarchical clustering](#user-content-11-user-content-hierarchical-clustering)
+* **2. [Edge "Betweenness" and Community Structure](#user-content-2-edge-betweenness-and-community-structure)**
+* **3. [Tests of the Method](#user-content-3-tests-of-the-method)**
+    * 3.1 [Computer-Generated Graphs](#user-content-31-computer-generated-graphs)
+    * 3.2 [Zachary’s Karate Club Study](#user-content-32-zacharys-karate-club-study)
+    * 3.3 [College Football](#user-content-33-college-football)
+* **4. [Applications](#user-content-4-applications)**
+    * 4.1 [Collaboration Network](#user-content-41-collaboration-network)
+    * 4.2 [Food Web](#user-content-42-food-web)
 
 Authors propose a method for detecting community structure and apply it to the study of a number of different social and biological networks.
 
