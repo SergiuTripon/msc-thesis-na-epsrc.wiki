@@ -9,7 +9,7 @@
 ## Contents
 
 * **1. [Detecting Community Structure](#user-content-1-detecting-community-structure)**
-    * 1.1 [Hierarchical clustering](#user-content-11-user-content-hierarchical-clustering)
+    * 1.1 [Hierarchical clustering](#user-content-11-hierarchical-clustering)
 * **2. [Edge "Betweenness" and Community Structure](#user-content-2-edge-betweenness-and-community-structure)**
 * **3. [Tests of the Method](#user-content-3-tests-of-the-method)**
     * 3.1 [Computer-Generated Graphs](#user-content-31-computer-generated-graphs)
