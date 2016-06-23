@@ -1,4 +1,4 @@
-### [Researcher-based network (A)](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1)
+### [Researcher-based Network (A)](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1)
 
 Researchers linked by either research grants or research topics.
 
