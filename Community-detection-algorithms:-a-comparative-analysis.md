@@ -1,5 +1,36 @@
-**Year**: 2010  
-**Authors**: Andrea Lancichinetti and Santo Fortunato
+> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Literature Survey](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey/) ▸ Community detection algorithms: a comparative analysis
+
+---
+
+<div align="center"><b>Year</b>: 2010<br><b>Authors</b>: Andrea Lancichinetti and Santo Fortunato</div>
+
+---
+
+## Contents
+
+* **1. [GN (Girvan and Newman) benchmark](#user-content-gn-girvan-and-newman-benchmark)**
+* **2. [LFR benchmark](#user-content-lfr-benchmark)**
+* **3. [The Algorithms](#user-content-the-algorithms)**
+    * 3.1 [Algorithm of Girvan and Newman (GN)]()
+    * 3.2 [Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)]()
+    * 3.3 [Exhaustive modularity optimization via simulated annealing (simulated annealing)]()
+    * 3.4 [Fast modularity optimization by Blondel et al. (Blondel et al.)]()
+    * 3.5 [Algorithm by Radicchi et al. (Radicchi et al.)]()
+    * 3.6 [Cfinder]()
+    * 3.7 [Markov Cluster Algorithm (MCL)]()
+    * 3.8 [Structural algorithm by Rosvall and Bergstrom (Infomod)]()
+    * 3.9 [Dynamic algorithm by Rosvall and Bergstrom (Infomap)]()
+    * 3.10 [Spectral algorithm by Donetti and Muñoz (DM)]()
+    * 3.11 [Expectation-maximization algorithm by Newman and Leicht (EM)]()
+    * 3.12 [Potts model approach by Ronhovde and Nussinov (RN)]()
+* **4. [Tests on the GN benchmark]()**
+    * 4.1 []()
+* 4.1 []()
+* 4.1 []()
+* 4.1 []()
+* 4.1 []()
+* 4.1 []()
+
 
 Many methods have been developed, using tools and techniques from disciplines like physics, biology, applied mathematics, computer and social sciences.
 
