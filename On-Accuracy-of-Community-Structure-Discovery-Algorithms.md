@@ -29,8 +29,9 @@
 ## Method
 
 ### Artificial Network Generation
-    * generated benchmark graph using the LFR benchmark;
-        * nodes degrees and community sizes are both power-law distributed;
+
+* generated benchmark graph using the LFR benchmark;
+    * nodes degrees and community sizes are both power-law distributed;
 
 ### Performance Assessment
 
