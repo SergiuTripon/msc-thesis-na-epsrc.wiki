@@ -85,6 +85,8 @@ The authors present a number of tests of the algorithm on computer-generated gra
 
 The algorithm performs nearly perfectly when z<sub>out</sub> \< 6, classifying 90% or more of the vertices correctly. Only for z<sub>out</sub> \>= 6 does the fraction correctly classified start to fall off substantially. In other words, the algorithm performs very well almost to the point at which each vertex has as many intercommunity as intracommunity connections.
 
+[Back to Top](#top)
+
 ### 3.2 Zachary’s Karate Club Study
 
 * 34 members of a karate club were observed over a period of 2 years;
@@ -98,6 +100,8 @@ The most fundamental split in the network is the first one at the top of the tre
 Only one node, node 3, is classified incorrectly. In other words, the application of the algorithm to the empirically observed network of friendships is a good predictor of the subsequent social evolution of the group.
 
 For comparison we also have performed a traditional hierarchical clustering based on edge-independent paths for the karate club network. This method correctly identifies the core vertex sets {1,2,3} and {33,34} of the two communities, but otherwise there appears to be little correlation with the actual split of the club, indicating once again that this method is significantly more accurate and sensitive than the standard method.
+
+[Back to Top](#top)
 
 ### 3.3 College Football
 
@@ -130,6 +134,8 @@ Naturally, our algorithm fails in cases like this where the network structure ge
 * on average, each scientist coauthored articles with approximately five others;
 
 We find that the algorithm splits the network into a few strong communities, with the divisions running principally along disciplinary lines. The community indicated by diamonds is the least well defined and represents a group of scientists using agent-based models to study problems in economics and traffic flow. The algorithm further divides this group into smaller components that correspond roughly with the split between economics and traffic.
+
+[Back to Top](#top)
 
 ### 4.2 Food Web
 
