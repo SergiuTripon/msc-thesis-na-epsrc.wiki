@@ -1,14 +1,10 @@
-## Community Detection Overview
-
 A network is said to have **community structure** if the nodes of the network can be easily grouped into (potentially overlapping) sets of nodes such that each set of nodes is densely connected internally.
 
 In the particular case of *non-overlapping* community finding, this implies that the network divides naturally into groups of nodes with dense connections internally and sparser connections between groups. But *overlapping* communities are also allowed.
 
 The more general definition is based on the principle that pairs of nodes are more likely to be connected if they are both members of the same community(ies), and less likely to be connected if they do not share communities.
 
----
-
-### Properties
+## Properties
 
 In the context of networks, community structure refers to the occurrence of groups of nodes in a network that are more densely connected internally than with the rest of the network. This inhomogeneity of connections suggests that the network has certain natural divisions within it.
 
@@ -18,15 +14,11 @@ However, in some cases a better representation could be one where vertices are i
 
 Some networks may not have any meaningful community structure. Many basic network models, for example, such as the random graph and the Barabási-Albert model, do not display community structure.
 
----
-
-### Applications
+## Applications
 
 Community structures are quite common in real networks. Social networks include community groups (the origin of the term, in fact) based on common location, interests, occupation, etc. Metabolic networks have communities based on functional groupings. **Citation networks form communities by research topic.**
 
----
-
-### Algorithms for finding communities
+## Algorithms for finding communities
 
 Finding communities within an arbitrary network can be a computationally difficult task. The number of communities, if any, within the network is typically unknown and the communities are often of unequal size and/or density. Despite these difficulties, however, several methods for community finding have been developed and employed with varying levels of success.
 
@@ -38,6 +30,8 @@ Finding communities within an arbitrary network can be a computationally difficu
 * divides the network into a predetermined number of parts, usually of approximately the same size, chosen such that the number of edges between groups is minimized;
 * works well in many of the applications for which it was originally intended but is less than ideal for finding community structure in general networks since it will find communities regardless of whether they are implicit in the structure, and it will find only a fixed number of them;
 
+---
+
 ####[Hierarchical clustering](https://en.wikipedia.org/wiki/Community_structure#Hierarchical_clustering)
 
 * a similarity measure is defined which quantifies some (usually topological) type of similarity between node pairs;
@@ -48,12 +42,16 @@ Finding communities within an arbitrary network can be a computationally difficu
 * **complete linkage clustering**: all nodes within every group have similarity greater than a threshold;
 * novel approach involves the use of various similarity or dissimilarity measures, combined through convex sums, which has greatly improved the performance of this kind of methodology;
 
+---
+
 ####[Girvan–Newman algorithm](https://en.wikipedia.org/wiki/Community_structure#Girvan.E2.80.93Newman_algorithm)
 
 * identifies edges in a network that lie between communities and then removes them, leaving behind just the communities themselves;
 * identification is performed by employing the graph-theoretic measure betweenness centrality, which assigns a number to each edge which is large if the edge lies "between" many pairs of nodes;
 * returns results of reasonable quality and is popular because it has been implemented in a number of standard software packages;
 * it also runs slowly, taking time O(*m<sup>2</sup>n*) on a network of *n* vertices and *m* edges, making it impractical for networks of more than a few thousand nodes;
+
+---
 
 ####[Modularity maximization](https://en.wikipedia.org/wiki/Community_structure#Modularity_maximization)
 
@@ -66,6 +64,8 @@ Finding communities within an arbitrary network can be a computationally difficu
 * usefulness of modularity optimization is questionable, as it has been shown that modularity optimization often fails to detect clusters smaller than some scale, depending on the size of the network (resolution limit);
 * on the other hand the landscape of modularity values is characterized by a huge degeneracy of partitions with high modularity, close to the absolute maximum, which may be very different from each other;
 
+---
+
 ####[Statistical inference](https://en.wikipedia.org/wiki/Community_structure#Statistical_inference)
 
 * attempts to fit a generative model to the network data, which encodes the community structure;
@@ -74,6 +74,8 @@ Finding communities within an arbitrary network can be a computationally difficu
 * model selection can be performed using principled approaches such as minimum description length and Bayesian model selection;
 * currently many algorithms exist to perform efficient inference of stochastic block models, including belief propagation and agglomerative Monte Carlo;
 * differently from approaches which attempt to cluster the network given an ad-hoc quality function, this class of methods is based on generative models which not only serve as a description of the large-scale structure of the network, but also can be used to generalize the data, and predict the occurrence of missing or spurious links in the network;
+
+---
 
 ####[Clique based methods](https://en.wikipedia.org/wiki/Community_structure#Clique_based_methods)
 
@@ -88,9 +90,7 @@ Finding communities within an arbitrary network can be a computationally difficu
 * the alternative approach to is to use cliques of fixed size, *k*;
 * the overlap of these can be used to define a type of k-regular hypergraph or a structure which is a generalisation of the line graph (the case when *k*=2) known as a **Clique graph**;
 
----
-
-### Testing methods of finding communities algorithms
+## Testing methods of finding communities algorithms
 
 The evaluation of algorithms, to detect which are better at detecting community structure, is still an open question. It must be based on analyses of networks of known structure.
 
@@ -99,11 +99,15 @@ The evaluation of algorithms, to detect which are better at detecting community 
 * divides the network into four equally-sized groups (usually of 32 nodes each) and the probabilities of connection within and between groups varied to create more or less challenging structures for the detection algorithm;
 * such benchmark graphs are a special case of the planted l-partition model of Condon and Karp, or more generally of "stochastic block models," a general class of random network models containing community structure;
 
+---
+
 ####[LFR benchmark](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)
 
 * proposed by Lancichinetti et al.;
 * allows for varying group sizes and nontrivial degree distributions;
 * an extension of the "four groups" benchmark that includes heterogeneous distributions of node degree and community size, making it a more severe test of community detection methods;
+
+---
 
 ####[Computer-generated benchmarks](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)
 
