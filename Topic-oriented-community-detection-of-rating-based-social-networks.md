@@ -47,15 +47,17 @@ Since Newman’s algorithm was very time-consuming, Blondel et al. (2008) sugges
 
 ## Experiment and analysis
 
-### Real life data sets and performance metric**
+### Real life data sets and performance metric
+
 * used the publicly available data sets in our experiments which are Movielens 100k, Book-Crossing, CIAO, MovieTweetings and Movielens Latest;
     Zhao et al. (2012) introduced a performance evaluation metric which considers both topic and linkage structure.
 
-### Experiments**
+### Experiments
+
 * purity has its maximum value in each of the five data sets;
 * the reason is that, the topical clusters created in each data set incorporate members which are interested in the same unique topics;
 
-### Comparison**
+### Comparison
 
 In order to prove the superiority of the results of detecting communities with topic consideration, in this section, we compare the results of topic-oriented community detection, with the results of classical community detection in which no content analysis is performed.
 
