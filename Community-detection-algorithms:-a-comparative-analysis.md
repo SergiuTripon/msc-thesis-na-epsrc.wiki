@@ -23,7 +23,7 @@
     * 3.10 [Spectral algorithm by Donetti and Muñoz (DM)](#user-content-310-spectral-algorithm-by-donetti-and-muñoz-dm)
     * 3.11 [Expectation-maximization algorithm by Newman and Leicht (EM)](#user-content-311-expectation-maximization-algorithm-by-newman-and-leicht-em)
     * 3.12 [Potts model approach by Ronhovde and Nussinov (RN)](#user-content-312-potts-model-approach-by-ronhovde-and-nussinov-rn)
-* **4. [Tests on the GN benchmark](#user-content-tests-on-the-gn-benchmark)**
+* **4. [Tests on the GN benchmark](#user-content-4-tests-on-the-gn-benchmark)**
     * 4.1 [Algorithm of Girvan and Newman (GN)](#user-content-41-algorithm-of-girvan-and-newman-gn-1)
     * 4.2 [Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)](#user-content-42-fast-greedy-modularity-optimization-by-clauset-newman-and-moore-clauset-et-al-1)
     * 4.3 [Exhaustive modularity optimization via simulated annealing (simulated annealing)](#user-content-43-exhaustive-modularity-optimization-via-simulated-annealing-simulated-annealing-1)
@@ -36,12 +36,12 @@
     * 4.10 [Spectral algorithm by Donetti and Muñoz (DM)](#user-content-410-spectral-algorithm-by-donetti-and-muñoz-dm-1)
     * 4.11 [Potts model approach by Ronhovde and Nussinov (RN)](#user-content-411-potts-model-approach-by-ronhovde-and-nussinov-rn-1)
     * 4.12 [Approximate Ranking on the GN benchmark](#user-content-approximate-ranking-on-the-gn-benchmark)
-* **5. [Tests on the LFR benchmark](#user-content-tests-on-the-lfr-benchmark)**
-    * 5.1 [Undirected and unweighted graphs](#user-content-undirected-and-unweighted-graphs)
-    * 5.2 [Directed and unweighted graphs](#user-content-directed-and-unweighted-graphs)
-    * 5.3 [Undirected and weighted graphs](#user-content-undirected-and-weighted-graphs)
-    * 5.4 [Undirected and unweighted graphs with overlapping communities](#user-content-undirected-and-unweighted-graphs-with-overlapping-communities)
-* **6. [Summary](#user-content-summary)**
+* **5. [Tests on the LFR benchmark](#user-content-5-tests-on-the-lfr-benchmark)**
+    * 5.1 [Undirected and unweighted graphs](#user-content-51-undirected-and-unweighted-graphs)
+    * 5.2 [Directed and unweighted graphs](#user-content-52-directed-and-unweighted-graphs)
+    * 5.3 [Undirected and weighted graphs](#user-content-53-undirected-and-weighted-graphs)
+    * 5.4 [Undirected and unweighted graphs with overlapping communities](#user-content-54-undirected-and-unweighted-graphs-with-overlapping-communities)
+* **6. [Summary](#user-content-6-summary)**
 
 Many methods have been developed, using tools and techniques from disciplines like physics, biology, applied mathematics, computer and social sciences.
 
