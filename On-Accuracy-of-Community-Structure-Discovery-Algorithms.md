@@ -1,5 +1,24 @@
-**Year**: 2011  
-**Authors**: Günce Keziban Orman, Vincent Labatut, Hocine Cherifi 
+> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Literature Survey](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey/) ▸ On Accuracy of Community Structure Discovery Algorithms
+
+---
+
+<div align="center"><b>Year</b>: 2011<br><b>Authors</b>: Günce Keziban Orman, Vincent Labatut, Hocine Cherifi</div>
+
+---
+
+## Contents
+
+* **1. [Community Detection Algorithms](#user-content-community-detection-algorithms)**
+    * 1.1 [Link-Centrality-Based Algorithms](#user-content-link-centrality-based-algorithms)
+    * 1.2 [Modularity Optimization Algorithms](#user-content-modularity-optimization-algorithms)
+    * 1.3 [Spectral Algorithms](#user-content-spectral-algorithms)
+    * 1.4 [Random-Walk-Based Algorithms](#user-content-random-walk-based-algorithms)
+    * 1.5 [Information-Based Algorithms](#user-content-information-based-algorithms)
+    * 1.6 [Other Algorithms](#user-content-other-algorithms)
+* **2. [Method](#user-content-method)**
+    * 2.1 [Artificial Network Generation](#user-content-artificial-network-generation)
+    * 2.2 [Performance Assessment](#user-content-performance-assessment)
+* **3. [Results](#user-content-results)**
 
 ## Community Detection Algorithms
 
