@@ -72,7 +72,7 @@ Finding communities within an arbitrary network can be a computationally difficu
 
 ---
 
-### 3.3 [Girvan–Newman algorithm](https://en.wikipedia.org/wiki/Community_structure#Girvan.E2.80.93Newman_algorithm)
+### 3.3 [Girvan-Newman algorithm](https://en.wikipedia.org/wiki/Community_structure#Girvan.E2.80.93Newman_algorithm)
 
 * identifies edges in a network that lie between communities and then removes them, leaving behind just the communities themselves;
 * identification is performed by employing the graph-theoretic measure betweenness centrality, which assigns a number to each edge which is large if the edge lies "between" many pairs of nodes;
