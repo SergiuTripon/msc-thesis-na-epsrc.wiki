@@ -1,4 +1,4 @@
-### [Research area-based network](http://gow.epsrc.ac.uk/NGBOListResearchAreas.aspx)
+### [Research Area-based Network](http://gow.epsrc.ac.uk/NGBOListResearchAreas.aspx)
 
 Research areas linked by research grants.
 
