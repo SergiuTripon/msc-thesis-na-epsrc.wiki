@@ -4,7 +4,7 @@
 
 ## [Plan A](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
 
-Research topics linked by research grants.
+Research topics linked through research grants.
 
 ### EPSRC Tree
 
@@ -33,7 +33,7 @@ Research topics linked by research grants.
 
 ## [Plan B](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
 
-Research topics linked by researchers.
+Research topics linked through researchers.
 
 ### EPSRC Tree
 * Research Grants
