@@ -16,6 +16,8 @@
    * measured by clustering coefficient, density of connection among one's friends;
    * **Applications**: Recommendation based networks, Network Compression, Visualization of a huge network;
 
+[Back to Top](#top)
+
 ## 2. Community Detection
 
 Community Detection involves discovering groups in a network where individuals group memberships are not explicitly given.
@@ -32,6 +34,8 @@ Roughly, community detection methods can be divided into 4 categories (not exclu
 * **Hierarchy-Centric Community** - construct a hierarchical structure of communities;
     * divisive clustering;
     * agglomerative clustering;
+
+[Back to Top](#top)
 
 ## 3. Community Detection Evaluation
 
@@ -54,3 +58,5 @@ Roughly, community detection methods can be divided into 4 categories (not exclu
     * quantitative evaluation functions;
         * modularity;
         * block model approximation error;
+
+[Back to Top](#top)
