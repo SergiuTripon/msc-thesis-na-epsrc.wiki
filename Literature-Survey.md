@@ -13,8 +13,6 @@
 * **[Finding and evaluating community structure in networks](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Finding-and-evaluating-community-structure-in-networks)**
 * **[Topic oriented community detection of rating based social networks](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Topic-oriented-community-detection-of-rating-based-social-networks)**
 
----
-
 ## Community Detection Comparison
 
 * **[Community detection algorithms: a comparative analysis](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Community-detection-algorithms:-a-comparative-analysis)**
