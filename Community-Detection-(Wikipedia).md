@@ -24,7 +24,7 @@ In the particular case of *non-overlapping* community finding, this implies that
 
 The more general definition is based on the principle that pairs of nodes are more likely to be connected if they are both members of the same community(ies), and less likely to be connected if they do not share communities.
 
-## Properties
+## [Properties](https://en.wikipedia.org/wiki/Community_structure#Properties)
 
 In the context of networks, community structure refers to the occurrence of groups of nodes in a network that are more densely connected internally than with the rest of the network. This inhomogeneity of connections suggests that the network has certain natural divisions within it.
 
@@ -34,11 +34,11 @@ However, in some cases a better representation could be one where vertices are i
 
 Some networks may not have any meaningful community structure. Many basic network models, for example, such as the random graph and the Barabási-Albert model, do not display community structure.
 
-## Applications
+## [Applications](https://en.wikipedia.org/wiki/Community_structure#Applications)
 
 Community structures are quite common in real networks. Social networks include community groups (the origin of the term, in fact) based on common location, interests, occupation, etc. Metabolic networks have communities based on functional groupings. **Citation networks form communities by research topic.**
 
-## Algorithms for finding communities
+## [Algorithms for finding communities](https://en.wikipedia.org/wiki/Community_structure#Algorithms_for_finding_communities)
 
 Finding communities within an arbitrary network can be a computationally difficult task. The number of communities, if any, within the network is typically unknown and the communities are often of unequal size and/or density. Despite these difficulties, however, several methods for community finding have been developed and employed with varying levels of success.
 
@@ -110,7 +110,7 @@ Finding communities within an arbitrary network can be a computationally difficu
 * the alternative approach to is to use cliques of fixed size, *k*;
 * the overlap of these can be used to define a type of k-regular hypergraph or a structure which is a generalisation of the line graph (the case when *k*=2) known as a **Clique graph**;
 
-## Testing methods of finding communities algorithms
+## [Testing methods of finding communities algorithms](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)
 
 The evaluation of algorithms, to detect which are better at detecting community structure, is still an open question. It must be based on analyses of networks of known structure.
 
