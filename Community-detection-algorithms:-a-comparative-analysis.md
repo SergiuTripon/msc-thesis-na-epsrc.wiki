@@ -11,26 +11,36 @@
 * **1. [GN (Girvan and Newman) benchmark](#user-content-gn-girvan-and-newman-benchmark)**
 * **2. [LFR benchmark](#user-content-lfr-benchmark)**
 * **3. [The Algorithms](#user-content-the-algorithms)**
-    * 3.1 [Algorithm of Girvan and Newman (GN)]()
-    * 3.2 [Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)]()
-    * 3.3 [Exhaustive modularity optimization via simulated annealing (simulated annealing)]()
-    * 3.4 [Fast modularity optimization by Blondel et al. (Blondel et al.)]()
-    * 3.5 [Algorithm by Radicchi et al. (Radicchi et al.)]()
-    * 3.6 [Cfinder]()
-    * 3.7 [Markov Cluster Algorithm (MCL)]()
-    * 3.8 [Structural algorithm by Rosvall and Bergstrom (Infomod)]()
-    * 3.9 [Dynamic algorithm by Rosvall and Bergstrom (Infomap)]()
-    * 3.10 [Spectral algorithm by Donetti and Muñoz (DM)]()
-    * 3.11 [Expectation-maximization algorithm by Newman and Leicht (EM)]()
-    * 3.12 [Potts model approach by Ronhovde and Nussinov (RN)]()
-* **4. [Tests on the GN benchmark]()**
-    * 4.1 []()
-* 4.1 []()
-* 4.1 []()
-* 4.1 []()
-* 4.1 []()
-* 4.1 []()
-
+    * 3.1 [Algorithm of Girvan and Newman (GN)](#user-content-algorithm-of-girvan-and-newman-gn)
+    * 3.2 [Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)](#user-content-fast-greedy-modularity-optimization-by-clauset-newman-and-moore-clauset-et-al)
+    * 3.3 [Exhaustive modularity optimization via simulated annealing (simulated annealing)](#user-content-exhaustive-modularity-optimization-via-simulated-annealing-simulated-annealing)
+    * 3.4 [Fast modularity optimization by Blondel et al. (Blondel et al.)](#user-content-fast-modularity-optimization-by-blondel-et-al-blondel-et-al)
+    * 3.5 [Algorithm by Radicchi et al. (Radicchi et al.)](#user-content-algorithm-by-radicchi-et-al-radicchi-et-al)
+    * 3.6 [Cfinder](#user-content-cfinder)
+    * 3.7 [Markov Cluster Algorithm (MCL)](#user-content-markov-cluster-algorithm-mcl)
+    * 3.8 [Structural algorithm by Rosvall and Bergstrom (Infomod)](#user-content-structural-algorithm-by-rosvall-and-bergstrom-infomod)
+    * 3.9 [Dynamic algorithm by Rosvall and Bergstrom (Infomap)](#user-content-dynamic-algorithm-by-rosvall-and-bergstrom-infomap)
+    * 3.10 [Spectral algorithm by Donetti and Muñoz (DM)](#user-content-spectral-algorithm-by-donetti-and-muñoz-dm)
+    * 3.11 [Expectation-maximization algorithm by Newman and Leicht (EM)](#user-content-expectation-maximization-algorithm-by-newman-and-leicht-em)
+    * 3.12 [Potts model approach by Ronhovde and Nussinov (RN)](#user-content-potts-model-approach-by-ronhovde-and-nussinov-rn)
+* **4. [Tests on the GN benchmark](#user-content-tests-on-the-gn-benchmark)**
+    * 4.1 [Algorithm of Girvan and Newman (GN)](#user-content-algorithm-of-girvan-and-newman-gn)
+    * 4.2 [Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)](#user-content-fast-greedy-modularity-optimization-by-clauset-newman-and-moore-clauset-et-al)
+    * 4.3 [Exhaustive modularity optimization via simulated annealing (simulated annealing)](#user-content-exhaustive-modularity-optimization-via-simulated-annealing-simulated-annealing)
+    * 4.4 [Algorithm by Radicchi et al. (Radicchi et al.)](#user-content-algorithm-by-radicchi-et-al-radicchi-et-al)
+    * 4.5 [Cfinder](#user-content-cfinder)
+    * 4.6 [Markov Cluster Algorithm (MCL)](#user-content-markov-cluster-algorithm-mcl)
+    * 4.7 [Structural algorithm by Rosvall and Bergstrom (Infomod)](#user-content-structural-algorithm-by-rosvall-and-bergstrom-infomod)
+    * 4.8 [Dynamic algorithm by Rosvall and Bergstrom (Infomap)](#user-content-dynamic-algorithm-by-rosvall-and-bergstrom-infomap)
+    * 4.9 [Spectral algorithm by Donetti and Muñoz (DM)](#user-content-spectral-algorithm-by-donetti-and-muñoz-dm)
+    * 4.10 [Potts model approach by Ronhovde and Nussinov (RN)](#user-content-potts-model-approach-by-ronhovde-and-nussinov-rn)
+    * 4.11 [Approximate Ranking on the GN benchmark](#user-content-approximate-ranking-on-the-gn-benchmark)
+* **5. [Tests on the LFR benchmark](#user-content-tests-on-the-lfr-benchmark)**
+    * 5.1 [Undirected and unweighted graphs](#user-content-undirected-and-unweighted-graphs)
+    * 5.2 [Directed and unweighted graphs](#user-content-directed-and-unweighted-graphs)
+    * 5.3 [Undirected and weighted graphs](#user-content-undirected-and-weighted-graphs)
+    * 5.4 [Undirected and unweighted graphs with overlapping communities](#user-content-undirected-and-unweighted-graphs-with-overlapping-communities)
+* **6. [Summary](#user-content-summary)**
 
 Many methods have been developed, using tools and techniques from disciplines like physics, biology, applied mathematics, computer and social sciences.
 
