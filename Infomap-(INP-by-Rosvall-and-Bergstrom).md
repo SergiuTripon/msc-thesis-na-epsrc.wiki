@@ -1,3 +1,7 @@
+> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Algorithms](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms/) ▸ Infomap (INP by Rosvall and Bergstrom)
+
+---
+
 The community structure is represented through a two-level nomenclature based on Huffman coding:
 * one to distinguish communities in the network;
 * the other to distinguish nodes in a community;
