@@ -2,7 +2,7 @@
 
 ---
 
-## [Research topic-based network (A)](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
+## [Variant A](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
 
 Research topics linked by research grants.
 
@@ -31,7 +31,7 @@ Research topics linked by research grants.
 
 [Back to Top](#top)
 
-## [Research topic-based network (B)](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
+## [Variant B](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
 
 Research topics linked by researchers.
 
