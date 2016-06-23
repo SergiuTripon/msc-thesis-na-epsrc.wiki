@@ -2,8 +2,7 @@
 
 ---
 
-**Year**: 2002  
-**Authors**: M. Girvan, M. E. J. Newman
+<div align="center"><b>Year</b>: 2002<br><b>Authors</b>: M. Girvan, M. E. J. Newman</div>
 
 ---
 
