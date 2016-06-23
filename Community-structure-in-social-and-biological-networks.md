@@ -8,6 +8,17 @@
 
 ## Contents
 
+* **1. [Detecting Community Structure](#user-content-detecting-community-structure)**
+    * 1.1 [Hierarchical clustering](#user-content-user-content-hierarchical-clustering)
+* **2. [Edge "Betweenness" and Community Structure](#user-content-edge-betweenness-and-community-structure)**
+* **3. [Tests of the Method](#user-content-tests-of-the-method)**
+    * 3.1 [Computer-Generated Graphs]()
+    * 3.2 [Zachary’s Karate Club Study](#user-content-zacharys-karate-club-study)
+    * 3.3 [College Football](#user-content-college-football)
+* **4. [Applications](#user-content-applications)**
+    * 4.1 [Collaboration Network](#user-content-collaboration-network)
+    * 4.2 [Food Web](#user-content-food-web)
+
 Authors propose a method for detecting community structure and apply it to the study of a number of different social and biological networks.
 
 The ability to detect community structure in a network could clearly have practical applications.
@@ -17,14 +28,15 @@ The ability to detect community structure in a network could clearly have practi
 * communities in a metabolic network might represent cycles and other functional groupings;
 * communities on the web might represent pages on related topics
 
-## Detecting Community Structure
+## 1. Detecting Community Structure
 
-### Hierarchical clustering
+### 1.1 Hierarchical clustering
+
 * One first calculates a weight *W<sub>ij</sub>* for every pair *i*,*j* of vertices in the network, which represents in some sense how closely connected the vertices are;
 * Then, one takes the *n* vertices in the network, with no edges between them, and adds edges between pairs one by one in order of their weights, starting with the pair with the strongest weight and progressing to the weakest;
 * As edges are added, the resulting graph shows a nested set of increasingly large components (connected subsets of vertices), which are taken to be the communities;
 
-## Edge "Betweenness" and Community Structure
+## 2. Edge "Betweenness" and Community Structure
 
 Instead of trying to construct a measure that tells us which edges are most central to communities, we focus instead on those edges that are least central, the edges that are most "between" communities.
 
@@ -56,11 +68,12 @@ We find, however, that this strategy does not work well, because if two communit
 
 By recalculating betweennesses after the removal of each edge we ensure that at least one of the remaining edges between two communities will always have a high value.
 
-## Tests of the Method
+## 3. Tests of the Method
 
 The authors present a number of tests of the algorithm on computer-generated graphs and on real-world networks for which the community structure is already known. In each case, they find that the algorithm reliably detects the known structure.
 
-### Computer-Generated Graphs
+### 3.1 Computer-Generated Graphs
+
 * algorithm applied to a large set of artificial, computer-generated graphs;
 * each graph was constructed with 128 vertices divided into four communities of 32 vertices each;
 * edges were placed between vertex pairs independently at random, with probability P<sub>in</sub> for vertices belonging to the same community and P<sub>out</sub> for vertices in different communities, with P<sub>out</sub> \< P<sub>in</sub>;
@@ -68,7 +81,7 @@ The authors present a number of tests of the algorithm on computer-generated gra
 
 The algorithm performs nearly perfectly when z<sub>out</sub> \< 6, classifying 90% or more of the vertices correctly. Only for z<sub>out</sub> \>= 6 does the fraction correctly classified start to fall off substantially. In other words, the algorithm performs very well almost to the point at which each vertex has as many intercommunity as intracommunity connections.
 
-### Zachary’s Karate Club Study
+### 3.2 Zachary’s Karate Club Study
 
 * 34 members of a karate club were observed over a period of 2 years;
 * during the course of the study, a disagreement developed between the administrator of the club and the club’s instructor;
@@ -82,7 +95,7 @@ Only one node, node 3, is classified incorrectly. In other words, the applicatio
 
 For comparison we also have performed a traditional hierarchical clustering based on edge-independent paths for the karate club network. This method correctly identifies the core vertex sets {1,2,3} and {33,34} of the two communities, but otherwise there appears to be little correlation with the actual split of the club, indicating once again that this method is significantly more accurate and sensitive than the standard method.
 
-### College Football
+### 3.3 College Football
 
 * network is a representation of the schedule of Division I games for the 2000 season;
 * vertices in the graph represent teams (identified by their college names);
@@ -100,9 +113,9 @@ The few cases in which the algorithm seems to fail actually correspond to nuance
 
 Naturally, our algorithm fails in cases like this where the network structure genuinely does not correspond to the conference structure. In all other respects, however, it performs remarkably well.
 
-## Applications
+## 4. Applications
 
-### Collaboration Network
+### 4.1 Collaboration Network
 
 * the community-finding method applied to a collaboration network of scientists at the Santa Fe Institute, an interdisciplinary research center in Santa Fe, New Mexico;
 * 271 vertices in this network represent scientists in residence at the Santa Fe Institute during any part of calendar year 1999 or 2000 and their collaborators;
@@ -112,7 +125,7 @@ Naturally, our algorithm fails in cases like this where the network structure ge
 
 We find that the algorithm splits the network into a few strong communities, with the divisions running principally along disciplinary lines. The community indicated by diamonds is the least well defined and represents a group of scientists using agent-based models to study problems in economics and traffic flow. The algorithm further divides this group into smaller components that correspond roughly with the split between economics and traffic.
 
-### Food Web
+### 4.2 Food Web
 
 * the algorithm was also applied to a food web of marine organisms living in the Chesapeake Bay, a large estuary on the east coast of the United States;
 * the network was originally compiled by Baird and Ulanowicz and contains 33 vertices representing the ecosystem’s most prominent taxa;
