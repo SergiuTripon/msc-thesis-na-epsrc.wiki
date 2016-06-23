@@ -6,9 +6,9 @@
 
 * **1. [Industrial sector-based network](#user-content-1-industrial-sector-based-network)**
     * 1.1 [EPSRC Tree](#user-content-11-epsrc-tree)
-* **2. [Region-based Network](#user-content-2-region-based-network)**
+* **2. [Organisation-based Network](#user-content-2-organisation-based-network)**
     * 2.1 [EPSRC Tree](#user-content-21-epsrc-tree)
-* **3. [Organisation-based Network](#user-content-3-organisation-based-network)**
+* **3. [Region-based Network](#user-content-3-region-based-network)**
     * 3.1 [EPSRC Tree](#user-content-31-epsrc-tree)
 * **4. [Theme-based Network](#user-content-4-theme-based-network)**
     * 4.1 [EPSRC Tree](#user-content-41-epsrc-tree)
@@ -32,11 +32,25 @@ Industrial sectors linked by research grants.
 
 [Back to Top](#top)
 
-## 2. Region-based network
+## 2. Organisation-based network
+
+Organisations linked by research grants.
+
+### 2.1 EPSRC Tree
+
+* Organisations
+    * Departments
+        * Grants
+
+**Example link**: [http://gow.epsrc.ac.uk/NGBOListOrganisations.aspx](http://gow.epsrc.ac.uk/NGBOListOrganisations.aspx)
+
+[Back to Top](#top)
+
+## 3. Region-based network
 
 Regions linked by research grants.
 
-### 2.1 EPSRC Tree
+### 3.1 EPSRC Tree
 
 * Regions
     * Organisations
@@ -44,20 +58,6 @@ Regions linked by research grants.
             * Grants
 
 **Example link**: [http://gow.epsrc.ac.uk/NGBOChooseRegion.aspx](http://gow.epsrc.ac.uk/NGBOChooseRegion.aspx)
-
-[Back to Top](#top)
-
-## 3. Organisation-based network
-
-Organisations linked by research grants.
-
-### 3.1 EPSRC Tree
-
-* Organisations
-    * Departments
-        * Grants
-
-**Example link**: [http://gow.epsrc.ac.uk/NGBOListOrganisations.aspx](http://gow.epsrc.ac.uk/NGBOListOrganisations.aspx)
 
 [Back to Top](#top)
 
