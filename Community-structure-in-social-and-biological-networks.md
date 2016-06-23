@@ -36,6 +36,8 @@ The ability to detect community structure in a network could clearly have practi
 * Then, one takes the *n* vertices in the network, with no edges between them, and adds edges between pairs one by one in order of their weights, starting with the pair with the strongest weight and progressing to the weakest;
 * As edges are added, the resulting graph shows a nested set of increasingly large components (connected subsets of vertices), which are taken to be the communities;
 
+[Back to Top](#top)
+
 ## 2. Edge "Betweenness" and Community Structure
 
 Instead of trying to construct a measure that tells us which edges are most central to communities, we focus instead on those edges that are least central, the edges that are most "between" communities.
@@ -67,6 +69,8 @@ To try to reduce the running time of the algorithm further, one might be tempted
 We find, however, that this strategy does not work well, because if two communities are connected by more than one edge, then there is no guarantee that all of those edges will have high betweenness-we only know that at least one of them will.
 
 By recalculating betweennesses after the removal of each edge we ensure that at least one of the remaining edges between two communities will always have a high value.
+
+[Back to Top](#top)
 
 ## 3. Tests of the Method
 
@@ -113,6 +117,8 @@ The few cases in which the algorithm seems to fail actually correspond to nuance
 
 Naturally, our algorithm fails in cases like this where the network structure genuinely does not correspond to the conference structure. In all other respects, however, it performs remarkably well.
 
+[Back to Top](#top)
+
 ## 4. Applications
 
 ### 4.1 Collaboration Network
@@ -140,3 +146,5 @@ The split between the two large communities corresponds quite closely with the d
 Interestingly, the algorithm includes within each group organisms from a variety of different trophic levels. This finding contrasts with other techniques that have been used to analyze food webs, which tend to cluster taxa according to trophic level rather than habitat. Our results seem to imply that pelagic and benthic organisms in the Chesapeake Bay can be separated into reasonably self-contained ecological subsystems.
 
 The separation is not perfect: a small number of benthic organisms find their way into the pelagic community, presumably indicating that these species play a substantial role in the food chains of their surface-dwelling colleagues. This finding suggests that the simple traditional division of taxa into pelagic or benthic may not be an ideal classification in this case.
+
+[Back to Top](#top)
