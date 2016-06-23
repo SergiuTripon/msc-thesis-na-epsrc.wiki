@@ -4,19 +4,19 @@
 
 ## Contents
 
-* **[Properties](#user-content-properties)**
-* **[Applications](#user-content-applications)**
-* **[Algorithms for finding communities](#user-content-algorithms-for-finding-communities)**
-    * [Minimum-cut method](#user-content-minimum-cut-method)
-    * [Hierarchical clustering](#user-content-hierarchical-clustering)
-    * [Girvan-Newman algorithm](#user-content-girvan-newman-algorithm)
-    * [Modularity maximization](#user-content-modularity-maximization)
-    * [Statistical inference](#user-content-statistical-inference)
-    * [Clique based methods](#user-content-clique-based-methods)
-* **[Testing methods of finding communities algorithms](#user-content-testing-methods-of-finding-communities-algorithms)**
-    * ["Four Groups" test](#user-content-four-groups-test)
-    * [LFR benchmark](#user-content-lfr-benchmark)
-    * [Computer-generated benchmarks](#user-content-computer-generated-benchmarks)
+* **1. [Properties](#user-content-properties)**
+* **2. [Applications](#user-content-applications)**
+* **3. [Algorithms for finding communities](#user-content-algorithms-for-finding-communities)**
+    * 3.1 [Minimum-cut method](#user-content-minimum-cut-method)
+    * 3.2 [Hierarchical clustering](#user-content-hierarchical-clustering)
+    * 3.3 [Girvan-Newman algorithm](#user-content-girvan-newman-algorithm)
+    * 3.4 [Modularity maximization](#user-content-modularity-maximization)
+    * 3.5 [Statistical inference](#user-content-statistical-inference)
+    * 3.6 [Clique based methods](#user-content-clique-based-methods)
+* **4. [Testing methods of finding communities algorithms](#user-content-testing-methods-of-finding-communities-algorithms)**
+    * 4.1 ["Four Groups" test](#user-content-four-groups-test)
+    * 4.2 [LFR benchmark](#user-content-lfr-benchmark)
+    * 4.3 [Computer-generated benchmarks](#user-content-computer-generated-benchmarks)
 
 A network is said to have **community structure** if the nodes of the network can be easily grouped into (potentially overlapping) sets of nodes such that each set of nodes is densely connected internally.
 
@@ -24,7 +24,7 @@ In the particular case of *non-overlapping* community finding, this implies that
 
 The more general definition is based on the principle that pairs of nodes are more likely to be connected if they are both members of the same community(ies), and less likely to be connected if they do not share communities.
 
-## [Properties](https://en.wikipedia.org/wiki/Community_structure#Properties)
+## 1. [Properties](https://en.wikipedia.org/wiki/Community_structure#Properties)
 
 In the context of networks, community structure refers to the occurrence of groups of nodes in a network that are more densely connected internally than with the rest of the network. This inhomogeneity of connections suggests that the network has certain natural divisions within it.
 
@@ -34,15 +34,15 @@ However, in some cases a better representation could be one where vertices are i
 
 Some networks may not have any meaningful community structure. Many basic network models, for example, such as the random graph and the Barabási-Albert model, do not display community structure.
 
-## [Applications](https://en.wikipedia.org/wiki/Community_structure#Applications)
+## 2. [Applications](https://en.wikipedia.org/wiki/Community_structure#Applications)
 
 Community structures are quite common in real networks. Social networks include community groups (the origin of the term, in fact) based on common location, interests, occupation, etc. Metabolic networks have communities based on functional groupings. **Citation networks form communities by research topic.**
 
-## [Algorithms for finding communities](https://en.wikipedia.org/wiki/Community_structure#Algorithms_for_finding_communities)
+## 3. [Algorithms for finding communities](https://en.wikipedia.org/wiki/Community_structure#Algorithms_for_finding_communities)
 
 Finding communities within an arbitrary network can be a computationally difficult task. The number of communities, if any, within the network is typically unknown and the communities are often of unequal size and/or density. Despite these difficulties, however, several methods for community finding have been developed and employed with varying levels of success.
 
-####[Minimum-cut method](https://en.wikipedia.org/wiki/Community_structure#Minimum-cut_method)
+### 3.1 [Minimum-cut method](https://en.wikipedia.org/wiki/Community_structure#Minimum-cut_method)
 
 * one of the oldest algorithms for dividing networks into parts;
 * variants include ratio cut and normalized cut;
@@ -52,7 +52,7 @@ Finding communities within an arbitrary network can be a computationally difficu
 
 ---
 
-####[Hierarchical clustering](https://en.wikipedia.org/wiki/Community_structure#Hierarchical_clustering)
+### 3.2 [Hierarchical clustering](https://en.wikipedia.org/wiki/Community_structure#Hierarchical_clustering)
 
 * a similarity measure is defined which quantifies some (usually topological) type of similarity between node pairs;
 * commonly used measures include the cosine similarity, the Jaccard index, and the Hamming distance between rows of the adjacency matrix;
@@ -64,7 +64,7 @@ Finding communities within an arbitrary network can be a computationally difficu
 
 ---
 
-####[Girvan–Newman algorithm](https://en.wikipedia.org/wiki/Community_structure#Girvan.E2.80.93Newman_algorithm)
+### 3.3 [Girvan–Newman algorithm](https://en.wikipedia.org/wiki/Community_structure#Girvan.E2.80.93Newman_algorithm)
 
 * identifies edges in a network that lie between communities and then removes them, leaving behind just the communities themselves;
 * identification is performed by employing the graph-theoretic measure betweenness centrality, which assigns a number to each edge which is large if the edge lies "between" many pairs of nodes;
@@ -73,7 +73,7 @@ Finding communities within an arbitrary network can be a computationally difficu
 
 ---
 
-####[Modularity maximization](https://en.wikipedia.org/wiki/Community_structure#Modularity_maximization)
+### 3.4 [Modularity maximization](https://en.wikipedia.org/wiki/Community_structure#Modularity_maximization)
 
 * uses the Modularity benefit function;
 * modularity measures the quality of a particular division of a network into communities;
@@ -86,7 +86,7 @@ Finding communities within an arbitrary network can be a computationally difficu
 
 ---
 
-####[Statistical inference](https://en.wikipedia.org/wiki/Community_structure#Statistical_inference)
+### 3.5 [Statistical inference](https://en.wikipedia.org/wiki/Community_structure#Statistical_inference)
 
 * attempts to fit a generative model to the network data, which encodes the community structure;
 * overall advantage of this approach compared to the alternatives is its more principled nature, and the capacity to inherently address issues of statistical significance;
@@ -97,7 +97,7 @@ Finding communities within an arbitrary network can be a computationally difficu
 
 ---
 
-####[Clique based methods](https://en.wikipedia.org/wiki/Community_structure#Clique_based_methods)
+### 3.6 [Clique based methods](https://en.wikipedia.org/wiki/Community_structure#Clique_based_methods)
 
 * cliques are subgraphs in which every node is connected to every other node in the clique;
 * as nodes can not be more tightly connected than this, it is not surprising that there are many approaches to community detection in networks based on the detection of cliques in a graph and the analysis of how these overlap;
@@ -110,18 +110,18 @@ Finding communities within an arbitrary network can be a computationally difficu
 * the alternative approach to is to use cliques of fixed size, *k*;
 * the overlap of these can be used to define a type of k-regular hypergraph or a structure which is a generalisation of the line graph (the case when *k*=2) known as a **Clique graph**;
 
-## [Testing methods of finding communities algorithms](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)
+## 4. [Testing methods of finding communities algorithms](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)
 
 The evaluation of algorithms, to detect which are better at detecting community structure, is still an open question. It must be based on analyses of networks of known structure.
 
-####["Four Groups" test](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)
+### 4.1 ["Four Groups" test](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)
 
 * divides the network into four equally-sized groups (usually of 32 nodes each) and the probabilities of connection within and between groups varied to create more or less challenging structures for the detection algorithm;
 * such benchmark graphs are a special case of the planted l-partition model of Condon and Karp, or more generally of "stochastic block models," a general class of random network models containing community structure;
 
 ---
 
-####[LFR benchmark](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)
+### 4.2 [LFR benchmark](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)
 
 * proposed by Lancichinetti et al.;
 * allows for varying group sizes and nontrivial degree distributions;
@@ -129,7 +129,7 @@ The evaluation of algorithms, to detect which are better at detecting community 
 
 ---
 
-####[Computer-generated benchmarks](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)
+### 4.3 [Computer-generated benchmarks](https://en.wikipedia.org/wiki/Community_structure#Testing_methods_of_finding_communities_algorithms)
 
 * start with a network of well-defined communities;
 * then, this structure is degraded by rewiring or removing links and it gets harder and harder for the algorithms to detect the original partition;
