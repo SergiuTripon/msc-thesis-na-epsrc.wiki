@@ -20,7 +20,7 @@ As long as *p<sub>in</sub>* \> *p<sub>out</sub>* the groups are communities, whe
     * all nodes have the same expected degree;
     * all communities have equal size;
 
-    These features are unrealistic, as complex networks are known to be characterized by heterogeneous distributions of degree and community sizes.
+These features are unrealistic, as complex networks are known to be characterized by heterogeneous distributions of degree and community sizes.
 
 ## LFR benchmark
 
@@ -48,15 +48,21 @@ This method is essentially a fast implementation of a previous technique propose
 
 The fast version of Clauset, Newman and Moore, which uses more efficient data structures, has a complexity of *O(N log<sup>2</sup> N)* on sparse graphs.
 
+---
+
 ### Exhaustive modularity optimization via simulated annealing (simulated annealing)
 
 The goal is the same as in the previous algorithm, but the precision of the final estimate of the maximum is far higher, due to the exhaustive optimization, at the expense of the computational speed. The latter cannot be expressed in closed form, as in the cases above, as it depends on the parameters used for the optimization. We will stick to the procedure used by Guimerá and Amaral.
+
+---
 
 ### Fast modularity optimization by Blondel et al. (Blondel et al.)
 
 This is a multistep technique based on a local optimization of Newman-Girvan modularity in the neighborhood of each node. After a partition is identified in this way, communities are replaced by supernodes, yielding a smaller weighted network.
 
 The procedure is then iterated, until modularity (which is always computed with respect to the original graph) does not increase any further. This method offers a fair compromise between the accuracy of the estimate of the modularity maximum, which is better than that delivered by greedy techniques like the one by Clauset et al. above, and computational complexity, which is essentially linear in the number of links of the graph.
+
+---
 
 ### Algorithm by Radicchi et al. (Radicchi et al.)
 
@@ -67,6 +73,8 @@ The edge clustering co-efficient is a local measure, so its computation is not s
 
 Radicchi et al. considered two types of communities: strong communities are groups of nodes such that the internal degree of each node exceeds its external degree; weak communities are groups of nodes such that the total internal degree of the nodes of the group exceeds their total external degree.
 
+---
+
 ### Cfinder
 
 This is a local algorithm proposed by Palla et al. that looks for communities that may overlap, i.e. share nodes. It was the first paper in the physics literature on community detection to address this problem, which is important in many systems like, e. g., social networks.
@@ -74,6 +82,8 @@ This is a local algorithm proposed by Palla et al. that looks for communities th
 Communities are defined as the largest possible subgraphs that can be explored by rolling k-cliques across the network, where a k-clique rolls by rotating about any of its component (*k* − 1)-cliques (which are links when *k* = 3).
 
 The complexity of this procedure can be high, as the computational time needed to find all *k*-cliques of a graph is an exponentially growing function of the graph size, but in practical applications the method is rather fast, enabling one to analyze systems with up to 10<sup>5</sup> nodes.
+
+---
 
 ### Markov Cluster Algorithm (MCL)
 
@@ -87,6 +97,8 @@ The expansion and inflation steps are iterated until one obtains the adjacency m
 
 Its complexity can be lowered to *O(Nk<sup>2</sup>)* if, after each inflation steps, only the k largest elements of the resulting matrix are kept, whereas the others are set to zero. In the following we will refer to the method as **MCL**.
 
+---
+
 ### Structural algorithm by Rosvall and Bergstrom (Infomod)
 
 Here the problem of finding the best cluster structure of a graph is turned into the problem of optimally compressing the information on the structure of the graph, so that one can recover as closely
@@ -96,6 +108,8 @@ This is achieved by computing the minimum of a function which expresses the best
 
 The optimization of the function is carried out via simulated annealing, which makes the algorithm quite slow, although one could always go for a faster and less accurate optimization. In the following we will refer to the method as **Infomod**.
 
+---
+
 ### Dynamic algorithm by Rosvall and Bergstrom (Infomap)
 
 This technique is based on the same principle as the previous one. The difference is that before one was
@@ -103,6 +117,8 @@ compressing the information on the structure of the graph, here one wishes to co
 of a dynamic process taking place on the graph, namely a random walk.
 
 The optimal compression is achieved again by optimizing a quality function, which is the Minimum Description Length of the random walk. Such optimization can be carried out rather quickly with a combination of greedy search and simulated annealing. In the following we will refer to the method as **Infomap**.
+
+---
 
 ### Spectral algorithm by Donetti and Muñoz (DM)
 
@@ -113,6 +129,8 @@ identified. Donetti and Muñoz focused on the eigenvectors of the Laplacian matr
 They considered a limited number of eigenvectors, say g, and represented each node of the graph as a geometric point in an Euclidean g-dimensional space, whose coordinates are the eigenvector components corresponding to the node. The points are then grouped with traditional hierarchical clustering techniques.
 
 Of the resulting partitions, one picks the one that maximizes the modularity by Newman and Girvan. The method is rather quick when only a few eigenvectors are computed, which is usually the case, as this can be done via the Lanczos method. In the following we will refer to the method as **DM**.
+
+---
 
 ### Expectation-maximization algorithm by Newman and Leicht (EM)
 
@@ -125,6 +143,8 @@ This leads to a system of self-consistent equations, that can be solved by itera
 A nice feature of the method is that it finds the most relevant group structure of the graph, whether the groups are communities or not (in graphs with multipartite structure the classes are rather anti-communities, as there are very few links inside the groups).
 
 A drawback of the method is the fact that one needs to feed the number of groups, which is usually not known a *priori*. In the following we will refer to the method as **EM**.
+
+---
 
 ### Potts model approach by Ronhovde and Nussinov (RN)
 
@@ -144,9 +164,13 @@ Most methods perform rather well, although all of them start to fail much earlie
 
 The GN algorithm performs about as well as the MCL.
 
+---
+
 ### Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)
 
 The MCL is better than the method by Radicchi et al., but is outperformed by modularity-based methods (simulated annealing, Clauset et al., Blondel et al.), which generally do quite well on the GN benchmark, something that was already known from the literature.
+
+---
 
 ### Exhaustive modularity optimization via simulated annealing (simulated annealing)
 
@@ -156,33 +180,49 @@ Fast modularity optimization by Blondel et al. (Blondel et al.)
 
 The MCL is better than the method by Radicchi et al., but is outperformed by modularity-based methods (simulated annealing, Clauset et al., Blondel et al.), which generally do quite well on the GN benchmark, something that was already known from the literature.
 
+---
+
 ### Algorithm by Radicchi et al. (Radicchi et al.)
 
-    The method by Radicchi et al. does not have a remarkable performance either, as it also starts to fail for low values of *μ<sub>t</sub>*, although it does better than the Cfinder.
+The method by Radicchi et al. does not have a remarkable performance either, as it also starts to fail for low values of *μ<sub>t</sub>*, although it does better than the Cfinder.
+
+---
 
 ### Cfinder
 
 The Cfinder fails to detect the communities even when *μ<sub>t</sub>* ∼ 0, when they are very well identified. This is due to the fact that, even when *μ<sub>t</sub>* is small, the probe clique that explores the system manages to pass from one group to the other and yields much larger groups, often spanning the whole graph.
 
+---
+
 ### Markov Cluster Algorithm (MCL)
 
 The MCL is better than the method by Radicchi et al., but is outperformed by modularity-based methods (simulated annealing, Clauset et al., Blondel et al.), which generally do quite well on the GN benchmark, something that was already known from the literature.
+
+---
 
 ### Structural algorithm by Rosvall and Bergstrom (Infomod)
 
 Both methods by Rosvall and Bergstrom have a good performance. In fact, up until *μ<sub>t</sub>*, they always guess the planted partition in four clusters.
 
+---
+
 ### Dynamic algorithm by Rosvall and Bergstrom (Infomap)
 
 Both methods by Rosvall and Bergstrom have a good performance. In fact, up until *μ<sub>t</sub>*, they always guess the planted partition in four clusters.
+
+---
 
 ### Spectral algorithm by Donetti and Muñoz (DM)
 
 The DM and RN methods have a comparable performance as the exhaustive optimization of modularity via simulated annealing.
 
+---
+
 ### Potts model approach by Ronhovde and Nussinov (RN)
 
 The DM and RN methods have a comparable performance as the exhaustive optimization of modularity via simulated annealing.
+
+---
 
 ### Approximate Ranking on the GN benchmark
 
@@ -202,7 +242,7 @@ The DM and RN methods have a comparable performance as the exhaustive optimizati
 
 The following input parameters are the same for all benchmark graphs used: the average degree is 20, the maximum degree 50, the exponent of the degree distribution is −2 and that of the community size distribution is −1.
 
-### Undirected and unweighted graphs**
+### Undirected and unweighted graphs
 
 Modularity-based methods have a rather poor performance, which worsens for larger systems and smaller communities, due to the well known resolution limit of the measure. The only exception is represented by the algorithm by Blondel et al., whose performance is very good, probably because the estimated modularity maximum is not a very good approximation of the real one, which is more likely found by simulated annealing.
 
@@ -221,6 +261,8 @@ Since Infomap and the method by Blondel et al. are also very fast, essentially l
 For this reason we carried out another set of tests of these two algorithms on the LFR benchmark, by considering graphs with 50000 and 100000 nodes. We have done so also because in the tests that can be found in the literature on community detection one typically uses very small graphs, and the performance can change considerably on large graphs.
 
 Remarkably, the performance of the method by Blondel et al. is worse than on the smaller graphs, whereas that of Infomap is stable and does not seem to be affected.
+
+---
 
 ### Directed and unweighted graphs
 
@@ -247,6 +289,8 @@ Again, we considered two different network sizes and ranges for the community si
 
 As expected, modularity optimization shows the same limits that emerged in the previous section. On the other hand, the performance of Infomap is still very good.
 
+---
+
 ### Undirected and weighted graphs
 
 In this section we focus on undirected graphs with weighted links. Weights are also precious sources of information. Just as in the case of link directedness above, neglecting weights may imply a significant limitation of the information on a graph’s properties, concealing features of real systems which may be very important and not deducible from the mere topology.
@@ -270,6 +314,8 @@ Four choices are used: two choices for the topological mixing parameter *μ<sub>
 The Infomap by Rosvall and Bergstrom has, once more, a remarkable performance, although it worsens if communities are topologically more mixed (higher *μ<sub>t</sub>*) and larger in size (B).
 
 The MCL has a fair performance only in one case, for *μ<sub>t</sub>* = 0.5 and small communities, whereas in the other extreme of big topological mixture and big communities it fails for any value of *μ<sub>w</sub>*. Modularity optimization seems to be more sensitive to the community size than to the other parameters.
+
+---
 
 ### Undirected and unweighted graphs with overlapping communities
 
