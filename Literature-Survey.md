@@ -5,7 +5,7 @@
 ## Community Detection Overview
 
 * **[Community Detection on Wikipedia](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Community-Detection-on-Wikipedia)**
-* **[Community Detection Class](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Community-Detection-and-Mining-in-Social-Media-Class)**
+* **[Community Detection and Mining in Social Media Class](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Community-Detection-and-Mining-in-Social-Media-Class)**
 
 ## Community Detection Papers
 
