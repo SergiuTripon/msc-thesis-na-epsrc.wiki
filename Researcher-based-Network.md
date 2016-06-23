@@ -1,8 +1,8 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Data](https://github.com/SergiuTripon/msc-thesis-na-epsrc/Data/) ▸ Researcher based Network
+> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Data](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Data/) ▸ Researcher based Network
 
 ---
 
-## [Plan A](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1)
+## Plan A
 
 Researchers linked by either research grants or research topics.
 
@@ -10,6 +10,8 @@ Researchers linked by either research grants or research topics.
 
 * **Researcher Details**
     * Current EPSRC-Supported Research Topics
+
+**Example link**: [http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1)
 
 ---
 
