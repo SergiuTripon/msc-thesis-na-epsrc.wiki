@@ -10,10 +10,10 @@
 
 ## Potential Networks
 
-* **[Industrial Sector-based network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Potential-Networks/#user-content-industrial-sector-based-network)**
-* **[Organisation-based network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Potential-Networks/#user-content-organisation-based-network)**
-* **[Region-based network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Potential-Networks/#user-content-region-based-network)**
-* **[Theme-based network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Potential-Networks/#user-content-theme-based-network)**
-* **[Socio-Economic Theme-based network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Potential-Networks/#user-content-socio-economic-theme-based-network)**
-* **[Project Partner-based network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Potential-Networks/#user-content-project-partner-based-network)**
-* **[Scheme-based network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Potential-Networks/#user-content-scheme-based-network)**
+* **[Industrial Sector-based network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Potential-Networks/#user-content-1-industrial-sector-based-network)**
+* **[Organisation-based network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Potential-Networks/#user-content-2-organisation-based-network)**
+* **[Region-based network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Potential-Networks/#user-content-3-region-based-network)**
+* **[Theme-based network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Potential-Networks/#user-content-4-theme-based-network)**
+* **[Socio-Economic Theme-based network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Potential-Networks/#user-content-5-socio-economic-theme-based-network)**
+* **[Project Partner-based network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Potential-Networks/#user-content-6-project-partner-based-network)**
+* **[Scheme-based network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Potential-Networks/#user-content-7-scheme-based-network)**
