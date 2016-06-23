@@ -1,3 +1,7 @@
+> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Tools](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools/) ▸ iGraph
+
+---
+
 * 10 functions related to communities
 * analysing the networks
 * visualising the networks
