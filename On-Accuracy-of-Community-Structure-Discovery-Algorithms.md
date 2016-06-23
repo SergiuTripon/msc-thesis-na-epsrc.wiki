@@ -25,6 +25,8 @@
 ### Link-Centrality-Based Algorithms
 * Radetal (Radicchi et al.)
 
+[Back to Top](#top)
+
 ---
 
 ### Modularity Optimization Algorithms
@@ -32,11 +34,15 @@
 * Louvain (LV) (Blondel et al.)
 * Spinglass (SG) (Reichardt and Bornholdt)
 
+[Back to Top](#top)
+
 ---
 
 ### Spectral Algorithms
 * Leading Eigenvector (LEV) (Newman)
 * Commfind (CF) (Donetti and Muñoz)
+
+[Back to Top](#top)
 
 ---
 
@@ -44,16 +50,22 @@
 * Walktrap (WT) (Pons and Latapy)
 * MarkovCluster (MCL)
 
+[Back to Top](#top)
+
 ---
 
 ### Information-Based Algorithms
 * Infomod (IND) (Rosvall and Bergstorm)
 * Infomap (INP) (Rosvall and Bergstorm)
 
+[Back to Top](#top)
+
 ---
 
 ### Other Algorithms
 * Label Propagation (LP) (Raghavan et al.)
+
+[Back to Top](#top)
 
 ## Method
 
@@ -61,6 +73,8 @@
 
 * generated benchmark graph using the LFR benchmark;
     * nodes degrees and community sizes are both power-law distributed;
+
+[Back to Top](#top)
 
 ---
 
@@ -79,6 +93,8 @@ ones;
 * to compare the algorithms, we average the measured NMI values over the 25 networks of each sample;
 * to assess their influence, we calculate Pearson’s correlation between each parameter and the NMI values;
 
+[Back to Top](#top)
+
 ## Results
 
 * In all cases Infomap outperforms all the other algorithms under investigation. It succeeds in identifying the communities even for high mixing coefficient values.
@@ -88,3 +104,5 @@ ones;
 * The network size and the average degree are two other parameters which influence algorithms performance.
 * When the network size increases, some algorithms (Infomap, Infomod, Louvain) perform better, some others perform worse (Commfind, SpinGlass, LeadingEigenvector, Louvain, Radetal) and for the rest of the algorithms (Walktrap, FastGreedy, MarkovCluster), the performances does not change.
 * For all algorithms, the higher the degree, the better the performance.
+
+[Back to Top](#top)
