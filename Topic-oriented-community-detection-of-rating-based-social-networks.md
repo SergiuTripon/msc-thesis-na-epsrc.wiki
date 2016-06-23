@@ -1,5 +1,10 @@
-**Year**: 2015  
-**Authors**: Ali Reihanian, Behrouz Minaei-Bidgoli, Hosein Alizadeh
+> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Literature Survey](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey/) ▸ Community structure in social and biological networks
+
+---
+
+<div align="center"><b>Year</b>: 2015<br><b>Authors</b>: Ali Reihanian, Behrouz Minaei-Bidgoli, Hosein Alizadeh</div>
+
+---
 
 The goal of this paper is to demonstrate the effect of topic consideration in finding more meaningful communities in social networking sites in which the users express their feelings toward different objects (like movies) by means of rating.
 
