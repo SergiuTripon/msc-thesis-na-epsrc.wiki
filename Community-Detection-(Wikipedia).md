@@ -2,6 +2,22 @@
 
 ---
 
+## Contents
+
+* [Properties](#user-content-properties)
+* [Applications](#user-content-applications)
+* [Algorithms for finding communities](#user-content-algorithms-for-finding-communities)
+    * [Minimum-cut method](#user-content-minimum-cut-method)
+    * [Hierarchical clustering](#user-content-hierarchical-clustering)
+    * [Girvan–Newman algorithm](#user-content-hierarchical-clustering)
+    * [Modularity maximization](#user-content-modularity-maximization)
+    * [Statistical inference](#user-content-statistical-inference)
+    * [Clique based methods](#user-content-clique-based-methods)
+* **[Testing methods of finding communities algorithms](#user-content-testing-methods-of-finding-communities-algorithms)**
+    * **["Four Groups" test](#user-content-four-groups-test)**
+    * **[LFR benchmark](#user-content-lfr-benchmark)**
+    * **[Computer-generated benchmarks](#user-content-computer-generated-benchmarks)**
+
 A network is said to have **community structure** if the nodes of the network can be easily grouped into (potentially overlapping) sets of nodes such that each set of nodes is densely connected internally.
 
 In the particular case of *non-overlapping* community finding, this implies that the network divides naturally into groups of nodes with dense connections internally and sparser connections between groups. But *overlapping* communities are also allowed.
