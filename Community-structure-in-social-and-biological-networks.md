@@ -9,8 +9,6 @@
 
 ## Contents
 
----
-
 Authors propose a method for detecting community structure and apply it to the study of a number of different social and biological networks.
 
 The ability to detect community structure in a network could clearly have practical applications.
