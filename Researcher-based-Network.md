@@ -35,13 +35,15 @@ Researchers linked by either research grants or research topics.
 
 ---
 
-## [Plan B](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1)
+## Plan B
 
 ### EPSRC Tree
 
 * **Research area/topic**
     * Grants
     * Principal Investigator/Other Investigator/Researcher Co-Investigators
+
+**Example link**: [http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1)
 
 ---
 
