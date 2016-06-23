@@ -4,7 +4,7 @@
 
 ###Contents
 
-* **[Overview](#user-content-overview)**
+* **[Community Structure Overview](#user-content-overview)**
     * [Properties](#user-content-properties)
     * [Applications](#user-content-applications)
     * [Algorithms for finding communities](#user-content-algorithms-for-finding-communities)
