@@ -1,3 +1,7 @@
+> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Data](https://github.com/SergiuTripon/msc-thesis-na-epsrc/Data/) ▸ Research topic based network
+
+---
+
 ## [Research topic-based network (A)](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
 
 Research topics linked by research grants.
@@ -50,4 +54,5 @@ Research topics linked by researchers.
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_plan_b_flow_chart.png "Research Topic-based Network (B) - Flow Chart")
 
-> Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/topic_network_plan_b_flow_chart.png?token=AJsbIwc9EmavkR6LeMUeYAXkoBf26Hnpks5XdDnTwA%3D%3D) to see full image.
+[Enlarge image](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/topic_network_plan_b_flow_chart.png?token=AJsbIwc9EmavkR6LeMUeYAXkoBf26Hnpks5XdDnTwA%3D%3D)
+[Back to Top](#top)
