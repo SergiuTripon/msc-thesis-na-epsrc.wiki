@@ -1,13 +1,19 @@
-### [Researcher-based Network (A)](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1)
+> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Data](https://github.com/SergiuTripon/msc-thesis-na-epsrc/Data/) ▸ Research Topic-based Network
+
+---
+
+## [Plan A](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1)
 
 Researchers linked by either research grants or research topics.
 
-#### EPSRC Tree
+### EPSRC Tree
 
 * **Researcher Details**
     * Current EPSRC-Supported Research Topics
 
-#### Description
+---
+
+### Description
 
 * **Type**: Undirected
 * **Nodes**: Researchers
@@ -15,23 +21,29 @@ Researchers linked by either research grants or research topics.
 * **Edges**: Common Research Topics
 * **Edge Weight**: Number and Value (Maybe) of Common Research Topics
 
+---
+
 #### Workflow
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_a_flow_chart.png "Researcher-based Network (A) - Flow Chart")
 
-> Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_a_flow_chart.png?token=AJsbI-wu40a7Y9VIlur_YkRHite8BzTVks5XdDofwA%3D%3D) to see full image.
+[Enlarge image](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_a_flow_chart.png?token=AJsbI-wu40a7Y9VIlur_YkRHite8BzTVks5XdDofwA%3D%3D)
+
+[Back to Top](#top)
 
 ---
 
-### [Researcher-based network (B)](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1)
+## [Plan B](http://gow.epsrc.ac.uk/NGBOViewGrant.aspx?GrantRef=EP/L018772/1)
 
-#### EPSRC Tree
+### EPSRC Tree
 
 * **Research area/topic**
     * Grants
     * Principal Investigator/Other Investigator/Researcher Co-Investigators
 
-#### Description
+---
+
+### Description
 
 * **Type**: Undirected
 * **Nodes**: Researchers
@@ -39,8 +51,12 @@ Researchers linked by either research grants or research topics.
 * **Edges**: Common Research Grants
 * **Edge Weight**: Number and Value of Common Research Grants
 
-#### Workflow
+---
+
+### Workflow
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_b_flow_chart.png "Researcher-based Network (B) - Flow Chart")
 
-> Click [here](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_b_flow_chart.png?token=AJsbI07hKKwRULd-ib9kds37HY-aFW-nks5XdDpFwA%3D%3D) to see full image.
+[Enlarge image](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_b_flow_chart.png?token=AJsbI07hKKwRULd-ib9kds37HY-aFW-nks5XdDpFwA%3D%3D)
+
+[Back to Top](#top)
