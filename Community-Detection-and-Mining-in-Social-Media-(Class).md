@@ -4,9 +4,9 @@
 
 ## Contents
 
-* **1. [Community Structure](#user-content-community-structure)**
-* **2. [Community Detection](#user-content-community-detection)**
-* **3. [Community Detection Evaluation](#user-content-community-detection-evaluation)**
+* **1. [Community Structure](#user-content-1-community-structure)**
+* **2. [Community Detection](#user-content-2-community-detection)**
+* **3. [Community Detection Evaluation](#user-content-3-community-detection-evaluation)**
 
 ## 1. Community Structure
 
