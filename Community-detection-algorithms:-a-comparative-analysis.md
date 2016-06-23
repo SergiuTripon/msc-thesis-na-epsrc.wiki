@@ -42,6 +42,8 @@ In its most popular implementation, the procedure of link removal ends when the 
 The algorithm has a complexity *O(N<sup>3</sup>)* on a sparse graph. In the following we will refer to it
 as **GN**.
 
+---
+
 ### Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)
 
 This method is essentially a fast implementation of a previous technique proposed by Newman. Starting from a set of isolated nodes, the links of the original graph are iteratively added such to produce the largest possible increase of the modularity of Newman and Girvan at each step.
