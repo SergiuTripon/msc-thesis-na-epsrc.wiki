@@ -2,7 +2,7 @@
 
 ---
 
-## [Variant A](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
+## [Plan A](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
 
 Research topics linked by research grants.
 
@@ -31,7 +31,7 @@ Research topics linked by research grants.
 
 [Back to Top](#top)
 
-## [Variant B](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
+## [Plan B](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
 
 Research topics linked by researchers.
 
