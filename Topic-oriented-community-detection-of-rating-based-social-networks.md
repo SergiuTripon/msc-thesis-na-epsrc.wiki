@@ -12,7 +12,7 @@
     * 1.1 [Preprocessing and annotating topic labels](#user-content-11-preprocessing-and-annotating-topic-labels)
     * 1.2 [Clustering social objects](#user-content-12-clustering-social-objects)
     * 1.3 [Creating topical clusters](#user-content-13-creating-topical-clusters)
-    * 1.4 [Applying a community detection algorithm to the topical clusters](#user-14-content-applying-a-community-detection-algorithm-to-the-topical-clusters)
+    * 1.4 [Applying a community detection algorithm to the topical clusters](#user-content-14-applying-a-community-detection-algorithm-to-the-topical-clusters)
 * **2. [Experiment and analysis](#user-content-2-experiment-and-analysis)**
     * 2.1 [Real life data sets and performance metric](#user-content-21-real-life-data-sets-and-performance-metric)
     * 2.2 [Experiments](#user-content-22-experiments)
