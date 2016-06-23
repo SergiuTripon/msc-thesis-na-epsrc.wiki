@@ -35,7 +35,7 @@
     * 4.9 [Dynamic algorithm by Rosvall and Bergstrom (Infomap)](#user-content-49-dynamic-algorithm-by-rosvall-and-bergstrom-infomap)
     * 4.10 [Spectral algorithm by Donetti and Muñoz (DM)](#user-content-410-spectral-algorithm-by-donetti-and-muñoz-dm)
     * 4.11 [Potts model approach by Ronhovde and Nussinov (RN)](#user-content-411-potts-model-approach-by-ronhovde-and-nussinov-rn)
-    * 4.12 [Approximate Ranking on the GN benchmark](#user-content-12-approximate-ranking-on-the-gn-benchmark)
+    * 4.12 [Approximate Ranking on the GN benchmark](#user-content-412-approximate-ranking-on-the-gn-benchmark)
 * **5. [Tests on the LFR benchmark](#user-content-5-tests-on-the-lfr-benchmark)**
     * 5.1 [Undirected and unweighted graphs](#user-content-51-undirected-and-unweighted-graphs)
     * 5.2 [Directed and unweighted graphs](#user-content-52-directed-and-unweighted-graphs)
