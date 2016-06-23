@@ -4,19 +4,19 @@
 
 ## Contents
 
-* **1. [Properties](#user-content-properties)**
-* **2. [Applications](#user-content-applications)**
-* **3. [Algorithms for finding communities](#user-content-algorithms-for-finding-communities)**
-    * 3.1 [Minimum-cut method](#user-content-minimum-cut-method)
-    * 3.2 [Hierarchical clustering](#user-content-hierarchical-clustering)
-    * 3.3 [Girvan-Newman algorithm](#user-content-girvan-newman-algorithm)
-    * 3.4 [Modularity maximization](#user-content-modularity-maximization)
-    * 3.5 [Statistical inference](#user-content-statistical-inference)
-    * 3.6 [Clique based methods](#user-content-clique-based-methods)
-* **4. [Testing methods of finding communities algorithms](#user-content-testing-methods-of-finding-communities-algorithms)**
-    * 4.1 ["Four Groups" test](#user-content-four-groups-test)
-    * 4.2 [LFR benchmark](#user-content-lfr-benchmark)
-    * 4.3 [Computer-generated benchmarks](#user-content-computer-generated-benchmarks)
+* **1. [Properties](#user-content-1-properties)**
+* **2. [Applications](#user-content-2-applications)**
+* **3. [Algorithms for finding communities](#user-content-3-algorithms-for-finding-communities)**
+    * 3.1 [Minimum-cut method](#user-content-31-minimum-cut-method)
+    * 3.2 [Hierarchical clustering](#user-content-32-hierarchical-clustering)
+    * 3.3 [Girvan-Newman algorithm](#user-content-33-girvan-newman-algorithm)
+    * 3.4 [Modularity maximization](#user-content-34-modularity-maximization)
+    * 3.5 [Statistical inference](#user-content-35-statistical-inference)
+    * 3.6 [Clique based methods](#user-content-36-clique-based-methods)
+* **4. [Testing methods of finding communities algorithms](#user-content-4-testing-methods-of-finding-communities-algorithms)**
+    * 4.1 ["Four Groups" test](#user-content-41-four-groups-test)
+    * 4.2 [LFR benchmark](#user-content-42-lfr-benchmark)
+    * 4.3 [Computer-generated benchmarks](#user-content-43-computer-generated-benchmarks)
 
 A network is said to have **community structure** if the nodes of the network can be easily grouped into (potentially overlapping) sets of nodes such that each set of nodes is densely connected internally.
 
