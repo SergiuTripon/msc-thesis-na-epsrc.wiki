@@ -22,11 +22,11 @@ Regions linked by research grants.
 
 **Example link**: [http://gow.epsrc.ac.uk/NGBOChooseRegion.aspx](http://gow.epsrc.ac.uk/NGBOChooseRegion.aspx)
 
-### Organisation-based network
+## Organisation-based network
 
 Organisations linked by research grants.
 
-#### EPSRC Tree
+### EPSRC Tree
 
 * Organisations
     * Departments
