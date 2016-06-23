@@ -8,15 +8,15 @@
 
 ## Contents
 
-* **1. [Topic-oriented community detection in a social network](#user-content-topic-oriented-community-detection-in-a-social-network)**
-    * 1.1 [Preprocessing and annotating topic labels](#user-content-preprocessing-and-annotating-topic-labels)
-    * 1.2 [Clustering social objects](#user-content-clustering-social-objects)
-    * 1.3 [Creating topical clusters](#user-content-creating-topical-clusters)
-    * 1.4 [Applying a community detection algorithm to the topical clusters](#user-content-applying-a-community-detection-algorithm-to-the-topical-clusters)
-* **2. [Experiment and analysis](#user-content-experiment-and-analysis)**
-    * 2.1 [Real life data sets and performance metric](#user-content-real-life-data-sets-and-performance-metric)
-    * 2.2 [Experiments](#user-content-experiments)
-    * 2.3 [Comparison](#user-content-comparison)
+* **1. [Topic-oriented community detection in a social network](#user-content-1-topic-oriented-community-detection-in-a-social-network)**
+    * 1.1 [Preprocessing and annotating topic labels](#user-content-11-preprocessing-and-annotating-topic-labels)
+    * 1.2 [Clustering social objects](#user-content-12-clustering-social-objects)
+    * 1.3 [Creating topical clusters](#user-content-13-creating-topical-clusters)
+    * 1.4 [Applying a community detection algorithm to the topical clusters](#user-14-content-applying-a-community-detection-algorithm-to-the-topical-clusters)
+* **2. [Experiment and analysis](#user-content-2-experiment-and-analysis)**
+    * 2.1 [Real life data sets and performance metric](#user-content-21-real-life-data-sets-and-performance-metric)
+    * 2.2 [Experiments](#user-content-22-experiments)
+    * 2.3 [Comparison](#user-content-23-comparison)
 
 The goal of this paper is to demonstrate the effect of topic consideration in finding more meaningful communities in social networking sites in which the users express their feelings toward different objects (like movies) by means of rating.
 
