@@ -2,7 +2,13 @@
 
 ---
 
-## Community Structure
+## Contents
+
+* **1. [Community Structure](#user-content-community-structure)**
+* **2. [Community Detection](#user-content-community-detection)**
+* **3. [Community Detection Evaluation](#user-content-community-detection-evaluation)**
+
+## 1. Community Structure
 
    A community (group, cluster, cohesive subgroups, modules) is a set of nodes between which the interactions are (relatively) frequent;
    * **Community**: People in a group interact with each other more frequently than those outside the group;
@@ -10,7 +16,7 @@
    * measured by clustering coefficient, density of connection among one's friends;
    * **Applications**: Recommendation based networks, Network Compression, Visualization of a huge network;
 
-## Community Detection
+## 2. Community Detection
 
 Community Detection involves discovering groups in a network where individuals group memberships are not explicitly given.
 
@@ -27,7 +33,7 @@ Roughly, community detection methods can be divided into 4 categories (not exclu
     * divisive clustering;
     * agglomerative clustering;
 
-## Community Detection Evaluation
+## 3. Community Detection Evaluation
 
 * **For groups with clear definitions**
     * e.g. cliques, k-cliques, k-clubs, quasi-cliques;
