@@ -1,8 +1,8 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Data](https://github.com/SergiuTripon/msc-thesis-na-epsrc/Data/) ▸ Research Topic-based Network
+> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Data](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Data/) ▸ Research Topic-based Network
 
 ---
 
-## [Plan A](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
+## Plan A
 
 Research topics linked through research grants.
 
@@ -10,6 +10,8 @@ Research topics linked through research grants.
 
 * Research Topics
     * Grants
+
+**Example link**: [http://gow.epsrc.ac.uk/NGBOListTopics.aspx](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
 
 ---
 
@@ -31,7 +33,7 @@ Research topics linked through research grants.
 
 [Back to Top](#top)
 
-## [Plan B](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
+## Plan B
 
 Research topics linked through researchers.
 
@@ -39,6 +41,8 @@ Research topics linked through researchers.
 * Research Grants
     * Researchers
         * Research Topics
+
+**Example link**: [http://gow.epsrc.ac.uk/NGBOListTopics.aspx](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
 
 ---
 
