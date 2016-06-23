@@ -1,3 +1,7 @@
+> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Literature Survey](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey/) ▸ Community structure in social and biological networks
+
+---
+
 **Year**: 2002  
 **Authors**: M. Girvan, M. E. J. Newman
 
