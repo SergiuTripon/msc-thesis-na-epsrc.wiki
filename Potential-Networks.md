@@ -9,8 +9,6 @@ Industrial sectors linked by research grants.
 
 **Example link**: [http://gow.epsrc.ac.uk/NGBOListSectors.aspx](http://gow.epsrc.ac.uk/NGBOListSectors.aspx)
 
----
-
 ## Region-based network
 
 Regions linked by research grants.
@@ -24,8 +22,6 @@ Regions linked by research grants.
 
 **Example link**: [http://gow.epsrc.ac.uk/NGBOChooseRegion.aspx](http://gow.epsrc.ac.uk/NGBOChooseRegion.aspx)
 
----
-
 ### Organisation-based network
 
 Organisations linked by research grants.
@@ -37,8 +33,6 @@ Organisations linked by research grants.
         * Grants
 
 **Example link**: [http://gow.epsrc.ac.uk/NGBOListOrganisations.aspx](http://gow.epsrc.ac.uk/NGBOListOrganisations.aspx)
-
----
 
 ## Theme-based network
 
