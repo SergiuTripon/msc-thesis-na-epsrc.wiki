@@ -52,7 +52,7 @@ Nevertheless, there has been a silent acceptance of a simple network model, the 
 
 As long as *p<sub>in</sub>* \> *p<sub>out</sub>* the groups are communities, whereas when *p<sub>in</sub>* <= *p<sub>out</sub>* the network is essentially a random graph, without community structure.
 
-## GN (Girvan and Newman) benchmark
+## 1. GN (Girvan and Newman) benchmark
 
 * The most popular version of the planted *l-partition model* was proposed by Girvan and Newman;
 * the graph consists of 128 nodes, each with expected degree 16, which are divided into four groups of 32;
@@ -63,7 +63,9 @@ As long as *p<sub>in</sub>* \> *p<sub>out</sub>* the groups are communities, whe
 
 These features are unrealistic, as complex networks are known to be characterized by heterogeneous distributions of degree and community sizes.
 
-## LFR benchmark
+[Back to Top](#top)
+
+## 2. LFR benchmark
 
 In recent papers, we have introduced a new class of benchmark graphs (LFR benchmark), that generalize the GN benchmark by introducing power law distributions of degree and community size.
 
@@ -71,9 +73,11 @@ The new graphs are a real generalization, in that the GN benchmark is recovered 
 
 Moreover, the LFR benchmark graphs can be built very quickly: the complexity of the construction algorithms is linear in the number of links of the graph, so one can perform tests on very large systems, provided the method at study is fast enough to analyze them.
 
-## The Algorithms
+[Back to Top](#top)
 
-### Algorithm of Girvan and Newman (GN)
+## 3. The Algorithms
+
+### 3.1 Algorithm of Girvan and Newman (GN)
 
 It is the first algorithm of the modern age of community detection in graphs. It is a hierarchical divisive algorithm, in which links are iteratively removed based on the value of their betweenness, which expresses
 the number of shortest paths between pairs of nodes that pass through the link.
@@ -83,31 +87,39 @@ In its most popular implementation, the procedure of link removal ends when the 
 The algorithm has a complexity *O(N<sup>3</sup>)* on a sparse graph. In the following we will refer to it
 as **GN**.
 
+[Back to Top](#top)
+
 ---
 
-### Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)
+### 3.2 Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)
 
 This method is essentially a fast implementation of a previous technique proposed by Newman. Starting from a set of isolated nodes, the links of the original graph are iteratively added such to produce the largest possible increase of the modularity of Newman and Girvan at each step.
 
 The fast version of Clauset, Newman and Moore, which uses more efficient data structures, has a complexity of *O(N log<sup>2</sup> N)* on sparse graphs.
 
+[Back to Top](#top)
+
 ---
 
-### Exhaustive modularity optimization via simulated annealing (simulated annealing)
+### 3.3 Exhaustive modularity optimization via simulated annealing (simulated annealing)
 
 The goal is the same as in the previous algorithm, but the precision of the final estimate of the maximum is far higher, due to the exhaustive optimization, at the expense of the computational speed. The latter cannot be expressed in closed form, as in the cases above, as it depends on the parameters used for the optimization. We will stick to the procedure used by Guimerá and Amaral.
 
+[Back to Top](#top)
+
 ---
 
-### Fast modularity optimization by Blondel et al. (Blondel et al.)
+### 3.4 Fast modularity optimization by Blondel et al. (Blondel et al.)
 
 This is a multistep technique based on a local optimization of Newman-Girvan modularity in the neighborhood of each node. After a partition is identified in this way, communities are replaced by supernodes, yielding a smaller weighted network.
 
 The procedure is then iterated, until modularity (which is always computed with respect to the original graph) does not increase any further. This method offers a fair compromise between the accuracy of the estimate of the modularity maximum, which is better than that delivered by greedy techniques like the one by Clauset et al. above, and computational complexity, which is essentially linear in the number of links of the graph.
 
+[Back to Top](#top)
+
 ---
 
-### Algorithm by Radicchi et al. (Radicchi et al.)
+### 3.5 Algorithm by Radicchi et al. (Radicchi et al.)
 
 This algorithm is in the spirit of that by Girvan and Newman above. In fact, it is a divisive hierarchical method, where links are iteratively removed based on the value of their edge clustering coefficient, which is defined as the ratio between the number of loops based on the link and the largest possible number of loops that
 can be based on the link.
@@ -116,9 +128,11 @@ The edge clustering co-efficient is a local measure, so its computation is not s
 
 Radicchi et al. considered two types of communities: strong communities are groups of nodes such that the internal degree of each node exceeds its external degree; weak communities are groups of nodes such that the total internal degree of the nodes of the group exceeds their total external degree.
 
+[Back to Top](#top)
+
 ---
 
-### Cfinder
+### 3.6 Cfinder
 
 This is a local algorithm proposed by Palla et al. that looks for communities that may overlap, i.e. share nodes. It was the first paper in the physics literature on community detection to address this problem, which is important in many systems like, e. g., social networks.
 
@@ -126,9 +140,11 @@ Communities are defined as the largest possible subgraphs that can be explored b
 
 The complexity of this procedure can be high, as the computational time needed to find all *k*-cliques of a graph is an exponentially growing function of the graph size, but in practical applications the method is rather fast, enabling one to analyze systems with up to 10<sup>5</sup> nodes.
 
+[Back to Top](#top)
+
 ---
 
-### Markov Cluster Algorithm (MCL)
+### 3.7 Markov Cluster Algorithm (MCL)
 
 This is an algorithm developed by S. Van Dongen, which simulates a peculiar diffusion process on the graph. One starts from the right stochastic matrix (or diffusion matrix) of the graph, which is obtained from the adjacency matrix of the original graph by dividing the elements of each row by their sum.
 
@@ -140,9 +156,11 @@ The expansion and inflation steps are iterated until one obtains the adjacency m
 
 Its complexity can be lowered to *O(Nk<sup>2</sup>)* if, after each inflation steps, only the k largest elements of the resulting matrix are kept, whereas the others are set to zero. In the following we will refer to the method as **MCL**.
 
+[Back to Top](#top)
+
 ---
 
-### Structural algorithm by Rosvall and Bergstrom (Infomod)
+### 3.8 Structural algorithm by Rosvall and Bergstrom (Infomod)
 
 Here the problem of finding the best cluster structure of a graph is turned into the problem of optimally compressing the information on the structure of the graph, so that one can recover as closely
 as possible the original structure when the compressed information is decoded.
@@ -151,9 +169,11 @@ This is achieved by computing the minimum of a function which expresses the best
 
 The optimization of the function is carried out via simulated annealing, which makes the algorithm quite slow, although one could always go for a faster and less accurate optimization. In the following we will refer to the method as **Infomod**.
 
+[Back to Top](#top)
+
 ---
 
-### Dynamic algorithm by Rosvall and Bergstrom (Infomap)
+### 3.9 Dynamic algorithm by Rosvall and Bergstrom (Infomap)
 
 This technique is based on the same principle as the previous one. The difference is that before one was
 compressing the information on the structure of the graph, here one wishes to compress the information
@@ -161,9 +181,11 @@ of a dynamic process taking place on the graph, namely a random walk.
 
 The optimal compression is achieved again by optimizing a quality function, which is the Minimum Description Length of the random walk. Such optimization can be carried out rather quickly with a combination of greedy search and simulated annealing. In the following we will refer to the method as **Infomap**.
 
+[Back to Top](#top)
+
 ---
 
-### Spectral algorithm by Donetti and Muñoz (DM)
+### 3.10 Spectral algorithm by Donetti and Muñoz (DM)
 
 This is a method based on spectral properties of the graph. The idea is that eigenvector components
 corresponding to nodes in the same community should have similar values, if communities are well
@@ -173,9 +195,11 @@ They considered a limited number of eigenvectors, say g, and represented each no
 
 Of the resulting partitions, one picks the one that maximizes the modularity by Newman and Girvan. The method is rather quick when only a few eigenvectors are computed, which is usually the case, as this can be done via the Lanczos method. In the following we will refer to the method as **DM**.
 
+[Back to Top](#top)
+
 ---
 
-### Expectation-maximization algorithm by Newman and Leicht (EM)
+### 3.11 Expectation-maximization algorithm by Newman and Leicht (EM)
 
 Here Bayesian inference is used to deduce the best fit of a given model to the data
 represented by the actual graph structure. The goodness of the fit is expressed by a likelihood
@@ -187,9 +211,11 @@ A nice feature of the method is that it finds the most relevant group structure 
 
 A drawback of the method is the fact that one needs to feed the number of groups, which is usually not known a *priori*. In the following we will refer to the method as **EM**.
 
+[Back to Top](#top)
+
 ---
 
-### Potts model approach by Ronhovde and Nussinov (RN)
+### 3.12 Potts model approach by Ronhovde and Nussinov (RN)
 
 This method is based on the minimization of the Hamiltonian of a Potts-like spin model, where the spin state represents the membership of the node in a given community. A resolution parameter enables one to span several community scales, from very small to very large communities.
 
@@ -197,73 +223,99 @@ The relevant scales are identified by checking for the stability of the partitio
 
 Peaks in the similarity spectrum correspond to stable/relevant partitions. The method is rather fast, its complexity is slightly superlinear in the number of links of the graph. In the following we will refer to the method as **RN**.
 
-## Tests on the GN benchmark
+[Back to Top](#top)
+
+## 4. Tests on the GN benchmark
 
 As we have explained, for the GN benchmark communities are well defined (in principle) up until a value 3/4 = 0.75 for the mixing parameter. We will indicate the mixing parameter with the symbol *μ<sub>t</sub>* to mean that we refer to topology.
 
 Most methods perform rather well, although all of them start to fail much earlier than the expected threshold of 3/4.
 
-### Algorithm of Girvan and Newman (GN)
+### 4.1 Algorithm of Girvan and Newman (GN)
 
 The GN algorithm performs about as well as the MCL.
 
----
-
-### Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)
-
-The MCL is better than the method by Radicchi et al., but is outperformed by modularity-based methods (simulated annealing, Clauset et al., Blondel et al.), which generally do quite well on the GN benchmark, something that was already known from the literature.
+[Back to Top](#top)
 
 ---
 
-### Exhaustive modularity optimization via simulated annealing (simulated annealing)
+### 4.2 Fast greedy modularity optimization by Clauset, Newman and Moore (Clauset et al.)
 
 The MCL is better than the method by Radicchi et al., but is outperformed by modularity-based methods (simulated annealing, Clauset et al., Blondel et al.), which generally do quite well on the GN benchmark, something that was already known from the literature.
 
-Fast modularity optimization by Blondel et al. (Blondel et al.)
-
-The MCL is better than the method by Radicchi et al., but is outperformed by modularity-based methods (simulated annealing, Clauset et al., Blondel et al.), which generally do quite well on the GN benchmark, something that was already known from the literature.
+[Back to Top](#top)
 
 ---
 
-### Algorithm by Radicchi et al. (Radicchi et al.)
+### 4.3 Exhaustive modularity optimization via simulated annealing (simulated annealing)
+
+The MCL is better than the method by Radicchi et al., but is outperformed by modularity-based methods (simulated annealing, Clauset et al., Blondel et al.), which generally do quite well on the GN benchmark, something that was already known from the literature.
+
+[Back to Top](#top)
+
+---
+
+### 4.4 Fast modularity optimization by Blondel et al. (Blondel et al.)
+
+The MCL is better than the method by Radicchi et al., but is outperformed by modularity-based methods (simulated annealing, Clauset et al., Blondel et al.), which generally do quite well on the GN benchmark, something that was already known from the literature.
+
+[Back to Top](#top)
+
+---
+
+### 4.5 Algorithm by Radicchi et al. (Radicchi et al.)
 
 The method by Radicchi et al. does not have a remarkable performance either, as it also starts to fail for low values of *μ<sub>t</sub>*, although it does better than the Cfinder.
 
+[Back to Top](#top)
+
 ---
 
-### Cfinder
+### 4.6 Cfinder
 
 The Cfinder fails to detect the communities even when *μ<sub>t</sub>* ∼ 0, when they are very well identified. This is due to the fact that, even when *μ<sub>t</sub>* is small, the probe clique that explores the system manages to pass from one group to the other and yields much larger groups, often spanning the whole graph.
 
+[Back to Top](#top)
+
 ---
 
-### Markov Cluster Algorithm (MCL)
+### 4.7 Markov Cluster Algorithm (MCL)
 
 The MCL is better than the method by Radicchi et al., but is outperformed by modularity-based methods (simulated annealing, Clauset et al., Blondel et al.), which generally do quite well on the GN benchmark, something that was already known from the literature.
 
+[Back to Top](#top)
+
 ---
 
-### Structural algorithm by Rosvall and Bergstrom (Infomod)
+### 4.8 Structural algorithm by Rosvall and Bergstrom (Infomod)
 
 Both methods by Rosvall and Bergstrom have a good performance. In fact, up until *μ<sub>t</sub>*, they always guess the planted partition in four clusters.
 
+[Back to Top](#top)
+
 ---
 
-### Dynamic algorithm by Rosvall and Bergstrom (Infomap)
+### 4.9 Dynamic algorithm by Rosvall and Bergstrom (Infomap)
 
 Both methods by Rosvall and Bergstrom have a good performance. In fact, up until *μ<sub>t</sub>*, they always guess the planted partition in four clusters.
 
----
-
-### Spectral algorithm by Donetti and Muñoz (DM)
-
-The DM and RN methods have a comparable performance as the exhaustive optimization of modularity via simulated annealing.
+[Back to Top](#top)
 
 ---
 
-### Potts model approach by Ronhovde and Nussinov (RN)
+### 4.10 Spectral algorithm by Donetti and Muñoz (DM)
 
 The DM and RN methods have a comparable performance as the exhaustive optimization of modularity via simulated annealing.
+
+[Back to Top](#top)
+
+---
+
+### 4.11 Potts model approach by Ronhovde and Nussinov (RN)
+
+The DM and RN methods have a comparable performance as the exhaustive optimization of modularity via simulated annealing.
+
+[Back to Top](#top)
 
 ---
 
@@ -281,11 +333,13 @@ The DM and RN methods have a comparable performance as the exhaustive optimizati
 * Algorithm by Radicchi et al. (Radicchi et al.)
 * Cfinder
 
-## Tests on the LFR benchmark
+[Back to Top](#top)
+
+## 5. Tests on the LFR benchmark
 
 The following input parameters are the same for all benchmark graphs used: the average degree is 20, the maximum degree 50, the exponent of the degree distribution is −2 and that of the community size distribution is −1.
 
-### Undirected and unweighted graphs
+### 5.1 Undirected and unweighted graphs
 
 Modularity-based methods have a rather poor performance, which worsens for larger systems and smaller communities, due to the well known resolution limit of the measure. The only exception is represented by the algorithm by Blondel et al., whose performance is very good, probably because the estimated modularity maximum is not a very good approximation of the real one, which is more likely found by simulated annealing.
 
@@ -305,9 +359,11 @@ For this reason we carried out another set of tests of these two algorithms on t
 
 Remarkably, the performance of the method by Blondel et al. is worse than on the smaller graphs, whereas that of Infomap is stable and does not seem to be affected.
 
+[Back to Top](#top)
+
 ---
 
-### Directed and unweighted graphs
+### 5.2 Directed and unweighted graphs
 
 Directedness is an essential features of many real networks. Ignoring direction, as one often does or is forced to do, may reduce considerably the information that one can extract from the network structure.
 
@@ -332,9 +388,11 @@ Again, we considered two different network sizes and ranges for the community si
 
 As expected, modularity optimization shows the same limits that emerged in the previous section. On the other hand, the performance of Infomap is still very good.
 
+[Back to Top](#top)
+
 ---
 
-### Undirected and weighted graphs
+### 5.3 Undirected and weighted graphs
 
 In this section we focus on undirected graphs with weighted links. Weights are also precious sources of information. Just as in the case of link directedness above, neglecting weights may imply a significant limitation of the information on a graph’s properties, concealing features of real systems which may be very important and not deducible from the mere topology.
 
@@ -358,9 +416,11 @@ The Infomap by Rosvall and Bergstrom has, once more, a remarkable performance, a
 
 The MCL has a fair performance only in one case, for *μ<sub>t</sub>* = 0.5 and small communities, whereas in the other extreme of big topological mixture and big communities it fails for any value of *μ<sub>w</sub>*. Modularity optimization seems to be more sensitive to the community size than to the other parameters.
 
+[Back to Top](#top)
+
 ---
 
-### Undirected and unweighted graphs with overlapping communities
+### 5.4 Undirected and unweighted graphs with overlapping communities
 
 The fact that communities in real systems often overlap has attracted a lot of attention in the last years, leading to the creation of new algorithms able to deal with this special circumstance, starting from the first work by Palla et al.
 
@@ -372,7 +432,9 @@ The topological mixing parameter *μ<sub>t</sub>* is fixed and one varies the fr
 
 In general, we notice that triangles (k = 3) yield the worst performance, whereas 4- and 5-cliques give better results. The algorithm performs better when communities are (on average) smaller and networks larger in size.
 
-## Summary
+[Back to Top](#top)
+
+## 6. Summary
 
 We have carried out a comparative analysis of the performances of algorithms for community detection on various graphs: the GN and LFR benchmarks and random graphs.
 
