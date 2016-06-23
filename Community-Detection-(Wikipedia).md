@@ -9,7 +9,7 @@
 * **[Algorithms for finding communities](#user-content-algorithms-for-finding-communities)**
     * [Minimum-cut method](#user-content-minimum-cut-method)
     * [Hierarchical clustering](#user-content-hierarchical-clustering)
-    * [Girvan–Newman algorithm](#user-content-girvan-newman-algorithm)
+    * [Girvan-Newman algorithm](#user-content-girvan-newman-algorithm)
     * [Modularity maximization](#user-content-modularity-maximization)
     * [Statistical inference](#user-content-statistical-inference)
     * [Clique based methods](#user-content-clique-based-methods)
