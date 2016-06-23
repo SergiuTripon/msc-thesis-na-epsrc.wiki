@@ -6,22 +6,32 @@
 ### Link-Centrality-Based Algorithms
 * Radetal (Radicchi et al.)
 
+---
+
 ### Modularity Optimization Algorithms
 * FastGreedy (FG) (Newman et al.)
 * Louvain (LV) (Blondel et al.)
 * Spinglass (SG) (Reichardt and Bornholdt)
 
+---
+
 ### Spectral Algorithms
 * Leading Eigenvector (LEV) (Newman)
 * Commfind (CF) (Donetti and Muñoz)
+
+---
 
 ### Random-Walk-Based Algorithms
 * Walktrap (WT) (Pons and Latapy)
 * MarkovCluster (MCL)
 
+---
+
 ### Information-Based Algorithms
 * Infomod (IND) (Rosvall and Bergstorm)
 * Infomap (INP) (Rosvall and Bergstorm)
+
+---
 
 ### Other Algorithms
 * Label Propagation (LP) (Raghavan et al.)
@@ -32,6 +42,8 @@
 
 * generated benchmark graph using the LFR benchmark;
     * nodes degrees and community sizes are both power-law distributed;
+
+---
 
 ### Performance Assessment
 
