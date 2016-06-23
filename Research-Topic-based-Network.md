@@ -24,6 +24,8 @@ Research topics linked through research grants.
 
 **Example link**: [http://gow.epsrc.ac.uk/NGBOListTopics.aspx](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
 
+[Back to Top](#top)
+
 ---
 
 ### 1.2 Description
@@ -33,6 +35,8 @@ Research topics linked through research grants.
 * **Node Size**: Number and Value of Research Grants related to the Research Topics
 * **Edges**: Common Research Grants
 * **Edge Weight**: Number and Value of Common Research Grants
+
+[Back to Top](#top)
 
 ---
 
@@ -56,6 +60,8 @@ Research topics linked through researchers.
 
 **Example link**: [http://gow.epsrc.ac.uk/NGBOListTopics.aspx](http://gow.epsrc.ac.uk/NGBOListTopics.aspx)
 
+[Back to Top](#top)
+
 ---
 
 ### 2.2 Description
@@ -65,6 +71,8 @@ Research topics linked through researchers.
 * **Node Size**: Number of Researchers related to the Research Topics
 * **Edges**: Common Researchers
 * **Edge Weight**: Number of Common Researchers
+
+[Back to Top](#top)
 
 ---
 
