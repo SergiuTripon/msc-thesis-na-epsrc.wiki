@@ -4,19 +4,19 @@
 
 ## Contents
 
-* [Properties](#user-content-properties)
-* [Applications](#user-content-applications)
-* [Algorithms for finding communities](#user-content-algorithms-for-finding-communities)
+* **[Properties](#user-content-properties)**
+* **[Applications](#user-content-applications)**
+* **[Algorithms for finding communities](#user-content-algorithms-for-finding-communities)**
     * [Minimum-cut method](#user-content-minimum-cut-method)
     * [Hierarchical clustering](#user-content-hierarchical-clustering)
-    * [Girvan–Newman algorithm](#user-content-hierarchical-clustering)
+    * [Girvan–Newman algorithm](#user-content-girvan-newman-algorithm)
     * [Modularity maximization](#user-content-modularity-maximization)
     * [Statistical inference](#user-content-statistical-inference)
     * [Clique based methods](#user-content-clique-based-methods)
 * **[Testing methods of finding communities algorithms](#user-content-testing-methods-of-finding-communities-algorithms)**
-    * **["Four Groups" test](#user-content-four-groups-test)**
-    * **[LFR benchmark](#user-content-lfr-benchmark)**
-    * **[Computer-generated benchmarks](#user-content-computer-generated-benchmarks)**
+    * ["Four Groups" test](#user-content-four-groups-test)
+    * [LFR benchmark](#user-content-lfr-benchmark)
+    * [Computer-generated benchmarks](#user-content-computer-generated-benchmarks)
 
 A network is said to have **community structure** if the nodes of the network can be easily grouped into (potentially overlapping) sets of nodes such that each set of nodes is densely connected internally.
 
@@ -64,7 +64,7 @@ Finding communities within an arbitrary network can be a computationally difficu
 
 ---
 
-####[Girvan-Newman algorithm](https://en.wikipedia.org/wiki/Community_structure#Girvan.E2.80.93Newman_algorithm)
+####[Girvan–Newman algorithm](https://en.wikipedia.org/wiki/Community_structure#Girvan.E2.80.93Newman_algorithm)
 
 * identifies edges in a network that lie between communities and then removes them, leaving behind just the communities themselves;
 * identification is performed by employing the graph-theoretic measure betweenness centrality, which assigns a number to each edge which is large if the edge lies "between" many pairs of nodes;
