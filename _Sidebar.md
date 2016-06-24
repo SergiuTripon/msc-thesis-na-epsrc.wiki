@@ -1,10 +1,10 @@
 ## MSc Thesis Wiki
 
-* **[[Scope]]**
-* **[[Research]]**
-* **[[Value]]**
-* **[[Background]]**
-* **[[Literature Survey]]**
+### [[Scope]]
+### [[Research]]
+### [[Value]]
+### [[Background]]
+### [[Literature Survey]]
 
 ### [[Data]]
 
@@ -27,7 +27,6 @@
 * [[NetworkX]]
 * [[Stanford SNAP]]
 * [[Gephi]]
-* [[Graphistry]]
-
+* [[Graphistry]]  
 * **[[Plan]]**
 * **[[Meetings Journal]]**
