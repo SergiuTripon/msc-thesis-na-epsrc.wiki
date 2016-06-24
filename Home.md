@@ -1,3 +1,8 @@
+This wiki accompanies the MSc Thesis code repository and documents the progress of the project from start to end.
+
+
+# Links
+
 * **[Scope](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Scope)**
 * **[Research](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Research)**
 * **[Value](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Value)**
