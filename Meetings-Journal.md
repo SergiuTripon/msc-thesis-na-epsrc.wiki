@@ -4,12 +4,18 @@
 
 ## Contents
 
-* **[7th June 2016](#user-content-7th-june-2016-3pm-340pm)** 
-* **[16th June 2016](#user-content-16th-june-2016-2pm-240pm)**
+* **1. [7th June 2016 (3pm-3:40pm)](#user-content-1-7th-june-2016-3pm-340pm)**
+    * 1.1 [To Do](#user-content-11-to-do)
+* **2. [16th June 2016 (2pm-2:40pm)](#user-content-2-16th-june-2016-2pm-240pm)**
+    * 2.1 [Done](#user-content-21-done)
+    * 2.2 [To Do](#user-content-22-to-do)
+* **3. [25th June 2016 (1pm-1:30pm)](#user-content-3-25th-june-2016-1pm-130pm)**
+    * 3.1 [Done](#user-content-31-done)
+    * 3.2 [To Do](#user-content-32-to-do)
 
-## 7th June 2016 (3pm-3:40pm)
+## 1. 7th June 2016 (3pm-3:40pm)
 
-### To Do
+### 1.1 To Do
 
 * - [x] check the data provided by EPSRC and what can be done with it<del>
 * - [x] find research papers about community detection<del>
@@ -20,9 +26,9 @@
 
 ---
 
-## 16th June 2016 (2pm-2:40pm)
+## 2. 16th June 2016 (2pm-2:40pm)
 
-### Done
+### 2.1 Done
 
 * - [x] checked the data provided by EPSRC
 * - [x] read and documented research papers on community detection
@@ -32,7 +38,7 @@
 * - [x] created a research area-based network
 * - [x] documented and experimented with different network analysis and visualisation tools
 
-### To Do
+### 2.2 To Do
 
 * - [ ] see how other website categorise information (e.g. Wikipedia)
 * - [ ] decide which networks to create and how to create them
@@ -40,3 +46,9 @@
 * - [ ] see what the Research Data Management Plan involves
 * - [ ] extract past grant portfolio (1990-2000 and 2000-2010)
 * - [ ] create plan (maybe flowchart) of future actions to be taken
+
+## 3. 25th June 2016 (1pm-1:30pm)
+
+### 3.1 Done
+
+### 3.2 To Do
