@@ -1,5 +1,4 @@
-This wiki accompanies the MSc Thesis code repository and documents the progress of the project from start to end.
-
+The MSc Thesis Project is part of the COMPGW99 - MSc Thesis compulsory module (MSc Web Science and Big Data Analytics) which I undertook at UCL. This wiki accompanies the code repository of the project and is used to document the project throughout.
 
 # Links
 
