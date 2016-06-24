@@ -8,22 +8,22 @@
 * **2. [Functions related to communities](#user-content-2-functions-related-to-communities)**
     * **2.1 [community_fastgreedy](#user-content-21-community_fastgreedy)**
         * 2.1.1 [Description](#user-content-211-description)
-        * 2.1.2 [References](#user-content-212-references)
+        * 2.1.2 [References](#user-content-212-reference)
     * **2.2 [community_infomap](#user-content-22-community_infomap)**
         * 2.2.1 [Description](#user-content-221-description)
         * 2.2.2 [References](#user-content-222-references)
     * **2.3 [community_leading_eigenvector_naive](#user-content-23-community_leading_eigenvector_naive)**
         * 2.3.1 [Description](#user-content-231-description)
-        * 2.3.2 [References](#user-content-232-references)
+        * 2.3.2 [References](#user-content-232-reference)
     * **2.4 [community_leading_eigenvector](#user-content-24-community_leading_eigenvector)**
         * 2.4.1 [Description](#user-content-241-description)
-        * 2.4.2 [References](#user-content-242-references)
+        * 2.4.2 [References](#user-content-242-reference)
     * **2.5 [community_label_propagation](#user-content-25-community_label_propagation)**
         * 2.5.1 [Description](#user-content-251-description)
-        * 2.5.2 [References](#user-content-252-references)
+        * 2.5.2 [References](#user-content-252-reference)
     * **2.6 [community_multilevel](#user-content-26-community_multilevel)**
         * 2.6.1 [Description](#user-content-261-description)
-        * 2.6.2 [References](#user-content-262-references)
+        * 2.6.2 [References](#user-content-262-reference)
     * **2.7 [community_optimal_modularity](#user-content-27-community_optimal_modularity)**
         * 2.7.1 [Description](#user-content-271-description)
     * **2.8 [community_edge_betweenness](#user-content-28-community_edge_betweenness)**
@@ -33,7 +33,7 @@
         * 2.9.2 [References](#user-content-292-references)
     * **2.10 [community_walktrap](#user-content-210-community_walktrap)**
         * 2.10.1 [Description](#user-content-2101-description)
-        * 2.10.2 [References](#user-content-2102-references)
+        * 2.10.2 [Reference](#user-content-2102-reference)
 
 ## 1. Use
 
