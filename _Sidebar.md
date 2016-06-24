@@ -5,13 +5,11 @@
 **[[Value]]**  
 **[[Background]]**  
 **[[Literature Survey]]**  
-
-### [[Data]]
-
-* [[Research Topic-based Network]]
-* [[Researcher-based Network]]
-* [[Researcher-based Network]]
-* [[Potential-Networks]]
+**[[Data]]**  
+&nbsp;&nbsp;&nbsp;&nbsp;[[Research Topic-based Network]]  
+&nbsp;&nbsp;&nbsp;&nbsp;[[Researcher-based Network]]  
+&nbsp;&nbsp;&nbsp;&nbsp;[[Researcher-based Network]]  
+&nbsp;&nbsp;&nbsp;&nbsp;[[Potential-Networks]]  
 
 ### [[Algorithms]]
 * [[Infomap (INP by Rosvall and Bergstrom)]]
