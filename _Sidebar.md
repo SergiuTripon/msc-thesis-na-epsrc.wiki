@@ -29,5 +29,5 @@
 * [[Gephi]]
 * [[Graphistry]]
 
-### [[Plan]]
-### [[Meetings Journal]]
+* **[[Plan]]**
+* **[[Meetings Journal]]**
