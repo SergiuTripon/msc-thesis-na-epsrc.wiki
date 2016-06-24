@@ -11,7 +11,7 @@
 <a href="https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Plan"><b>Plan</b></a> | 
 <a href="https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Meetings Journal"><b>Meetings Journal</b></a>
 
-<hr>
+<br><br>
 
 <b>© Copyright 2016 Sergiu Tripon. All Rights Reserved.</b>
 
