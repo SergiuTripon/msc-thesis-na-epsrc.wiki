@@ -1,13 +1,15 @@
-### Contents
+> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Meetings Journal](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Meetings Journal/)
+
+---
+
+## Contents
 
 * **[7th June 2016](#user-content-7th-june-2016-3pm-340pm)** 
 * **[16th June 2016](#user-content-16th-june-2016-2pm-240pm)**
 
----
+## 7th June 2016 (3pm-3:40pm)
 
-### 7th June 2016 (3pm-3:40pm)
-
-#### To Do
+### To Do
 
 * - [x] check the data provided by EPSRC and what can be done with it<del>
 * - [x] find research papers about community detection<del>
@@ -18,9 +20,9 @@
 
 ---
 
-### 16th June 2016 (2pm-2:40pm)
+## 16th June 2016 (2pm-2:40pm)
 
-#### Done
+### Done
 
 * - [x] checked the data provided by EPSRC
 * - [x] read and documented research papers on community detection
@@ -30,7 +32,7 @@
 * - [x] created a research area-based network
 * - [x] documented and experimented with different network analysis and visualisation tools
 
-#### To Do
+### To Do
 
 * - [ ] see how other website categorise information (e.g. Wikipedia)
 * - [ ] decide which networks to create and how to create them
