@@ -1,6 +1,5 @@
-##### MSc Thesis Wiki
+## MSc Thesis Wiki
 
----
 > **[[Scope]]**  
 **[[Research]]**  
 **[[Value]]**  
