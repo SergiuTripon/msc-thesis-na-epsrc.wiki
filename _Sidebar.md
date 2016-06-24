@@ -1,10 +1,10 @@
 ## MSc Thesis Wiki
 
-### [[Scope]]
-### [[Research]]
-### [[Value]]
-### [[Background]]
-### [[Literature Survey]]
+**[[Scope]]**  
+**[[Research]]**  
+**[[Value]]**  
+**[[Background]]**  
+**[[Literature Survey]]**  
 
 ### [[Data]]
 
