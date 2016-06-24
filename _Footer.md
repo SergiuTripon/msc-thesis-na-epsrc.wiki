@@ -1,3 +1,17 @@
-**© Copyright 2016 Sergiu Tripon. All Rights Reserved.**
+<div align="center">
+<a href="https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Home"><b>Home</b></a> | 
+<a href="https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Scope"><b>Scope</b></a> | 
+<a href="https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Research"><b>Research</b></a> | 
+<a href="https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Value"><b>Value</b></a> | 
+<a href="https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Background"><b>Background</b></a> | 
+<a href="https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature Survey"><b>Literature Survey</b></a> | 
+<a href="https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Data"><b>Data</b></a> | 
+<a href="https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms"><b>Algorithms</b></a> | 
+<a href="https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Plan"><b>Plan</b></a> | 
+<a href="https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Meetings Journal"><b>Meetings Journal</b></a>
 
-**[Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Home)** | **[Scope](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Scope)** | **[Research](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Research)** | **[Value](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Value)** | **[Background](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Background)** | **[Literature Survey](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey)** | **[Data](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Data)** | **[Algorithms](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms)** | **[Tools](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools)** | **[Plan](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Plan)** | **[Meetings Journal](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Meetings-Journal)**
+<hr>
+
+<b>© Copyright 2016 Sergiu Tripon. All Rights Reserved.</b>
+
+</div>
