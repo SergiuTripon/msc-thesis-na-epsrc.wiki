@@ -28,10 +28,10 @@
         * 9.2.1 [Microsoft Excel](#user-content-921-microsoft-excel)
     * 9.3 [Network Analysis and Visualisation](#user-content-93-network-analysis-and-visualisation)
         * 9.3.1 [iGraph](#user-content-931-igraph)
-        * 9.3.2 [NetworkX](user-content-932-networkx)
-        * 9.3.3 [Stanford SNAP](user-content-933-stanford-snap)
-        * 9.3.4 [Gephi](user-content-934-gephi)
-        * 9.3.5 [Graphistry](user-content-935-graphistry)
+        * 9.3.2 [NetworkX](#user-content-932-networkx)
+        * 9.3.3 [Stanford SNAP](#user-content-933-stanford-snap)
+        * 9.3.4 [Gephi](#user-content-934-gephi)
+        * 9.3.5 [Graphistry](#user-content-935-graphistry)
 
 ## 1. Overall Workflow
 
@@ -113,7 +113,7 @@ More information on Infomap can be accessed by clicking [here](https://github.co
 
 ---
 
-#### 8.2 Walktrap (WT by Pons and Latapy)
+### 8.2 Walktrap (WT by Pons and Latapy)
 
 More information on Walktrap can be found by clicking [here](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Walktrap-(WT-by-Pons-and-Latapy)).
 
