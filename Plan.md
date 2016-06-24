@@ -11,12 +11,27 @@
 * **5. [Background](#user-content-5-background)**
 * **6. [Literature Survey](#user-content-6-literature-survey)**
 * **7. [Data](#user-content-7-data)**
-    * 7.1 []()
-        * 7.1.1 []()
-        * 7.1.2 []()
-    * 7.2 []()
+    * 7.1 [Research Topic-based Network](#user-content-71-research-topic-based-network)
+        * 7.1.1 [Plan A](#user-content-711-plan-a)
+        * 7.1.2 [Plan B](#user-content-712-plan-b)
+    * 7.2 [Researcher-based Network](#user-content-72-researcher-based-network)
+        * 7.2.1 [Plan A](#user-content-721-plan-a)
+        * 7.2.2 [Plan B](#user-content-722-plan-b)
 * **8. [Algorithms](#user-content-8-algorithms)**
+    * 8.1 [Infomap (INP by Rosvall and Bergstrom)](#user-content-81-infomap-inp-by-rosvall-and-bergstrom)
+    * 8.2 [Walktrap (WT by Pons and Latapy)](#user-content-82-walktrap-wt-by-pons-and-latapy)
+    * 8.3 [Spinglass (SG by Reichardt and Bornholdt)](#user-content-83-spinglass-sg-by-reichardt-and-bornholdt)
 * **9. [Tools](#user-content-9-tools)**
+    * 9.1 [IDEs](#user-content-91-ides)
+        * 9.1.1 [JetBrains PyCharm](#user-content-911-jetbrains-pycharm)
+    * 9.2 [Spreadsheet](#user-content-92-spreadsheet)
+        * 9.2.1 [Microsoft Excel](#user-content-921-microsoft-excel)
+    * 9.3 [Network Analysis and Visualisation](#user-content-93-network-analysis-and-visualisation)
+        * 9.3.1 [iGraph](#user-content-931-igraph)
+        * 9.3.2 [NetworkX](user-content-932-networkx)
+        * 9.3.3 [Stanford SNAP](user-content-933-stanford-snap)
+        * 9.3.4 [Gephi](user-content-934-gephi)
+        * 9.3.5 [Graphistry](user-content-935-graphistry)
 
 ## 1. Overall Workflow
 
