@@ -6,23 +6,23 @@
 
 * **1. [Use](#user-content-1-use)**
 * **2. [Functions related to communities](#user-content-2-functions-related-to-communities)**
-    * **2.1 []()**
-        * **2.1.1 [Description](#user-content-211-description)**
-        * **2.1.2 [Reference](#user-content-212-reference)**
-    * **2.2 []()**
-        * **2.2.1 [Description](#user-content-221-description)**
-        * **2.2.2 [Reference](#user-content-222-reference)**
-    * **2.3 []()**
-        * **2.3.1 [Description](#user-content-231-description)**
-        * **2.3.2 [Reference](#user-content-232-reference)**
-    * **2.4 []()**
-        * **2.4.1 [Description](#user-content-241-description)**
-        * **2.4.2 [Reference](#user-content-242-reference)**
-    * **2.5 []()**
-        * **2.5.1 [Description](#user-content-251-description)**
-        * **2.5.2 [Reference](#user-content-252-reference)**
-    * **2.6 []()**
-        * **2.6.1 [Description](#user-content-261-description)**
+    * **2.1 [kernighan_lin_bisection](#user-content-21-kernighan_lin_bisection)**
+        * 2.1.1 [Description](#user-content-211-description)
+        * 2.1.2 [Reference](#user-content-212-reference)
+    * **2.2 [k_clique_communities](#user-content-22-k_clique_communities)**
+        * 2.2.1 [Description](#user-content-221-description)
+        * 2.2.2 [Reference](#user-content-222-reference)
+    * **2.3 [asyn_lpa_communities](#user-content-23-asyn_lpa_communities)**
+        * 2.3.1 [Description](#user-content-231-description)
+        * 2.3.2 [Reference](#user-content-232-reference)
+    * **2.4 [coverage](#user-content-24-coverage)**
+        * 2.4.1 [Description](#user-content-241-description)
+        * 2.4.2 [Reference](#user-content-242-reference)
+    * **2.5 [performance](#user-content-25-performance)**
+        * 2.5.1 [Description](#user-content-251-description)
+        * 2.5.2 [Reference](#user-content-252-reference)
+    * **2.6 [girvan_newman](#user-content-26-girvan_newman)**
+        * 2.6.1 [Description](#user-content-261-description)
 
 ## 1. Use
 
