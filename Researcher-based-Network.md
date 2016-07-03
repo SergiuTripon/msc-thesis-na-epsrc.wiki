@@ -4,7 +4,7 @@
 
 ## Plan A
 
-Researchers linked by either research grants or research topics.
+Researchers linked through research topics.
 
 ### EPSRC Tree
 
@@ -36,6 +36,8 @@ Researchers linked by either research grants or research topics.
 ---
 
 ## Plan B
+
+Researchers linked through research grants.
 
 ### EPSRC Tree
 
