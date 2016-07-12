@@ -36,6 +36,34 @@ Research topics linked through research grants.
 * **Edges**: Common Research Grants
 * **Edge Weight**: Number and Value of Common Research Grants
 
+---
+
+### 1.3 Statistics
+
+#### 1.3.1 Network Overview
+
+* **Nodes**: 223
+* **Edges**: 2008
+* **Type**: Undirected
+* **Weighted**: Yes
+* **Average Degree**: 18.009
+* **Diameter**: 8.0
+* **Radius**: 3.0
+* **Density**: 0.081
+* **Weak Components**: 1
+* **Node Closeness**: 0.370
+* **Node Betweenness**: 185.088
+* **Edge Betweenness**: 32.882
+
+#### 1.3.2 Node Overview
+
+* **Average Clustering Coefficient**: 0.597
+* **Eigenvector Centrality**: 0.048
+
+#### 1.3.3 Edge Overview
+
+* **Average Path Length**: 2.395
+
 [Back to Top](#top)
 
 ---
