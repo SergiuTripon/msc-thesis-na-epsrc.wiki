@@ -7,11 +7,13 @@
 * **1. [Plan A](#user-content-1-plan-a)**
     * 1.1 [EPSRC Tree](#user-content-11-epsrc-tree)
     * 1.2 [Description](#user-content-12-description)
-    * 1.3 [Workflow](#user-content-13-workflow)
+    * 1.3 [Statistics](#user-content-13-statistics)
+    * 1.4 [Workflow](#user-content-14-workflow)
 * **2. [Plan B](#user-content-2-plan-b)**
     * 2.1 [EPSRC Tree](#user-content-21-epsrc-tree)
     * 2.2 [Description](#user-content-22-description)
-    * 2.3 [Workflow](#user-content-23-workflow)
+    * 2.3 [Statistics](#user-content-23-statistics)
+    * 2.4 [Workflow](#user-content-24-workflow)
 
 ## 1. Plan A
 
@@ -258,7 +260,7 @@ Research topics linked through researchers.
 
 <table>
   <tr>
-    <th colspan="5"><b>1990-2000</b></th>
+    <th colspan="5"><b>Current</b></th>
   </tr>
   <tr>
     <td align="center">Nodes</td>
@@ -316,7 +318,7 @@ Research topics linked through researchers.
 
 <table>
   <tr>
-    <th colspan="5"><b>1990-2000</b></th>
+    <th colspan="5"><b>2000-2010</b></th>
   </tr>
   <tr>
     <td align="center">Nodes</td>
