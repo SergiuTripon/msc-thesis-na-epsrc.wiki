@@ -42,10 +42,10 @@ Research topics linked through research grants.
 
 <table>
   <tr>
-    <th colspan="5"><b>Network Overview</b></th>
+    <th colspan="5"><b>Current</b></th>
   </tr>
   <tr>
-    <td align="center" bgcolor="blue">Nodes</td>
+    <td align="center">Nodes</td>
     <td align="center">Edges</td>
     <td align="center">Type</td>
     <td align="center">Weighted</td>
@@ -83,9 +83,6 @@ Research topics linked through research grants.
     <td align="center" colspan="2">32.882</td>
   </tr>
   <tr>
-    <th colspan="5"><b>Node Overview</b></td>
-  </tr>
-  <tr>
     <td align="center" colspan="3">Average Clustering Coefficient</td>
     <td align="center" colspan="2">Eigenvector Centrality</td>
   </tr>
@@ -94,13 +91,126 @@ Research topics linked through research grants.
     <td align="center" colspan="2">0.048</td>
   </tr>
   <tr>
-    <th colspan="5"><b>Edge Overview</b></td>
+    <td align="center" colspan="5">Average Path Length</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="5">2.395</td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="5"><b>2000-2010</b></th>
+  </tr>
+  <tr>
+    <td align="center">Nodes</td>
+    <td align="center">Edges</td>
+    <td align="center">Type</td>
+    <td align="center">Weighted</td>
+    <td align="center">Connected</td>
+  </tr>
+  <tr>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center">Average Degree</td>
+    <td align="center">Diameter</td>
+    <td align="center">Radius</td>
+    <td align="center">Density</td>
+    <td align="center">Weak Components</td>
+  </tr>
+  <tr>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">Node Closeness</td>
+    <td align="center">Node Betweenness</td>
+    <td align="center" colspan="2">Edge Betweenness</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"></td>
+    <td align="center"></td>
+    <td align="center" colspan="2"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="3">Average Clustering Coefficient</td>
+    <td align="center" colspan="2">Eigenvector Centrality</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="3"></td>
+    <td align="center" colspan="2"></td>
   </tr>
   <tr>
     <td align="center" colspan="5">Average Path Length</td>
   </tr>
   <tr>
-    <td align="center" colspan="5">2.395</td>
+    <td align="center" colspan="5"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="5"><b>1990-2000</b></th>
+  </tr>
+  <tr>
+    <td align="center">Nodes</td>
+    <td align="center">Edges</td>
+    <td align="center">Type</td>
+    <td align="center">Weighted</td>
+    <td align="center">Connected</td>
+  </tr>
+  <tr>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center">Average Degree</td>
+    <td align="center">Diameter</td>
+    <td align="center">Radius</td>
+    <td align="center">Density</td>
+    <td align="center">Weak Components</td>
+  </tr>
+  <tr>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">Node Closeness</td>
+    <td align="center">Node Betweenness</td>
+    <td align="center" colspan="2">Edge Betweenness</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"></td>
+    <td align="center"></td>
+    <td align="center" colspan="2"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="3">Average Clustering Coefficient</td>
+    <td align="center" colspan="2">Eigenvector Centrality</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="3"></td>
+    <td align="center" colspan="2"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="5">Average Path Length</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="5"></td>
   </tr>
 </table>
 
@@ -144,7 +254,185 @@ Research topics linked through researchers.
 
 ---
 
-### 2.3 Workflow
+### 2.3 Statistics
+
+<table>
+  <tr>
+    <th colspan="5"><b>1990-2000</b></th>
+  </tr>
+  <tr>
+    <td align="center">Nodes</td>
+    <td align="center">Edges</td>
+    <td align="center">Type</td>
+    <td align="center">Weighted</td>
+    <td align="center">Connected</td>
+  </tr>
+  <tr>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center">Average Degree</td>
+    <td align="center">Diameter</td>
+    <td align="center">Radius</td>
+    <td align="center">Density</td>
+    <td align="center">Weak Components</td>
+  </tr>
+  <tr>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">Node Closeness</td>
+    <td align="center">Node Betweenness</td>
+    <td align="center" colspan="2">Edge Betweenness</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"></td>
+    <td align="center"></td>
+    <td align="center" colspan="2"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="3">Average Clustering Coefficient</td>
+    <td align="center" colspan="2">Eigenvector Centrality</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="3"></td>
+    <td align="center" colspan="2"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="5">Average Path Length</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="5"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="5"><b>1990-2000</b></th>
+  </tr>
+  <tr>
+    <td align="center">Nodes</td>
+    <td align="center">Edges</td>
+    <td align="center">Type</td>
+    <td align="center">Weighted</td>
+    <td align="center">Connected</td>
+  </tr>
+  <tr>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center">Average Degree</td>
+    <td align="center">Diameter</td>
+    <td align="center">Radius</td>
+    <td align="center">Density</td>
+    <td align="center">Weak Components</td>
+  </tr>
+  <tr>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">Node Closeness</td>
+    <td align="center">Node Betweenness</td>
+    <td align="center" colspan="2">Edge Betweenness</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"></td>
+    <td align="center"></td>
+    <td align="center" colspan="2"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="3">Average Clustering Coefficient</td>
+    <td align="center" colspan="2">Eigenvector Centrality</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="3"></td>
+    <td align="center" colspan="2"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="5">Average Path Length</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="5"></td>
+  </tr>
+</table>
+
+<table>
+  <tr>
+    <th colspan="5"><b>1990-2000</b></th>
+  </tr>
+  <tr>
+    <td align="center">Nodes</td>
+    <td align="center">Edges</td>
+    <td align="center">Type</td>
+    <td align="center">Weighted</td>
+    <td align="center">Connected</td>
+  </tr>
+  <tr>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center">Average Degree</td>
+    <td align="center">Diameter</td>
+    <td align="center">Radius</td>
+    <td align="center">Density</td>
+    <td align="center">Weak Components</td>
+  </tr>
+  <tr>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+    <td align="center"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">Node Closeness</td>
+    <td align="center">Node Betweenness</td>
+    <td align="center" colspan="2">Edge Betweenness</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2"></td>
+    <td align="center"></td>
+    <td align="center" colspan="2"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="3">Average Clustering Coefficient</td>
+    <td align="center" colspan="2">Eigenvector Centrality</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="3"></td>
+    <td align="center" colspan="2"></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="5">Average Path Length</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="5"></td>
+  </tr>
+</table>
+
+---
+
+### 2.4 Workflow
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_plan_b_flow_chart.png "Research Topic-based Network (B) - Flow Chart")
 
