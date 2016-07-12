@@ -40,7 +40,40 @@ Research topics linked through research grants.
 
 ### 1.3 Statistics
 
-#### 1.3.1 Network Overview
+<table>
+  <tr>
+    <td colspan="5"><b>Network Overview</b></td>
+  </tr>
+  <tr>
+    <td>Nodes</td>
+    <td>Edges</td>
+    <td>Type</td>
+    <td>Weighted</td>
+    <td>Connected</td>
+    <td>Average Degree</td>
+  </tr>
+  <tr>
+    <td>223</td>
+    <td>2008</td>
+    <td>Directed</td>
+    <td>Yes</td>
+    <td>Yes</td>
+    <td>18.009</td>
+  </tr>
+  <tr>
+    <td>Diameter</td>
+    <td>Radius</td>
+    <td>Density</td>
+    <td>Weak Components</td>
+    <td>Node Closeness</td>
+    <td>Node Betweenness</td>
+    <td>Edge Betweenness</td>
+  </tr>
+</table>
+
+#### 1.3.1 Current
+
+##### 1.3.1 Network Overview
 
 * **Nodes**: 223
 * **Edges**: 2008
@@ -68,7 +101,7 @@ Research topics linked through research grants.
 
 ---
 
-### 1.3 Workflow
+### 1.4 Workflow
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_plan_a_flow_chart.png "Research Topic-based Network (A) - Flow Chart")
 
