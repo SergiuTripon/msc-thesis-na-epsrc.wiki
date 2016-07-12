@@ -42,10 +42,9 @@ Research topics linked through research grants.
 
 ### 1.3 Statistics
 
+#### 1.3.1 Currently
+
 <table>
-  <tr>
-    <th colspan="5"><b>Current</b></th>
-  </tr>
   <tr>
     <td align="center">Nodes</td>
     <td align="center">Edges</td>
@@ -110,10 +109,9 @@ Research topics linked through research grants.
   </tr>
 </table>
 
+#### 1.3.2 From 2000 to 2010
+
 <table>
-  <tr>
-    <th colspan="5"><b>2000-2010</b></th>
-  </tr>
   <tr>
     <td align="center">Nodes</td>
     <td align="center">Edges</td>
@@ -178,10 +176,9 @@ Research topics linked through research grants.
   </tr>
 </table>
 
+#### 1.3.3 From 1990 to 2000
+
 <table>
-  <tr>
-    <th colspan="5"><b>1990-2000</b></th>
-  </tr>
   <tr>
     <td align="center">Nodes</td>
     <td align="center">Edges</td>
@@ -288,10 +285,9 @@ Research topics linked through researchers.
 
 ### 2.3 Statistics
 
+#### 2.3.1 Current
+
 <table>
-  <tr>
-    <th colspan="5"><b>Current</b></th>
-  </tr>
   <tr>
     <td align="center">Nodes</td>
     <td align="center">Edges</td>
@@ -356,10 +352,9 @@ Research topics linked through researchers.
   </tr>
 </table>
 
+#### 2.3.2 From 2000 to 2010
+
 <table>
-  <tr>
-    <th colspan="5"><b>2000-2010</b></th>
-  </tr>
   <tr>
     <td align="center">Nodes</td>
     <td align="center">Edges</td>
@@ -424,10 +419,9 @@ Research topics linked through researchers.
   </tr>
 </table>
 
+#### 2.3.3 From 1990 to 2000
+
 <table>
-  <tr>
-    <th colspan="5"><b>1990-2000</b></th>
-  </tr>
   <tr>
     <td align="center">Nodes</td>
     <td align="center">Edges</td>
