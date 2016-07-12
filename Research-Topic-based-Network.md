@@ -42,84 +42,67 @@ Research topics linked through research grants.
 
 <table>
   <tr>
-    <td colspan="5"><b>Network Overview</b></td>
+    <th colspan="5"><b>Network Overview</b></th>
   </tr>
   <tr>
-    <td>Nodes</td>
-    <td>Edges</td>
-    <td>Type</td>
-    <td>Weighted</td>
-    <td>Connected</td>
+    <td align="center" bgcolor="blue">Nodes</td>
+    <td align="center">Edges</td>
+    <td align="center">Type</td>
+    <td align="center">Weighted</td>
+    <td align="center">Connected</td>
   </tr>
   <tr>
-    <td>223</td>
-    <td>2008</td>
-    <td>Directed</td>
-    <td>Yes</td>
-    <td>Yes</td>
+    <td align="center">223</td>
+    <td align="center">2008</td>
+    <td align="center">Directed</td>
+    <td align="center">Yes</td>
+    <td align="center">Yes</td>
   </tr>
   <tr>
-    <td>Average Degree</td>
-    <td>Diameter</td>
-    <td>Radius</td>
-    <td>Density</td>
-    <td>Weak Components</td>
+    <td align="center">Average Degree</td>
+    <td align="center">Diameter</td>
+    <td align="center">Radius</td>
+    <td align="center">Density</td>
+    <td align="center">Weak Components</td>
   </tr>
   <tr>
-    <td>18.009</td>
-    <td>8.0</td>
-    <td>3.0</td>
-    <td>0.081</td>
-    <td>1</td>
+    <td align="center">18.009</td>
+    <td align="center">8.0</td>
+    <td align="center">3.0</td>
+    <td align="center">0.081</td>
+    <td align="center">1</td>
   </tr>
   <tr>
-    <td>Node Closeness</td>
-    <td>Node Betweenness</td>
-    <td>Edge Betweenness</td>
+    <td align="center" colspan="2">Node Closeness</td>
+    <td align="center">Node Betweenness</td>
+    <td align="center" colspan="2">Edge Betweenness</td>
   </tr>
   <tr>
-    <td>0.370</td>
-    <td>185.088</td>
-    <td>32.882</td>
+    <td align="center" colspan="2">0.370</td>
+    <td align="center">185.088</td>
+    <td align="center" colspan="2">32.882</td>
   </tr>
   <tr>
-    <td colspan="5"><b>Node Overview</b></td>
+    <th colspan="5"><b>Node Overview</b></td>
   </tr>
   <tr>
-    <td>Average Clustering Coefficient</td>
-    <td>Eigenvector Centrality</td>
+    <td align="center" colspan="3">Average Clustering Coefficient</td>
+    <td align="center" colspan="2">Eigenvector Centrality</td>
   </tr>
   <tr>
-    <td>0.597</td>
-    <td>0.048</td>
+    <td align="center" colspan="3">0.597</td>
+    <td align="center" colspan="2">0.048</td>
+  </tr>
+  <tr>
+    <th colspan="5"><b>Edge Overview</b></td>
+  </tr>
+  <tr>
+    <td align="center" colspan="5">Average Path Length</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="5">2.395</td>
   </tr>
 </table>
-
-#### 1.3.1 Current
-
-##### 1.3.1 Network Overview
-
-* **Nodes**: 223
-* **Edges**: 2008
-* **Type**: Undirected
-* **Weighted**: Yes
-* **Average Degree**: 18.009
-* **Diameter**: 8.0
-* **Radius**: 3.0
-* **Density**: 0.081
-* **Weak Components**: 1
-* **Node Closeness**: 0.370
-* **Node Betweenness**: 185.088
-* **Edge Betweenness**: 32.882
-
-#### 1.3.2 Node Overview
-
-* **Average Clustering Coefficient**: 0.597
-* **Eigenvector Centrality**: 0.048
-
-#### 1.3.3 Edge Overview
-
-* **Average Path Length**: 2.395
 
 [Back to Top](#top)
 
