@@ -46,11 +46,11 @@ Research topics linked through research grants.
 
 <table>
   <tr>
-    <td align="center">Nodes</td>
-    <td align="center">Edges</td>
-    <td align="center">Type</td>
-    <td align="center">Weighted</td>
-    <td align="center">Connected</td>
+    <th>Nodes</th>
+    <th>Edges</th>
+    <th>Type</th>
+    <th>Weighted</th>
+    <th>Connected</th>
   </tr>
   <tr>
     <td align="center">223</td>
@@ -60,11 +60,11 @@ Research topics linked through research grants.
     <td align="center">Yes</td>
   </tr>
   <tr>
-    <td align="center">Avg. Degree</td>
-    <td align="center">Avg. Weighted<br>Degree</td>
-    <td align="center">Diameter</td>
-    <td align="center">Radius</td>
-    <td align="center">Density</td>
+    <th>Avg. Degree</th>
+    <th>Avg. Weighted<br>Degree</th>
+    <th>Diameter</th>
+    <th>Radius</th>
+    <th>Density</th>
   </tr>
   <tr>
     <td align="center">18.009</td>
@@ -74,9 +74,9 @@ Research topics linked through research grants.
     <td align="center">0.081</td>
   </tr>
   <tr>
-    <td align="center" colspan="2">Modularity</td>
-    <td align="center">Communities</td>
-    <td align="center" colspan="2">Weak Components</td>
+    <th colspan="2">Modularity</th>
+    <th>Communities</th>
+    <th colspan="2">Weak Components</th>
   </tr>
   <tr>
     <td align="center" colspan="2">0.319</td>
@@ -84,9 +84,9 @@ Research topics linked through research grants.
     <td align="center" colspan="2">1</td>
   </tr>
   <tr>
-    <td align="center" colspan="2">Node Closeness</td>
-    <td align="center">Node Betweenness</td>
-    <td align="center"colspan="2">Edge Betweenness</td>
+    <th colspan="2">Node Closeness</th>
+    <th>Node Betweenness</th>
+    <th colspan="2">Edge Betweenness</th>
   </tr>
   <tr>
     <td align="center" colspan="2">0.370</td>
@@ -94,15 +94,15 @@ Research topics linked through research grants.
     <td align="center" colspan="2">32.882</td>
   </tr>
   <tr>
-    <td align="center" colspan="2">Avg. Clustering Coeff.</td>
-    <td align="center" colspan="3">Eigenvector Centrality</td>
+    <th colspan="2">Avg. Clustering Coeff.</th>
+    <th colspan="3">Eigenvector Centrality</th>
   </tr>
   <tr>
     <td align="center" colspan="2">0.597</td>
     <td align="center" colspan="3">0.048</td>
   </tr>
   <tr>
-    <td align="center" colspan="5">Avg. Path Length</td>
+    <td colspan="5">Avg. Path Length</td>
   </tr>
   <tr>
     <td align="center" colspan="5">2.395</td>
@@ -113,11 +113,11 @@ Research topics linked through research grants.
 
 <table>
   <tr>
-    <td align="center">Nodes</td>
-    <td align="center">Edges</td>
-    <td align="center">Type</td>
-    <td align="center">Weighted</td>
-    <td align="center">Connected</td>
+    <th>Nodes</th>
+    <th>Edges</th>
+    <th>Type</th>
+    <th>Weighted</th>
+    <th>Connected</th>
   </tr>
   <tr>
     <td align="center">208</td>
@@ -127,11 +127,11 @@ Research topics linked through research grants.
     <td align="center">No</td>
   </tr>
   <tr>
-    <td align="center">Avg. Degree</td>
-    <td align="center">Avg. Weighted<br>Degree</td>
-    <td align="center">Diameter</td>
-    <td align="center">Radius</td>
-    <td align="center">Density</td>
+    <th>Avg. Degree</th>
+    <th>Avg. Weighted<br>Degree</th>
+    <th>Diameter</th>
+    <th>Radius</th>
+    <th>Density</th>
   </tr>
   <tr>
     <td align="center">34.538</td>
@@ -141,9 +141,9 @@ Research topics linked through research grants.
     <td align="center">0.167</td>
   </tr>
   <tr>
-    <td align="center" colspan="2">Modularity</td>
-    <td align="center">Communities</td>
-    <td align="center" colspan="2">Weak Components</td>
+    <th colspan="2">Modularity</th>
+    <th>Communities</th>
+    <th colspan="2">Weak Components</th>
   </tr>
   <tr>
     <td align="center" colspan="2">0.226</td>
@@ -151,9 +151,9 @@ Research topics linked through research grants.
     <td align="center" colspan="2">2</td>
   </tr>
   <tr>
-    <td align="center" colspan="2">Node Closeness</td>
-    <td align="center">Node Betweenness</td>
-    <td align="center" colspan="2">Edge Betweenness</td>
+    <th colspan="2">Node Closeness</th>
+    <th>Node Betweenness</th>
+    <th colspan="2">Edge Betweenness</th>
   </tr>
   <tr>
     <td align="center" colspan="2">0.221</td>
@@ -161,15 +161,15 @@ Research topics linked through research grants.
     <td align="center" colspan="2">14.320</td>
   </tr>
   <tr>
-    <td align="center" colspan="2">Avg. Clustering Coeff.</td>
-    <td align="center" colspan="3">Eigenvector Centrality</td>
+    <th colspan="2">Avg. Clustering Coeff.</th>
+    <th colspan="3">Eigenvector Centrality</th>
   </tr>
   <tr>
     <td align="center" colspan="2">0.590</td>
     <td align="center" colspan="3">0.031</td>
   </tr>
   <tr>
-    <td align="center" colspan="5">Avg. Path Length</td>
+    <th colspan="5">Avg. Path Length</th>
   </tr>
   <tr>
     <td align="center" colspan="5">2.077</td>
@@ -180,11 +180,11 @@ Research topics linked through research grants.
 
 <table>
   <tr>
-    <td align="center">Nodes</td>
-    <td align="center">Edges</td>
-    <td align="center">Type</td>
-    <td align="center">Weighted</td>
-    <td align="center">Connected</td>
+    <th>Nodes</th>
+    <th>Edges</th>
+    <th>Type</th>
+    <th>Weighted</th>
+    <th>Connected</th>
   </tr>
   <tr>
     <td align="center">136</td>
@@ -194,11 +194,11 @@ Research topics linked through research grants.
     <td align="center">Yes</td>
   </tr>
   <tr>
-    <td align="center">Avg. Degree</td>
-    <td align="center">Avg. Weighted<br>Degree</td>
-    <td align="center">Diameter</td>
-    <td align="center">Radius</td>
-    <td align="center">Density</td>
+    <th>Avg. Degree</th>
+    <th>Avg. Weighted<br>Degree</th>
+    <th>Diameter</th>
+    <th>Radius</th>
+    <th>Density</th>
   </tr>
   <tr>
     <td align="center">11</td>
@@ -208,9 +208,9 @@ Research topics linked through research grants.
     <td align="center">0.081</td>
   </tr>
   <tr>
-    <td align="center" colspan="2">Modularity</td>
-    <td align="center">Communities</td>
-    <td align="center" colspan="2">Weak Components</td>
+    <th colspan="2">Modularity</th>
+    <th>Communities</th>
+    <th colspan="2">Weak Components</th>
   </tr>
   <tr>
     <td align="center" colspan="2">0.322</td>
@@ -218,9 +218,9 @@ Research topics linked through research grants.
     <td align="center" colspan="2">1</td>
   </tr>
   <tr>
-    <td align="center" colspan="2">Node Closeness</td>
-    <td align="center">Node Betweenness</td>
-    <td align="center" colspan="2">Edge Betweenness</td>
+    <th colspan="2">Node Closeness</th>
+    <th>Node Betweenness</th>
+    <th colspan="2">Edge Betweenness</th>
   </tr>
   <tr>
     <td align="center" colspan="2">0.309</td>
@@ -228,15 +228,15 @@ Research topics linked through research grants.
     <td align="center" colspan="2">36.856</td>
   </tr>
   <tr>
-    <td align="center" colspan="2">Avg. Clustering Coeff.</td>
-    <td align="center" colspan="3">Eigenvector Centrality</td>
+    <th colspan="2">Avg. Clustering Coeff.</th>
+    <th colspan="3">Eigenvector Centrality</th>
   </tr>
   <tr>
     <td align="center" colspan="2">0.453</td>
     <td align="center" colspan="3">0.046</td>
   </tr>
   <tr>
-    <td align="center" colspan="5">Avg. Path Length</td>
+    <th colspan="5">Avg. Path Length</th>
   </tr>
   <tr>
     <td align="center" colspan="5">2.540</td>
