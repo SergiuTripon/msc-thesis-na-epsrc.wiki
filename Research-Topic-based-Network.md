@@ -270,11 +270,11 @@ Research topics linked through researchers.
     <td align="center">Connected</td>
   </tr>
   <tr>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
+    <td align="center">225</td>
+    <td align="center">5192</td>
+    <td align="center">Undirected</td>
+    <td align="center">Yes</td>
+    <td align="center">Yes</td>
   </tr>
   <tr>
     <td align="center">Average Degree</td>
@@ -284,11 +284,11 @@ Research topics linked through researchers.
     <td align="center">Weak Components</td>
   </tr>
   <tr>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
+    <td align="center">46.151</td>
+    <td align="center">12.0</td>
+    <td align="center">2.0</td>
+    <td align="center">0.206</td>
+    <td align="center">1</td>
   </tr>
   <tr>
     <td align="center" colspan="2">Node Closeness</td>
@@ -296,23 +296,23 @@ Research topics linked through researchers.
     <td align="center" colspan="2">Edge Betweenness</td>
   </tr>
   <tr>
-    <td align="center" colspan="2"></td>
-    <td align="center"></td>
-    <td align="center" colspan="2"></td>
+    <td align="center" colspan="2">0.409</td>
+    <td align="center">143.446</td>
+    <td align="center" colspan="2">11.070</td>
   </tr>
   <tr>
     <td align="center" colspan="3">Average Clustering Coefficient</td>
     <td align="center" colspan="2">Eigenvector Centrality</td>
   </tr>
   <tr>
-    <td align="center" colspan="3"></td>
-    <td align="center" colspan="2"></td>
+    <td align="center" colspan="3">0.715</td>
+    <td align="center" colspan="2">0.136</td>
   </tr>
   <tr>
     <td align="center" colspan="5">Average Path Length</td>
   </tr>
   <tr>
-    <td align="center" colspan="5"></td>
+    <td align="center" colspan="5">1.925</td>
   </tr>
 </table>
 
@@ -328,11 +328,11 @@ Research topics linked through researchers.
     <td align="center">Connected</td>
   </tr>
   <tr>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
+    <td align="center">218</td>
+    <td align="center">4804</td>
+    <td align="center">Undirected</td>
+    <td align="center">Yes</td>
+    <td align="center">Yes</td>
   </tr>
   <tr>
     <td align="center">Average Degree</td>
@@ -342,11 +342,11 @@ Research topics linked through researchers.
     <td align="center">Weak Components</td>
   </tr>
   <tr>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
+    <td align="center">44.073</td>
+    <td align="center">7.0</td>
+    <td align="center">2.0</td>
+    <td align="center">0.203</td>
+    <td align="center">1</td>
   </tr>
   <tr>
     <td align="center" colspan="2">Node Closeness</td>
@@ -354,23 +354,23 @@ Research topics linked through researchers.
     <td align="center" colspan="2">Edge Betweenness</td>
   </tr>
   <tr>
-    <td align="center" colspan="2"></td>
-    <td align="center"></td>
-    <td align="center" colspan="2"></td>
+    <td align="center" colspan="2">0.428</td>
+    <td align="center">138.747</td>
+    <td align="center" colspan="2">11.220</td>
   </tr>
   <tr>
     <td align="center" colspan="3">Average Clustering Coefficient</td>
     <td align="center" colspan="2">Eigenvector Centrality</td>
   </tr>
   <tr>
-    <td align="center" colspan="3"></td>
-    <td align="center" colspan="2"></td>
+    <td align="center" colspan="3">0.714</td>
+    <td align="center" colspan="2">0.106</td>
   </tr>
   <tr>
     <td align="center" colspan="5">Average Path Length</td>
   </tr>
   <tr>
-    <td align="center" colspan="5"></td>
+    <td align="center" colspan="5">1.935</td>
   </tr>
 </table>
 
@@ -386,11 +386,11 @@ Research topics linked through researchers.
     <td align="center">Connected</td>
   </tr>
   <tr>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
+    <td align="center">202</td>
+    <td align="center">3891</td>
+    <td align="center">Undirected</td>
+    <td align="center">Yes</td>
+    <td align="center">Yes</td>
   </tr>
   <tr>
     <td align="center">Average Degree</td>
@@ -400,11 +400,11 @@ Research topics linked through researchers.
     <td align="center">Weak Components</td>
   </tr>
   <tr>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
-    <td align="center"></td>
+    <td align="center">38.525</td>
+    <td align="center">5.0</td>
+    <td align="center">2.0</td>
+    <td align="center">0.192</td>
+    <td align="center">1</td>
   </tr>
   <tr>
     <td align="center" colspan="2">Node Closeness</td>
@@ -412,25 +412,27 @@ Research topics linked through researchers.
     <td align="center" colspan="2">Edge Betweenness</td>
   </tr>
   <tr>
-    <td align="center" colspan="2"></td>
-    <td align="center"></td>
-    <td align="center" colspan="2"></td>
+    <td align="center" colspan="2">0.441</td>
+    <td align="center">125.680</td>
+    <td align="center" colspan="2">11.742</td>
   </tr>
   <tr>
     <td align="center" colspan="3">Average Clustering Coefficient</td>
     <td align="center" colspan="2">Eigenvector Centrality</td>
   </tr>
   <tr>
-    <td align="center" colspan="3"></td>
-    <td align="center" colspan="2"></td>
+    <td align="center" colspan="3">0.697</td>
+    <td align="center" colspan="2">0.115</td>
   </tr>
   <tr>
     <td align="center" colspan="5">Average Path Length</td>
   </tr>
   <tr>
-    <td align="center" colspan="5"></td>
+    <td align="center" colspan="5">1.952</td>
   </tr>
 </table>
+
+[Back to Top](#top)
 
 ---
 
