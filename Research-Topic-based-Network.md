@@ -42,7 +42,7 @@ Research topics linked through research grants.
 
 ### 1.3 Statistics
 
-#### 1.3.1 Currently
+#### 1.3.1 Current
 
 <table>
   <tr>
