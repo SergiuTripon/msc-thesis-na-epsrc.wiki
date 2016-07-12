@@ -50,7 +50,6 @@ Research topics linked through research grants.
     <td>Type</td>
     <td>Weighted</td>
     <td>Connected</td>
-    <td>Average Degree</td>
   </tr>
   <tr>
     <td>223</td>
@@ -58,16 +57,41 @@ Research topics linked through research grants.
     <td>Directed</td>
     <td>Yes</td>
     <td>Yes</td>
-    <td>18.009</td>
   </tr>
   <tr>
+    <td>Average Degree</td>
     <td>Diameter</td>
     <td>Radius</td>
     <td>Density</td>
     <td>Weak Components</td>
+  </tr>
+  <tr>
+    <td>18.009</td>
+    <td>8.0</td>
+    <td>3.0</td>
+    <td>0.081</td>
+    <td>1</td>
+  </tr>
+  <tr>
     <td>Node Closeness</td>
     <td>Node Betweenness</td>
     <td>Edge Betweenness</td>
+  </tr>
+  <tr>
+    <td>0.370</td>
+    <td>185.088</td>
+    <td>32.882</td>
+  </tr>
+  <tr>
+    <td colspan="5"><b>Node Overview</b></td>
+  </tr>
+  <tr>
+    <td>Average Clustering Coefficient</td>
+    <td>Eigenvector Centrality</td>
+  </tr>
+  <tr>
+    <td>0.597</td>
+    <td>0.048</td>
   </tr>
 </table>
 
