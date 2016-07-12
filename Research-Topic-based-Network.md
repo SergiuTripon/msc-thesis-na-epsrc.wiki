@@ -61,23 +61,33 @@ Research topics linked through research grants.
     <td align="center">Yes</td>
   </tr>
   <tr>
-    <td align="center">Average Degree</td>
+    <td align="center">Avg. Degree</td>
+    <td align="center">Avg. Weighted<br>Degree</td>
     <td align="center">Diameter</td>
     <td align="center">Radius</td>
     <td align="center">Density</td>
-    <td align="center">Weak Components</td>
   </tr>
   <tr>
     <td align="center">18.009</td>
+    <td align="center">54.897</td>
     <td align="center">8.0</td>
     <td align="center">3.0</td>
     <td align="center">0.081</td>
-    <td align="center">1</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">Modularity</td>
+    <td align="center">Communities</td>
+    <td align="center" colspan="2">Weak Components</td>
+  </tr>
+  <tr>
+    <td align="center" colspan="2">0.319</td>
+    <td align="center">7</td>
+    <td align="center" colspan="2">1</td>
   </tr>
   <tr>
     <td align="center" colspan="2">Node Closeness</td>
     <td align="center">Node Betweenness</td>
-    <td align="center" colspan="2">Edge Betweenness</td>
+    <td align="center"colspan="2">Edge Betweenness</td>
   </tr>
   <tr>
     <td align="center" colspan="2">0.370</td>
@@ -85,15 +95,15 @@ Research topics linked through research grants.
     <td align="center" colspan="2">32.882</td>
   </tr>
   <tr>
-    <td align="center" colspan="3">Average Clustering Coefficient</td>
-    <td align="center" colspan="2">Eigenvector Centrality</td>
+    <td align="center" colspan="2">Avg. Clustering Coeff.</td>
+    <td align="center" colspan="3">Eigenvector Centrality</td>
   </tr>
   <tr>
-    <td align="center" colspan="3">0.597</td>
-    <td align="center" colspan="2">0.048</td>
+    <td align="center" colspan="2">0.597</td>
+    <td align="center" colspan="3">0.048</td>
   </tr>
   <tr>
-    <td align="center" colspan="5">Average Path Length</td>
+    <td align="center" colspan="5">Avg. Path Length</td>
   </tr>
   <tr>
     <td align="center" colspan="5">2.395</td>
