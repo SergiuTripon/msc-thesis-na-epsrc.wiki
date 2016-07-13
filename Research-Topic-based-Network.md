@@ -55,7 +55,7 @@ Research topics linked through research grants.
   <tr>
     <td align="center">223</td>
     <td align="center">2008</td>
-    <td align="center">Directed</td>
+    <td align="center">Undirected</td>
     <td align="center">Yes</td>
     <td align="center">Yes</td>
   </tr>
