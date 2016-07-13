@@ -434,11 +434,11 @@ Researchers linked through research grants.
     <th>Connected</th>
   </tr>
   <tr>
-    <td align="center">202</td>
-    <td align="center">3891</td>
+    <td align="center">1369</td>
+    <td align="center">1462</td>
     <td align="center">Undirected</td>
     <td align="center">Yes</td>
-    <td align="center">Yes</td>
+    <td align="center">No</td>
   </tr>
   <tr>
     <th>Avg. Degree</th>
@@ -448,11 +448,11 @@ Researchers linked through research grants.
     <th>Density</th>
   </tr>
   <tr>
-    <td align="center">38.525</td>
-    <td align="center">155.911</td>
-    <td align="center">5.0</td>
-    <td align="center">2.0</td>
-    <td align="center">0.192</td>
+    <td align="center">2.136</td>
+    <td align="center">8.136</td>
+    <td align="center">38.0</td>
+    <td align="center">1.0</td>
+    <td align="center">0.002</td>
   </tr>
   <tr>
     <th colspan="2">Modularity</th>
@@ -460,9 +460,9 @@ Researchers linked through research grants.
     <th colspan="2">Weak Components</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.190</td>
-    <td align="center">6</td>
-    <td align="center" colspan="2">1</td>
+    <td align="center" colspan="2">0.980</td>
+    <td align="center">447</td>
+    <td align="center" colspan="2">444</td>
   </tr>
   <tr>
     <th colspan="2">Node Closeness</th>
@@ -470,23 +470,23 @@ Researchers linked through research grants.
     <th colspan="2">Edge Betweenness</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.441</td>
-    <td align="center">125.680</td>
-    <td align="center" colspan="2">11.742</td>
+    <td align="center" colspan="2">0.001</td>
+    <td align="center">7.818</td>
+    <td align="center" colspan="2">10.719</td>
   </tr>
   <tr>
     <th colspan="2">Avg. Clustering Coeff.</th>
     <th colspan="3">Eigenvector Centrality</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.697</td>
-    <td align="center" colspan="3">0.115</td>
+    <td align="center" colspan="2">0.624</td>
+    <td align="center" colspan="3">0.006</td>
   </tr>
   <tr>
     <th colspan="5">Avg. Path Length</th>
   </tr>
   <tr>
-    <td align="center" colspan="5">1.952</td>
+    <td align="center" colspan="5">3.090</td>
   </tr>
 </table>
 
