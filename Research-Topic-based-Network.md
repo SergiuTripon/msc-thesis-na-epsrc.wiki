@@ -201,7 +201,7 @@ Research topics linked through research grants.
     <th>Density</th>
   </tr>
   <tr>
-    <td align="center">11</td>
+    <td align="center">11.0</td>
     <td align="center">37.221</td>
     <td align="center">12.0</td>
     <td align="center">3.0</td>
