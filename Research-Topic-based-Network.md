@@ -79,7 +79,7 @@ Research topics linked through research grants.
     <th colspan="2">Weak Components</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.319</td>
+    <td align="center" colspan="2">0.490</td>
     <td align="center">7</td>
     <td align="center" colspan="2">1</td>
   </tr>
@@ -146,7 +146,7 @@ Research topics linked through research grants.
     <th colspan="2">Weak Components</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.226</td>
+    <td align="center" colspan="2">0.436</td>
     <td align="center">7</td>
     <td align="center" colspan="2">2</td>
   </tr>
@@ -213,7 +213,7 @@ Research topics linked through research grants.
     <th colspan="2">Weak Components</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.322</td>
+    <td align="center" colspan="2">0.461</td>
     <td align="center">6</td>
     <td align="center" colspan="2">1</td>
   </tr>
