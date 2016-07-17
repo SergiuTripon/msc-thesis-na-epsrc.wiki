@@ -322,8 +322,8 @@ Research topics linked through researchers.
     <th colspan="2">Weak Components</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.322</td>
-    <td align="center">6</td>
+    <td align="center" colspan="2">0.379</td>
+    <td align="center">7</td>
     <td align="center" colspan="2">1</td>
   </tr>
   <tr>
@@ -389,7 +389,7 @@ Research topics linked through researchers.
     <th colspan="2">Weak Components</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.177</td>
+    <td align="center" colspan="2">0.367</td>
     <td align="center">7</td>
     <td align="center" colspan="2">1</td>
   </tr>
@@ -456,7 +456,7 @@ Research topics linked through researchers.
     <th colspan="2">Weak Components</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.190</td>
+    <td align="center" colspan="2">0.353</td>
     <td align="center">6</td>
     <td align="center" colspan="2">1</td>
   </tr>
