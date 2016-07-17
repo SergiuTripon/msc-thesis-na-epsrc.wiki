@@ -77,7 +77,7 @@ Researchers linked through research topics.
     <th colspan="2">Weak Components</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.745</td>
+    <td align="center" colspan="2">0.739</td>
     <td align="center">48</td>
     <td align="center" colspan="2">39</td>
   </tr>
@@ -146,7 +146,7 @@ Researchers linked through research topics.
     <th colspan="2">Weak Components</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.745</td>
+    <td align="center" colspan="2">0.742</td>
     <td align="center">36</td>
     <td align="center" colspan="2">28</td>
   </tr>
@@ -189,8 +189,8 @@ Researchers linked through research topics.
     <th>Connected</th>
   </tr>
   <tr>
-    <td align="center">386</td>
-    <td align="center">1656</td>
+    <td align="center">239</td>
+    <td align="center">803</td>
     <td align="center">Undirected</td>
     <td align="center">Yes</td>
     <td align="center">No</td>
@@ -203,11 +203,11 @@ Researchers linked through research topics.
     <th>Density</th>
   </tr>
   <tr>
-    <td align="center">8.580</td>
-    <td align="center">52.715</td>
-    <td align="center">56.0</td>
+    <td align="center">6.720</td>
+    <td align="center">49.448</td>
+    <td align="center">83.0</td>
     <td align="center">1.0</td>
-    <td align="center">0.022</td>
+    <td align="center">0.028</td>
   </tr>
   <tr>
     <th colspan="2">Modularity</th>
@@ -215,9 +215,9 @@ Researchers linked through research topics.
     <th colspan="2">Weak Components</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.781</td>
-    <td align="center">27</td>
-    <td align="center" colspan="2">17</td>
+    <td align="center" colspan="2">0.740</td>
+    <td align="center">28</td>
+    <td align="center" colspan="2">22</td>
   </tr>
   <tr>
     <th colspan="2">Node Closeness</th>
@@ -226,22 +226,22 @@ Researchers linked through research topics.
   </tr>
   <tr>
     <td align="center" colspan="2">0.009</td>
-    <td align="center">366.641</td>
-    <td align="center" colspan="2">114.758</td>
+    <td align="center">205.086</td>
+    <td align="center" colspan="2">78.719</td>
   </tr>
   <tr>
     <th colspan="2">Avg. Clustering Coeff.</th>
     <th colspan="3">Eigenvector Centrality</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.765</td>
-    <td align="center" colspan="3">0.062</td>
+    <td align="center" colspan="2">0.787</td>
+    <td align="center" colspan="3">0.098</td>
   </tr>
   <tr>
     <th colspan="5">Avg. Path Length</th>
   </tr>
   <tr>
-    <td align="center" colspan="5">3.889</td>
+    <td align="center" colspan="5">4.415</td>
   </tr>
 </table>
 
@@ -348,7 +348,7 @@ Researchers linked through research grants.
     <th colspan="5">Avg. Path Length</th>
   </tr>
   <tr>
-    <td align="center" colspan="5">6.600</td>
+    <td align="center" colspan="5">6.60</td>
   </tr>
 </table>
 
@@ -391,7 +391,7 @@ Researchers linked through research grants.
     <th colspan="2">Weak Components</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.978</td>
+    <td align="center" colspan="2">0.975</td>
     <td align="center">413</td>
     <td align="center" colspan="2">408</td>
   </tr>
@@ -402,7 +402,7 @@ Researchers linked through research grants.
   </tr>
   <tr>
     <td align="center" colspan="2">0.001</td>
-    <td align="center">42.600</td>
+    <td align="center">42.60</td>
     <td align="center" colspan="2">24.681</td>
   </tr>
   <tr>
@@ -460,7 +460,7 @@ Researchers linked through research grants.
     <th colspan="2">Weak Components</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.980</td>
+    <td align="center" colspan="2">0.978</td>
     <td align="center">447</td>
     <td align="center" colspan="2">444</td>
   </tr>
@@ -486,7 +486,7 @@ Researchers linked through research grants.
     <th colspan="5">Avg. Path Length</th>
   </tr>
   <tr>
-    <td align="center" colspan="5">3.090</td>
+    <td align="center" colspan="5">3.09</td>
   </tr>
 </table>
 
