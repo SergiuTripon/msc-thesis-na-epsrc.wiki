@@ -401,7 +401,7 @@ Researchers linked through research grants.
     <th colspan="2">Edge Betweenness</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.000</td>
+    <td align="center" colspan="2">0.0</td>
     <td align="center">129.581</td>
     <td align="center" colspan="2">74.640</td>
   </tr>
