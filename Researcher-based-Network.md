@@ -365,8 +365,8 @@ Researchers linked through research grants.
     <th>Connected</th>
   </tr>
   <tr>
-    <td align="center">1442</td>
-    <td align="center">2815</td>
+    <td align="center">2434</td>
+    <td align="center">4919</td>
     <td align="center">Undirected</td>
     <td align="center">Yes</td>
     <td align="center">No</td>
@@ -379,11 +379,11 @@ Researchers linked through research grants.
     <th>Density</th>
   </tr>
   <tr>
-    <td align="center">3.904</td>
-    <td align="center">22.097</td>
-    <td align="center">43.0</td>
+    <td align="center">4.042</td>
+    <td align="center">18.278</td>
+    <td align="center">87.0</td>
     <td align="center">1.0</td>
-    <td align="center">0.003</td>
+    <td align="center">0.002</td>
   </tr>
   <tr>
     <th colspan="2">Modularity</th>
@@ -391,9 +391,9 @@ Researchers linked through research grants.
     <th colspan="2">Weak Components</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.975</td>
-    <td align="center">342</td>
-    <td align="center" colspan="2">342</td>
+    <td align="center" colspan="2">0.977</td>
+    <td align="center">485</td>
+    <td align="center" colspan="2">473</td>
   </tr>
   <tr>
     <th colspan="2">Node Closeness</th>
@@ -401,23 +401,23 @@ Researchers linked through research grants.
     <th colspan="2">Edge Betweenness</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.001</td>
-    <td align="center">3.733</td>
-    <td align="center" colspan="2">3.922</td>
+    <td align="center" colspan="2">0.000</td>
+    <td align="center">129.581</td>
+    <td align="center" colspan="2">74.640</td>
   </tr>
   <tr>
     <th colspan="2">Avg. Clustering Coeff.</th>
     <th colspan="3">Eigenvector Centrality</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.777</td>
-    <td align="center" colspan="3">0.011</td>
+    <td align="center" colspan="2">0.748</td>
+    <td align="center" colspan="3">0.007</td>
   </tr>
   <tr>
     <th colspan="5">Avg. Path Length</th>
   </tr>
   <tr>
-    <td align="center" colspan="5">1.888</td>
+    <td align="center" colspan="5">6.874</td>
   </tr>
 </table>
 
