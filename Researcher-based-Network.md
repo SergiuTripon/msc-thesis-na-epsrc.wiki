@@ -296,8 +296,8 @@ Researchers linked through research grants.
     <th>Connected</th>
   </tr>
   <tr>
-    <td align="center">883</td>
-    <td align="center">1145</td>
+    <td align="center">260</td>
+    <td align="center">208</td>
     <td align="center">Undirected</td>
     <td align="center">Yes</td>
     <td align="center">No</td>
@@ -310,11 +310,11 @@ Researchers linked through research grants.
     <th>Density</th>
   </tr>
   <tr>
-    <td align="center">2.593</td>
-    <td align="center">5.506</td>
-    <td align="center">35.0</td>
+    <td align="center">1.60</td>
+    <td align="center">5.262</td>
+    <td align="center">23.0</td>
     <td align="center">1.0</td>
-    <td align="center">0.003</td>
+    <td align="center">0.006</td>
   </tr>
   <tr>
     <th colspan="2">Modularity</th>
@@ -322,9 +322,9 @@ Researchers linked through research grants.
     <th colspan="2">Weak Components</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.963</td>
-    <td align="center">207</td>
-    <td align="center" colspan="2">201</td>
+    <td align="center" colspan="2">0.962</td>
+    <td align="center">89</td>
+    <td align="center" colspan="2">89</td>
   </tr>
   <tr>
     <th colspan="2">Node Closeness</th>
@@ -332,23 +332,23 @@ Researchers linked through research grants.
     <th colspan="2">Edge Betweenness</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.001</td>
-    <td align="center">101.704</td>
-    <td align="center" colspan="2">92.358</td>
+    <td align="center" colspan="2">0.004</td>
+    <td align="center">4.212</td>
+    <td align="center" colspan="2">4.212</td>
   </tr>
   <tr>
     <th colspan="2">Avg. Clustering Coeff.</th>
     <th colspan="3">Eigenvector Centrality</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.698</td>
-    <td align="center" colspan="3">0.013</td>
+    <td align="center" colspan="2">0.578</td>
+    <td align="center" colspan="3">0.023</td>
   </tr>
   <tr>
     <th colspan="5">Avg. Path Length</th>
   </tr>
   <tr>
-    <td align="center" colspan="5">6.60</td>
+    <td align="center" colspan="5">1.942</td>
   </tr>
 </table>
 
@@ -365,8 +365,8 @@ Researchers linked through research grants.
     <th>Connected</th>
   </tr>
   <tr>
-    <td align="center">1939</td>
-    <td align="center">4152</td>
+    <td align="center">1442</td>
+    <td align="center">2815</td>
     <td align="center">Undirected</td>
     <td align="center">Yes</td>
     <td align="center">No</td>
@@ -379,11 +379,11 @@ Researchers linked through research grants.
     <th>Density</th>
   </tr>
   <tr>
-    <td align="center">4.283</td>
-    <td align="center">19.458</td>
-    <td align="center">61.0</td>
+    <td align="center">3.904</td>
+    <td align="center">22.097</td>
+    <td align="center">43.0</td>
     <td align="center">1.0</td>
-    <td align="center">0.002</td>
+    <td align="center">0.003</td>
   </tr>
   <tr>
     <th colspan="2">Modularity</th>
@@ -392,8 +392,8 @@ Researchers linked through research grants.
   </tr>
   <tr>
     <td align="center" colspan="2">0.975</td>
-    <td align="center">413</td>
-    <td align="center" colspan="2">408</td>
+    <td align="center">342</td>
+    <td align="center" colspan="2">342</td>
   </tr>
   <tr>
     <th colspan="2">Node Closeness</th>
@@ -402,22 +402,22 @@ Researchers linked through research grants.
   </tr>
   <tr>
     <td align="center" colspan="2">0.001</td>
-    <td align="center">42.60</td>
-    <td align="center" colspan="2">24.681</td>
+    <td align="center">3.733</td>
+    <td align="center" colspan="2">3.922</td>
   </tr>
   <tr>
     <th colspan="2">Avg. Clustering Coeff.</th>
     <th colspan="3">Eigenvector Centrality</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.743</td>
-    <td align="center" colspan="3">0.009</td>
+    <td align="center" colspan="2">0.777</td>
+    <td align="center" colspan="3">0.011</td>
   </tr>
   <tr>
     <th colspan="5">Avg. Path Length</th>
   </tr>
   <tr>
-    <td align="center" colspan="5">5.031</td>
+    <td align="center" colspan="5">1.888</td>
   </tr>
 </table>
 
@@ -434,8 +434,8 @@ Researchers linked through research grants.
     <th>Connected</th>
   </tr>
   <tr>
-    <td align="center">1369</td>
-    <td align="center">1462</td>
+    <td align="center">1847</td>
+    <td align="center">2002</td>
     <td align="center">Undirected</td>
     <td align="center">Yes</td>
     <td align="center">No</td>
@@ -448,11 +448,11 @@ Researchers linked through research grants.
     <th>Density</th>
   </tr>
   <tr>
-    <td align="center">2.136</td>
-    <td align="center">8.136</td>
-    <td align="center">38.0</td>
+    <td align="center">2.168</td>
+    <td align="center">8.749</td>
+    <td align="center">54.0</td>
     <td align="center">1.0</td>
-    <td align="center">0.002</td>
+    <td align="center">0.001</td>
   </tr>
   <tr>
     <th colspan="2">Modularity</th>
@@ -460,9 +460,9 @@ Researchers linked through research grants.
     <th colspan="2">Weak Components</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.978</td>
-    <td align="center">447</td>
-    <td align="center" colspan="2">444</td>
+    <td align="center" colspan="2">0.979</td>
+    <td align="center">564</td>
+    <td align="center" colspan="2">559</td>
   </tr>
   <tr>
     <th colspan="2">Node Closeness</th>
@@ -471,22 +471,22 @@ Researchers linked through research grants.
   </tr>
   <tr>
     <td align="center" colspan="2">0.001</td>
-    <td align="center">7.818</td>
-    <td align="center" colspan="2">10.719</td>
+    <td align="center">13.658</td>
+    <td align="center" colspan="2">17.031</td>
   </tr>
   <tr>
     <th colspan="2">Avg. Clustering Coeff.</th>
     <th colspan="3">Eigenvector Centrality</th>
   </tr>
   <tr>
-    <td align="center" colspan="2">0.624</td>
+    <td align="center" colspan="2">0.648</td>
     <td align="center" colspan="3">0.006</td>
   </tr>
   <tr>
     <th colspan="5">Avg. Path Length</th>
   </tr>
   <tr>
-    <td align="center" colspan="5">3.09</td>
+    <td align="center" colspan="5">3.676</td>
   </tr>
 </table>
 
