@@ -1,4 +1,4 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Algorithms](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms/) ▸ Walktrap (WT by Pons and Latapy)
+> [[Home]] ▸ [[Algorithms]] ▸ Walktrap (WT by Pons and Latapy)
 
 ---
 
