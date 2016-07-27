@@ -1,4 +1,4 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Literature Survey](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey/) ▸ Community Detection (Wikipedia)
+> [[Home]] ▸ [[Literature Survey]] ▸ Community Detection (Wikipedia)
 
 ---
 
