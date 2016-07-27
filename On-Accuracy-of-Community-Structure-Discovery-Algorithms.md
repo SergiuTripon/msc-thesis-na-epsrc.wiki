@@ -1,4 +1,4 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Literature Survey](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey/) ▸ On Accuracy of Community Structure Discovery Algorithms
+> [[Home]] ▸ [[Literature Survey]] ▸ On Accuracy of Community Structure Discovery Algorithms
 
 ---
 
