@@ -10,8 +10,8 @@ The data used in this project will be collected entirely from EPSRC’s Grants o
 
 Both past and current data will be collected:
 
-* Current data will collected through the Grant Portfolio page
-* Past data will be collected using the Past Grant Portfolio page
+* Current data will collected through the Grant Portfolio page;
+* Past data will be collected using the Past Grant Portfolio page;
 
 The Grant Portfolio and Past Grant Portfolio pages are nearly identical, however still hold some differences. The Past Grant Portfolio page allows provides the ability to select a start or end date or a start and end date and will provides grants accordingly. This project uses the Past Grant Portfolio page to collect grant information between two periods: 1990-2000 and 2000-2010. In contrast, the Grant Portfolio page has a more tree-like layout which allows a categorised access to the grants by different entities such as research areas and topics, industrial sector, scheme etc. This Project uses the Grant Portfolio to collect current grant information.
 
@@ -33,9 +33,9 @@ The collected data will be formatted into a suitable network format which and a 
 
 The data will be accompanied by the following contextual documentation:
 
-* GitHub Wiki documenting the entire project including the data collected
-* text files detailing the statistics of each network
-* graphics showcasing the process undertaken in creating the networks
+* GitHub Wiki documenting the entire project including the data collected;
+* text files detailing the statistics of each network;
+* graphics showcasing the process undertaken in creating the networks;
 
 Files and folders will be named according to a pre-agreed naming convention. The final dataset as stored on GitHub will also be accompanied by a README file listing the contents of the other files and outlining the file-naming convention used.
 
@@ -85,12 +85,12 @@ There will be no restrictions on data sharing.
 
 The researcher will be responsible for:
 
-* data capture
-* data management
-* metadata production
-* storage and backup
-* data archiving
-* data sharing
+* data capture;
+* data management;
+* metadata production;
+* storage and backup;
+* data archiving;
+* data sharing;
 
 #### What resources will you require to deliver your plan?
 
