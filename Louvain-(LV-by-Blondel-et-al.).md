@@ -1,4 +1,4 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Algorithms](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms/) ▸ Louvain (LV by Blondel et al.)
+> [[Home]] ▸ [[Algorithms]] ▸ Louvain (LV by Blondel et al.)
 
 ---
 
