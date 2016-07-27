@@ -263,6 +263,8 @@ Research topics linked through research grants.
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/networks-explained/png/topic_network_plan_a_explained.png "Research Topic-based Network (A) - Explained")
 
+[Back to Top](#top)
+
 ## 2. Plan B
 
 Research topics linked through researchers.
