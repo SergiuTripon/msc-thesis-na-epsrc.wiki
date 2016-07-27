@@ -249,9 +249,9 @@ Research topics linked through research grants.
 
 ### 1.4 Workflow
 
-![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_plan_a_flow_chart.png "Research Topic-based Network (A) - Flow Chart")
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/png/topic_network_plan_a_flow_chart.png "Research Topic-based Network (A) - Flow Chart")
 
-[Enlarge image](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/topic_network_plan_a_flow_chart.png?token=AJsbI8b5MS0gbrsmxf1jC1TDBM3DxIkOks5XdDm5wA%3D%3D)
+[Enlarge image](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/png/topic_network_plan_a_flow_chart.png?token=AJsbI8b5MS0gbrsmxf1jC1TDBM3DxIkOks5XdDm5wA%3D%3D)
 
 [Back to Top](#top)
 
@@ -492,8 +492,8 @@ Research topics linked through researchers.
 
 ### 2.4 Workflow
 
-![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/topic_network_plan_b_flow_chart.png "Research Topic-based Network (B) - Flow Chart")
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/png/topic_network_plan_b_flow_chart.png "Research Topic-based Network (B) - Flow Chart")
 
-[Enlarge image](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/topic_network_plan_b_flow_chart.png?token=AJsbIwc9EmavkR6LeMUeYAXkoBf26Hnpks5XdDnTwA%3D%3D)
+[Enlarge image](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/png/topic_network_plan_b_flow_chart.png?token=AJsbIwc9EmavkR6LeMUeYAXkoBf26Hnpks5XdDnTwA%3D%3D)
 
 [Back to Top](#top)
