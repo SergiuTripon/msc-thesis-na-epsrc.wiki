@@ -1,12 +1,12 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ Data
+> [[Home]] ▸ Data
 
 ---
 
 ## Chosen Networks
 
-* **[Research Topic-based Network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Research-topic-based-network)**
-* **[Researcher-based Network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Researcher-based-Network)**
-* **[Research Area-based Network](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Research-Area-based-Network)**
+* **[[Research Topic-based Network]]**
+* **[[Researcher-based Network]]**
+* **[[Research Area-based Network]]**
 
 ## Potential Networks
 
