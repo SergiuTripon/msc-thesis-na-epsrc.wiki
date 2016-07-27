@@ -1,4 +1,4 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Algorithms](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms/) ▸ Infomap (INP by Rosvall and Bergstrom)
+> [[Home]] ▸ [[Algorithms]] ▸ Infomap (INP by Rosvall and Bergstrom)
 
 ---
 
