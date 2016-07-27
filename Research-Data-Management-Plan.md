@@ -1,3 +1,7 @@
+> [[Home]] ▸ **Research Data Management Plan**
+
+---
+
 ### Data Collection
 
 #### What data will you collect or create?
