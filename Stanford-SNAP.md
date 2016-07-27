@@ -1,4 +1,4 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Tools](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools/) ▸ Stanford SNAP
+> [[Home]] ▸ [[Tools]] ▸ Stanford SNAP
 
 ---
 
