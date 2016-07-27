@@ -1,4 +1,4 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Literature Survey](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey/) ▸ Analysis of Citation Networks
+> [[Home]] ▸ [[Literature Survey]] ▸ Analysis of Citation Networks
 
 ---
 
