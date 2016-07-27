@@ -1,4 +1,4 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Literature Survey](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey/) ▸ Community Detection and Mining in Social Media (Class)
+> [[Home]] ▸ [[Literature Survey]] ▸ Community Detection and Mining in Social Media (Class)
 
 ---
 
