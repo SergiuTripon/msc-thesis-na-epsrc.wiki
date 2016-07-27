@@ -9,11 +9,13 @@
     * 1.2 [Description](#user-content-12-description)
     * 1.3 [Statistics](#user-content-13-statistics)
     * 1.4 [Workflow](#user-content-14-workflow)
+    * 1.5 [Explained](#user-content-15-explained)
 * **2. [Plan B](#user-content-2-plan-b)**
     * 2.1 [EPSRC Tree](#user-content-21-epsrc-tree)
     * 2.2 [Description](#user-content-22-description)
     * 2.3 [Statistics](#user-content-23-statistics)
     * 2.4 [Workflow](#user-content-24-workflow)
+    * 2.5 [Explained](#user-content-25-explained)
 
 ## 1. Plan A
 
@@ -251,13 +253,19 @@ Researchers linked through research topics.
 
 ### 1.4 Workflow
 
-![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_a_flow_chart.png "Researcher-based Network (A) - Flow Chart")
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/flow-charts/png/researcher_network_plan_a_flow_chart.png "Researcher-based Network (A) - Flow Chart")
 
-[Enlarge image](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_a_flow_chart.png?token=AJsbI-wu40a7Y9VIlur_YkRHite8BzTVks5XdDofwA%3D%3D)
+[Enlarge image](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/flow-charts/png/researcher_network_plan_a_flow_chart.png?token=AJsbI-wu40a7Y9VIlur_YkRHite8BzTVks5XdDofwA%3D%3D)
 
 [Back to Top](#top)
 
 ---
+
+### 2.5 Explained
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/networks-explained/png/researcher_network_plan_a_explained.png "Researcher-based Network (A) - Explained")
+
+[Back to Top](#top)
 
 ## 2. Plan B
 
@@ -499,5 +507,13 @@ Researchers linked through research grants.
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/researcher_network_plan_b_flow_chart.png "Researcher-based Network (B) - Flow Chart")
 
 [Enlarge image](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/researcher_network_plan_b_flow_chart.png?token=AJsbI07hKKwRULd-ib9kds37HY-aFW-nks5XdDpFwA%3D%3D)
+
+[Back to Top](#top)
+
+---
+
+### 2.5 Explained
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/networks-explained/png/researcher_network_plan_b_explained.png "Researcher-based Network (B) - Explained")
 
 [Back to Top](#top)
