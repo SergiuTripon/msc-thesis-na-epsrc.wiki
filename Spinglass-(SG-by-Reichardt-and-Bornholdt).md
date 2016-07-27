@@ -1,4 +1,4 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Algorithms](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms/) ▸ Spinglass (SG by Reichardt and Bornholdt)
+> [[Home]] ▸ [[Algorithms]] ▸ Spinglass (SG by Reichardt and Bornholdt)
 
 ---
 
