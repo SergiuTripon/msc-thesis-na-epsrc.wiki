@@ -1,4 +1,4 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Data](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Data/) ▸ Researcher based Network
+> [[Home]] ▸ [[Data]] ▸ Researcher based Network
 
 ---
 
