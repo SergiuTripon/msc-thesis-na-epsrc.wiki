@@ -1,4 +1,4 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Literature Survey](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey/) ▸ Community detection algorithms: a comparative analysis
+> [[Home]] ▸ [[Literature Survey]] ▸ Community detection algorithms: a comparative analysis
 
 ---
 
