@@ -1,4 +1,4 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Literature Survey](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey/) ▸ Community structure in social and biological networks
+> [[Home]] ▸ [[Literature Survey]] ▸ Community structure in social and biological networks
 
 ---
 
