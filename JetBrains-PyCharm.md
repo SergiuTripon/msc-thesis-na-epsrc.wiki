@@ -1,4 +1,4 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Tools](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Tools/) ▸ JetBrains PyCharm
+> [[Home]] ▸ [[Tools]] ▸ JetBrains PyCharm
 
 ---
 
