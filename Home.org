@@ -36,6 +36,6 @@ The MSc Thesis is part of the COMPGW99 - MSc Thesis compulsory module (MSc Web S
     * [[Stanford SNAP]]
     * [[Gephi]]
     * [[Graphistry]]
-* **[[Research Data Management Plan]]**
+* [[Research Data Management Plan]]
 * **[Plan](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Plan)**
 * **[Meetings Journal](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Meetings-Journal)**
