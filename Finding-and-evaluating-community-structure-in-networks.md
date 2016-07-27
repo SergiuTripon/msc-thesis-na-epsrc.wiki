@@ -1,4 +1,4 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Literature Survey](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Literature-Survey/) ▸ Finding and evaluating community structure in networks
+> [[Home]] ▸ [[Literature Survey]] ▸ Finding and evaluating community structure in networks
 
 ---
 
