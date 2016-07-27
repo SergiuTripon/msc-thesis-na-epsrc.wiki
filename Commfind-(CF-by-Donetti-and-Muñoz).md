@@ -1,4 +1,4 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ [Algorithms](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/Algorithms/) ▸ Commfind (CF by Donetti and Muñoz)
+> [[Home]] ▸ [[Algorithms]] ▸ Commfind (CF by Donetti and Muñoz)
 
 ---
 
