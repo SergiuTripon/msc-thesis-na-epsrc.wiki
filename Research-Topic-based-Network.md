@@ -9,11 +9,13 @@
     * 1.2 [Description](#user-content-12-description)
     * 1.3 [Statistics](#user-content-13-statistics)
     * 1.4 [Workflow](#user-content-14-workflow)
+    * 1.5 [Explained](#user-content-15-explained)
 * **2. [Plan B](#user-content-2-plan-b)**
     * 2.1 [EPSRC Tree](#user-content-21-epsrc-tree)
     * 2.2 [Description](#user-content-22-description)
     * 2.3 [Statistics](#user-content-23-statistics)
     * 2.4 [Workflow](#user-content-24-workflow)
+    * 2.5 [Explained](#user-content-25-explained)
 
 ## 1. Plan A
 
@@ -255,6 +257,12 @@ Research topics linked through research grants.
 
 [Back to Top](#top)
 
+---
+
+### 1.5 Explained
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/networks-explained/png/topic_network_plan_a_explained.png "Research Topic-based Network (A) - Explained")
+
 ## 2. Plan B
 
 Research topics linked through researchers.
@@ -495,5 +503,13 @@ Research topics linked through researchers.
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/flow-charts/png/topic_network_plan_b_flow_chart.png "Research Topic-based Network (B) - Flow Chart")
 
 [Enlarge image](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/flow-charts/png/topic_network_plan_b_flow_chart.png?token=AJsbIwc9EmavkR6LeMUeYAXkoBf26Hnpks5XdDnTwA%3D%3D)
+
+[Back to Top](#top)
+
+---
+
+### 2.5 Explained
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/networks-explained/png/topic_network_plan_b_explained.png "Research Topic-based Network (B) - Explained")
 
 [Back to Top](#top)
