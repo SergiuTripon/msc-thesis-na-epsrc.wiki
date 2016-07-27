@@ -1,4 +1,4 @@
-> [Home](https://github.com/SergiuTripon/msc-thesis-na-epsrc/wiki/) ▸ Meetings Journal
+> [[Home]] ▸ Meetings Journal
 
 ---
 
