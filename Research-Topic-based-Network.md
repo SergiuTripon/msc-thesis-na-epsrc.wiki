@@ -104,7 +104,7 @@ Research topics linked through research grants.
     <td align="center" colspan="3">0.048</td>
   </tr>
   <tr>
-    <td colspan="5">Avg. Path Length</td>
+    <th colspan="5">Avg. Path Length</th>
   </tr>
   <tr>
     <td align="center" colspan="5">2.395</td>
