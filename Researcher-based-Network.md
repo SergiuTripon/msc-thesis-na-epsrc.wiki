@@ -102,7 +102,7 @@ Researchers linked through research topics.
     <td align="center" colspan="3">0.086</td>
   </tr>
   <tr>
-    <td colspan="5">Avg. Path Length</td>
+    <th colspan="5">Avg. Path Length</th>
   </tr>
   <tr>
     <td align="center" colspan="5">4.278</td>
@@ -341,7 +341,7 @@ Researchers linked through research grants.
   </tr>
   <tr>
     <td align="center" colspan="2">0.004</td>
-    <td align="center">4.212</td>
+    <td align="center">1.635</td>
     <td align="center" colspan="2">4.212</td>
   </tr>
   <tr>
