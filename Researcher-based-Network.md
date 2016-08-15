@@ -263,7 +263,7 @@ Researchers linked through research topics.
 
 ### 1.5 Explained
 
-![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/networks-explained/png/researcher_network_plan_a_explained.png "Researcher-based Network (A) - Explained")
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/networks-explained/png/researcher_network_a.png "Researcher-based Network (A) - Explained")
 
 [Back to Top](#top)
 
@@ -514,6 +514,6 @@ Researchers linked through research grants.
 
 ### 2.5 Explained
 
-![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/networks-explained/png/researcher_network_plan_b_explained.png "Researcher-based Network (B) - Explained")
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/networks-explained/png/researcher_network_b.png "Researcher-based Network (B) - Explained")
 
 [Back to Top](#top)
