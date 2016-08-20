@@ -2,7 +2,9 @@
 
 ---
 
-<div align="center"><b>Year</b>: 2010<br><b>Authors</b>: Andrea Lancichinetti and Santo Fortunato</div>
+**Year**: 2010  
+**Authors**: Andrea Lancichinetti and Santo Fortunato  
+**File**: [lancichinetti_2010.pdf](literature/comparison-of-cd-methods/lancichinetti_2010.pdf)
 
 ---
 
