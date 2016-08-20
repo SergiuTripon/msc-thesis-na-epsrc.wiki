@@ -2,6 +2,10 @@
 
 ---
 
+**URL**: [https://en.wikipedia.org/wiki/Community_structure](https://en.wikipedia.org/wiki/Community_structure)
+
+---
+
 ## Contents
 
 * **1. [Properties](#user-content-1-properties)**
