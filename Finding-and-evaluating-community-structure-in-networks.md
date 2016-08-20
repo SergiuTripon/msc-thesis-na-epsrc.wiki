@@ -2,7 +2,11 @@
 
 ---
 
-<div align="center"><b>Year</b>: 2003<br><b>Authors</b>: M. E. J. Newman, M. Girvan</div>
+<div>
+<b>Year</b>: 2003<br>
+<b>Authors</b>: M. E. J. Newman, M. Girvan<br>
+<b>URL</b>: <a href="">https://arxiv.org/pdf/cond-mat/0308217.pdf</a>
+</div>
 
 ---
 
