@@ -4,7 +4,7 @@
 
 **Year**: 2010  
 **Authors**: Lei Tang, Huan Liu  
-**Files**: [literature/community-detection-class/](literature/community-detection-class/)
+**Files**: [literature/community-detection-class/](../blob/master/literature/community-detection-class/)
 
 ---
 
