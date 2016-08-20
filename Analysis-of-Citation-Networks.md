@@ -4,7 +4,7 @@
 
 **Year**: N/A  
 **Authors**: Anita Valmarska, Janez Demšar  
-**File**: [valmarska.pdf](literature/community-detection-projects/valmarska.pdf)
+**File**: [valmarska.pdf](../../blob/master/literature/community-detection-projects/valmarska.pdf)
 
 ---
 
