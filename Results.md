@@ -40,6 +40,8 @@
 
 [Back to Top](#top)
 
+---
+
 ### 2.2 Community 2
 
 #### 2.2.1 Number of grants
@@ -57,6 +59,8 @@
 [Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/communities/modified/c2.png?raw=true)
 
 [Back to Top](#top)
+
+---
 
 ### 2.3 Community 3
 
@@ -76,6 +80,8 @@
 
 [Back to Top](#top)
 
+---
+
 ### 2.4 Community 4
 
 #### 2.4.1 Number of grants
@@ -94,6 +100,8 @@
 
 [Back to Top](#top)
 
+---
+
 ### 2.5 Community 5
 
 #### 2.5.1 Number of grants
@@ -111,6 +119,8 @@
 [Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/communities/modified/c5.png?raw=true)
 
 [Back to Top](#top)
+
+---
 
 ### 2.5 Community 6
 
