@@ -12,6 +12,8 @@
 
 [Back to Top](#top)
 
+---
+
 ### 1.2 Value of grants
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/communities/modified/full.png "Research Topic-based Network (A) - Full Community Structure")
@@ -137,5 +139,111 @@
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/communities/modified/c6.png "Research Topic-based Network (A) - Community 6")
 
 [Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/communities/modified/c6.png?raw=true)
+
+[Back to Top](#top)
+
+## 3. Sub-communities
+
+### 3.1 Community 1 sub-communities
+
+#### 3.1.1 Number of grants
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/number/sub-communities/modified/sc1.png "Research Topic-based Network (A) - Community 1 sub-communities")
+
+[Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/number/sub-communities/modified/sc1.png?raw=true)
+
+#### 3.1.2 Number of grants
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/sub-communities/modified/sc1.png "Research Topic-based Network (A) - Community 1 sub-communities")
+
+[Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/sub-communities/modified/sc1.png?raw=true)
+
+[Back to Top](#top)
+
+### 3.2 Community 2 sub-communities
+
+#### 3.2.1 Number of grants
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/number/sub-communities/modified/sc2.png "Research Topic-based Network (A) - Community 2 sub-communities")
+
+[Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/number/sub-communities/modified/sc2.png?raw=true)
+
+#### 3.2.2 Number of grants
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/sub-communities/modified/sc2.png "Research Topic-based Network (A) - Community 2 sub-communities")
+
+[Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/sub-communities/modified/sc2.png?raw=true)
+
+[Back to Top](#top)
+
+---
+
+### 3.3 Community 3 sub-communities
+
+#### 3.3.1 Number of grants
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/number/sub-communities/modified/sc3.png "Research Topic-based Network (A) - Community 3 sub-communities")
+
+[Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/number/sub-communities/modified/sc3.png?raw=true)
+
+#### 3.3.2 Number of grants
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/sub-communities/modified/sc3.png "Research Topic-based Network (A) - Community 3 sub-communities")
+
+[Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/sub-communities/modified/sc3.png?raw=true)
+
+[Back to Top](#top)
+
+---
+
+### 3.4 Community 4 sub-communities
+
+#### 3.4.1 Number of grants
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/number/sub-communities/modified/sc4.png "Research Topic-based Network (A) - Community 4 sub-communities")
+
+[Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/number/sub-communities/modified/sc4.png?raw=true)
+
+#### 3.4.2 Number of grants
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/sub-communities/modified/sc4.png "Research Topic-based Network (A) - Community 4 sub-communities")
+
+[Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/sub-communities/modified/sc4.png?raw=true)
+
+[Back to Top](#top)
+
+---
+
+### 3.5 Community 5 sub-communities
+
+#### 3.5.1 Number of grants
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/number/sub-communities/modified/sc5.png "Research Topic-based Network (A) - Community 5 sub-communities")
+
+[Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/number/sub-communities/modified/sc5.png?raw=true)
+
+#### 3.5.2 Number of grants
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/sub-communities/modified/sc5.png "Research Topic-based Network (A) - Community 5 sub-communities")
+
+[Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/sub-communities/modified/sc5.png?raw=true)
+
+[Back to Top](#top)
+
+---
+
+### 3.6 Community 6 sub-communities
+
+#### 3.6.1 Number of grants
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/number/sub-communities/modified/sc6.png "Research Topic-based Network (A) - Community 6 sub-communities")
+
+[Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/number/sub-communities/modified/sc6.png?raw=true)
+
+#### 3.6.2 Number of grants
+
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/sub-communities/modified/sc6.png "Research Topic-based Network (A) - Community 6 sub-communities")
+
+[Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/sub-communities/modified/sc6.png?raw=true)
 
 [Back to Top](#top)
