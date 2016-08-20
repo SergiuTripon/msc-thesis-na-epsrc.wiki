@@ -22,6 +22,8 @@
     * 3.5 [Community 5 sub-communities](#user-content-35-community-5-sub-communities)
     * 3.6 [Community 6 sub-communities](#user-content-36-community-6-sub-communities)
 
+---
+
 ## 1. Full Community Structure
 
 ### 1.1 Number of grants
