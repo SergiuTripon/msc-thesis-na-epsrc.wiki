@@ -5,7 +5,7 @@
 <div align="center">
 <b>Year</b>: 2011<br>
 <b>Authors</b>: Günce Keziban Orman, Vincent Labatut, Hocine Cherifi<br>
-<b>URL</b>: <a href="https://arxiv.org/pdf/1112.4134v1.pdf">href="https://arxiv.org/pdf/1112.4134v1.pdf</a>
+<b>URL</b>: <a href="https://arxiv.org/pdf/1112.4134v1.pdf">https://arxiv.org/pdf/1112.4134v1.pdf</a>
 </div>
 
 ---
