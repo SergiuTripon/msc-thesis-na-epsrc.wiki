@@ -5,7 +5,7 @@
 <div>
 <b>Year</b>: 2015<br>
 <b>Authors</b>: Ali Reihanian, Behrouz Minaei-Bidgoli, Hosein Alizadeh<br>
-<b>URL</b>: <a href="http://ac.els-cdn.com/S1319157815001135/1-s2.0-S1319157815001135-main.pdf?_tid=9d5e177a-6714-11e6-b9e6-00000aab0f6c&acdnat=1471725071_2f1727501dd43b0b0ab21202aad206f3">http://ac.els-cdn.com/S1319157815001135/1-s2.0-S1319157815001135-main.pdf?_tid=9d5e177a-6714-11e6-b9e6-00000aab0f6c&acdnat=1471725071_2f1727501dd43b0b0ab21202aad206f3</a>
+<b>URL</b>: <a href="">literature/community-detection-overview/reihanian_2015.pdf</a>
 </div>
 
 ---
