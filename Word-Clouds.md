@@ -2,6 +2,26 @@
 
 ---
 
+## Contents
+
+* **1. [Full Community Structure](#user-content-1-full-community-structure)**
+    * 1.1 [Number of grants](#user-content-11-number-of-grants)
+    * 1.2 [Value of grants](#user-content-12-value-of-grants)
+* **2. [Communities](#user-content-13-statistics)**
+    * 2.1 [Community 1](#user-content-21-community-1)
+    * 2.2 [Community 2](#user-content-22-community-2)
+    * 2.3 [Community 3](#user-content-23-community-3)
+    * 2.4 [Community 4](#user-content-24-community-4)
+    * 2.5 [Community 5](#user-content-25-community-5)
+    * 2.6 [Community 6](#user-content-26-community-6)
+* **3. [Sub-communities](#user-content-3-sub-communities)**
+    * 3.1 [Community 1 sub-communities](#user-content-31-community-1-sub-communities)
+    * 3.2 [Community 2 sub-communities](#user-content-32-community-2-sub-communities)
+    * 3.3 [Community 3 sub-communities](#user-content-33-community-3-sub-communities)
+    * 3.4 [Community 4 sub-communities](#user-content-34-community-4-sub-communities)
+    * 3.5 [Community 5 sub-communities](#user-content-35-community-5-sub-communities)
+    * 3.6 [Community 6 sub-communities](#user-content-36-community-6-sub-communities)
+
 ## 1. Full Community Structure
 
 ### 1.1 Number of grants
