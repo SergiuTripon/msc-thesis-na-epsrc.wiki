@@ -2,7 +2,9 @@
 
 ---
 
-<div align="center"><b>Year</b>: N/A<br><b>Authors</b>: Anita Valmarska, Janez Demšar</div>
+**Year**: N/A  
+**Authors**: Anita Valmarska, Janez Demšar  
+**File**: [valmarska.pdf](literature/community-detection-projects/valmarska.pdf)
 
 ---
 
