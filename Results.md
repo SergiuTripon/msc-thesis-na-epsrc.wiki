@@ -16,6 +16,6 @@
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/communities/modified/full.png "Research Topic-based Network (A) - Full Community Structure")
 
-[Enlarge image](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/word-clouds/png/value/communities/modified/full.png?token=AJsbI_TiWDL_l1CG1jEHjymUB46RFGaUks5XwancwA%3D%3D)
+[Enlarge image](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/word-clouds/png/value/communities/modified/full.png?token=AJsbI8bWkDzEdCzwIV4m2ZUczqNKXvThks5Xwa0awA%3D%3D)
 
 [Back to Top](#top)
