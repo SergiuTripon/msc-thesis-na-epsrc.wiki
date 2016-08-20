@@ -4,7 +4,7 @@
 
 **Year**: 2011  
 **Authors**: Günce Keziban Orman, Vincent Labatut, Hocine Cherifi  
-**File**: [orman_2011.pdf](../../literature/comparison-of-cd-methods/orman_2011.pdf)
+**File**: [orman_2011.pdf](../literature/comparison-of-cd-methods/orman_2011.pdf)
 
 ---
 
