@@ -2,6 +2,12 @@
 
 ---
 
+**Year**: 2010  
+**Authors**: Lei Tang, Huan Liu  
+**Files**: [literature/community-detection-class/](literature/community-detection-class/)
+
+---
+
 ## Contents
 
 * **1. [Community Structure](#user-content-1-community-structure)**
