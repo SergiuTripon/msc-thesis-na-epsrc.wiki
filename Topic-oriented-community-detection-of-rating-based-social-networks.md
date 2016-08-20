@@ -2,11 +2,9 @@
 
 ---
 
-<div>
-<b>Year</b>: 2015<br>
-<b>Authors</b>: Ali Reihanian, Behrouz Minaei-Bidgoli, Hosein Alizadeh<br>
-<b>URL</b>: <a href="">literature/community-detection-overview/reihanian_2015.pdf</a>
-</div>
+**Year**: 2015  
+**Authors**: Ali Reihanian, Behrouz Minaei-Bidgoli, Hosein Alizadeh  
+**URL**: [reihanian_2015.pdf](literature/community-detection-overview/reihanian_2015.pdf)
 
 ---
 
