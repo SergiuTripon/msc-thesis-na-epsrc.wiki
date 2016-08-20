@@ -2,7 +2,11 @@
 
 ---
 
-<div align="center"><b>Year</b>: 2002<br><b>Authors</b>: M. Girvan, M. E. J. Newman</div>
+<div>
+<b>Year</b>: 2002<br>
+<b>Authors</b>: M. Girvan, M. E. J. Newman<br>
+<b>URL</b>: <a href="http://www.pnas.org/content/99/12/7821.full.pdf">http://www.pnas.org/content/99/12/7821.full.pdf</a>
+<div>
 
 ---
 
