@@ -2,11 +2,9 @@
 
 ---
 
-<div>
-<b>Year</b>: 2003<br>
-<b>Authors</b>: M. E. J. Newman, M. Girvan<br>
-<b>URL</b>: <a href="https://arxiv.org/pdf/cond-mat/0308217.pdf">https://arxiv.org/pdf/cond-mat/0308217.pdf</a>
-</div>
+**Year**: 2003  
+**Authors**: M. E. J. Newman, M. Girvan  
+**URL**: [newman_girvan_2003.pdf](literature/community-detection-overview/newman_girvan_2003.pdf)
 
 ---
 
