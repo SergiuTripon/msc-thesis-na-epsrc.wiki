@@ -4,7 +4,7 @@
 
 **Year**: 2003  
 **Authors**: M. E. J. Newman, M. Girvan  
-**File**: [newman_girvan_2003.pdf](literature/community-detection-overview/newman_girvan_2003.pdf)
+**File**: [newman_girvan_2003.pdf](../blob/master/literature/community-detection-overview/newman_girvan_2003.pdf)
 
 ---
 
