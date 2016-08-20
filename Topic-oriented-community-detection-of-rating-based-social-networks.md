@@ -4,7 +4,7 @@
 
 **Year**: 2015  
 **Authors**: Ali Reihanian, Behrouz Minaei-Bidgoli, Hosein Alizadeh  
-**File**: [reihanian_2015.pdf](literature/community-detection-overview/reihanian_2015.pdf)
+**File**: [reihanian_2015.pdf](../blob/master/literature/community-detection-overview/reihanian_2015.pdf)
 
 ---
 
