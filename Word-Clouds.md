@@ -5,8 +5,9 @@
 ## Contents
 
 * **1. [Full Community Structure](#user-content-1-full-community-structure)**
-    * 1.1 [Number of grants](#user-content-11-number-of-grants)
-    * 1.2 [Value of grants](#user-content-12-value-of-grants)
+    * 1.1 [Word frequency](#user-content-11-word-frequency)
+    * 1.2 [Number of grants](#user-content-12-number-of-grants)
+    * 1.3 [Value of grants](#user-content-13-value-of-grants)
 * **2. [Communities](#user-content-13-statistics)**
     * 2.1 [Community 1](#user-content-21-community-1)
     * 2.2 [Community 2](#user-content-22-community-2)
@@ -28,6 +29,16 @@
 
 ### 1.1 Number of grants
 
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/frequency/modified/full.png "Research Topic-based Network (A) - Full Community Structure")
+
+[Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/frequency/modified/full.png?raw=true)
+
+[Back to Top](#top)
+
+---
+
+### 1.2 Number of grants
+
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/number/communities/modified/full.png "Research Topic-based Network (A) - Full Community Structure")
 
 [Enlarge image](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/number/communities/modified/full.png?raw=true)
@@ -36,7 +47,7 @@
 
 ---
 
-### 1.2 Value of grants
+### 1.3 Value of grants
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/value/communities/modified/full.png "Research Topic-based Network (A) - Full Community Structure")
 
