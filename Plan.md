@@ -35,9 +35,9 @@
 
 ## 1. Overall Workflow
 
-![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/images/png/overall_workflow_flow_chart.png "Overall Workflow - Flow Chart")
+![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/flow-charts/png/overall_workflow_flow_chart.png "Overall Workflow - Flow Chart")
 
-[Enlarge image](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/images/png/overall_workflow_flow_chart.png?token=AJsbI9vV2Rd62GVl4QoYfsAeXNZBysetks5XdDi-wA%3D%3D)
+[Enlarge image](https://raw.githubusercontent.com/SergiuTripon/msc-thesis-na-epsrc/master/wiki/flow-charts/png/overall_workflow_flow_chart.png?token=AJsbI9vV2Rd62GVl4QoYfsAeXNZBysetks5XdDi-wA%3D%3D)
 
 [Back to Top](#top)
 
