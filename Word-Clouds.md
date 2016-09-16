@@ -27,7 +27,7 @@
 
 ## 1. Full Community Structure
 
-### 1.1 Number of grants
+### 1.1 Word frequency
 
 ![alt text](https://github.com/SergiuTripon/msc-thesis-na-epsrc/blob/master/wiki/word-clouds/png/frequency/modified/full.png "Research Topic-based Network (A) - Full Community Structure")
 
